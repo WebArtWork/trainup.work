@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Vad forskningen visar",
+			"text": "ISSN:s ställningstagande om protein ger cirka 0,25 gram proteinrikt protein av hög kvalitet per kilo kroppsvikt, eller absolut 20–40 gram, per måltid. Det föreslår att man fördelar dessa doser ungefär var 3–4:e timme under dagen. En genomgång av forskningen om protein i enskilda måltider kommer fram till en liknande praktisk slutsats om fördelningen över dagen, även om det totala dagliga intaget fortfarande är den viktigare faktorn."
+		},
+		{
+			"title": "Varför det kan hjälpa",
+			"text": "Varje proteinrik måltid höjer muskelproteinuppbyggnaden i några timmar. Flera måttliga doser ger fler sådana perioder än en stor middag. Många äter större delen av sitt protein på kvällen, så att lägga till lite vid frukosten är ofta den enklaste förändringen."
+		},
+		{
+			"title": "Före sömn",
+			"text": "ISSN:s ställningstagande om näringstiming noterar att 30–40 gram kaseinprotein före sänggåendet kan höja muskelproteinuppbyggnaden under natten. Det är valfritt. Ett glas mjölk eller en skål yoghurt är ett enkelt sätt att göra det."
+		},
+		{
+			"title": "Exempel",
+			"text": "En person som väger 80 kg kan sikta på 20–30 gram vid frukost, lunch och middag, plus ett mellanmål. Tre ägg och en skiva rostat bröd, en skål med kyckling och ris, samt en fiskmiddag med bönor täcker i stort sett allt."
+		},
+		{
+			"title": "Använda TrainUp",
+			"text": "Måltidsloggen på sidan Kost visar ditt protein för varje måltid, så du kan se om frukosten är nästan tom. Om den är det, flytta lite protein dit innan du lägger till något nytt."
+		}
+	],
+	"sources": [
+		{
+			"label": "ISSN:s ställningstagande: protein och träning",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Hur mycket protein kan kroppen använda i en enskild måltid?",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5828430/"
+		},
+		{
+			"label": "ISSN:s ställningstagande: näringstiming",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/"
+		}
+	]
+}

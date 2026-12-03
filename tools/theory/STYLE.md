@@ -38,8 +38,8 @@ the TrainUp app. Address them as "you". Plain, friendly, factual. American spell
 
 - Keep every fact, number, range, formula, safety warning and source. Do not add new facts, numbers,
   studies or claims. If a sentence only works with a detail you don't have, write a simpler sentence.
-- Keep the medical scope: TrainUp does not diagnose, treat, give rehab programs, diet plans or
-  calorie targets. Keep every "see a doctor or physiotherapist" notice, but write it for the reader
+- Keep the medical scope: TrainUp does not diagnose, treat, give rehab programs or medical diet
+  plans. Its Nutrition page gives rough daily calorie, macro and water targets for healthy adults. Keep every "see a doctor or physiotherapist" notice, but write it for the reader
   ("ask your doctor before...") rather than about the app.
 
 ## What TrainUp does today
@@ -69,6 +69,11 @@ Describe only these. Never describe a feature that is not on this list.
 - History: this week, total workouts, average effort and a 4-week chart. Finished workouts are never
   changed.
 - Dashboard: body weight log. To-dos. Workout reminders on chosen days and times.
+
+- Nutrition page (bottom tab): rough daily calorie, protein, carb, fat and water targets from body
+  weight, training days and a goal (lose fat, maintain, build muscle); meals planned ahead and
+  ticked off when eaten; a water tracker; training-day tips.
+- Store (website only): an Equipment section and a Food and supplements section.
 
 ## The "Using TrainUp" section
 

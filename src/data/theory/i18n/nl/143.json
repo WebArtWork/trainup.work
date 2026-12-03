@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Wat het is",
+			"text": "Energiebeschikbaarheid is de energie die overblijft uit je voeding na aftrek van de kosten van het sporten. De IOC-consensusverklaring uit 2023 beschrijft REDs als een syndroom van schadelijke gezondheids- en prestatie-effecten dat vrouwelijke en mannelijke atleten treft van wie de energie-inname te laag is voor hun training. Het kan bewust gebeuren, door te diëten, of per ongeluk, wanneer de training toeneemt en het eten niet meegroeit."
+		},
+		{
+			"title": "Waarschuwingssignalen",
+			"text": "De IOC-verklaringen beschrijven effecten op veel lichaamssystemen. Signalen die erop kunnen wijzen zijn aanhoudende vermoeidheid, slechte slaap, vaak ziek of geblesseerd zijn, traag herstel, dalende prestaties, stemmingswisselingen, koude handen en voeten en bij vrouwen gemiste of uitblijvende menstruaties. Lage botdichtheid en stressfracturen kunnen er na verloop van tijd op volgen. Ook mannen kunnen het krijgen. Deze signalen kunnen veel andere oorzaken hebben, daarom moet een arts ze beoordelen."
+		},
+		{
+			"title": "Wat je moet doen",
+			"text": "Probeer niet zelf een diagnose te stellen. Ga naar een arts of sportdiëtist als je meerdere van deze signalen opmerkt, als je je constant zorgen maakt over eten of gewicht, of als je ooit een eetstoornis had. Behandeling betekent meestal meer eten, een tijdje minder trainen en steun krijgen. Er is hulp beschikbaar en vroeg ingrijpen werkt het best."
+		},
+		{
+			"title": "Voorbeeld",
+			"text": "Een hardloopster die haar kilometers verhoogt en tegelijk haar porties verkleint, merkt dat haar menstruatie is uitgebleven en dat haar benen zwaar aanvoelen. Ze maakt een afspraak bij haar arts in plaats van harder te trainen."
+		},
+		{
+			"title": "Met TrainUp",
+			"text": "Als het calorieendoel op de Voedingspagina te moeilijk is om naartoe te eten, of als je steeds eronder blijft, stop dan en praat met een professional. Lichtere weken in je plan zijn er om het herstel te helpen, en te weinig eten maakt dat teniet."
+		}
+	],
+	"sources": [
+		{
+			"label": "IOC-consensusverklaring 2023 over REDs",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/37752011/"
+		},
+		{
+			"label": "IOC-consensusverklaring over RED-S: update 2018",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/29773536/"
+		},
+		{
+			"label": "Gezamenlijk standpunt over voeding en sportprestatie",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

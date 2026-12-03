@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Najpierw trening",
+			"text": "Jedzenie wspiera wzrost mięśni, ale rozpoczyna go progresywny trening oporowy. Stanowisko ACSM o treningu oporowym z 2026 r. opisuje, jak trening buduje mięśnie i siłę u zdrowych dorosłych. Bez wymagającego bodźca dodatkowe jedzenie zamienia się w tkankę tłuszczową."
+		},
+		{
+			"title": "Białko",
+			"text": "Stanowisko ISSN sugeruje 1,4–2,0 g/kg dziennie dla osób ćwiczących. Metaanaliza z 2018 r. nie wykazała dalszego przyrostu beztłuszczowej masy powyżej około 1,6 g/kg dziennie. Rozłóż to na trzy lub cztery posiłki."
+		},
+		{
+			"title": "Energia",
+			"text": "Budowa tkanki wymaga energii, więc osoby bardzo szczupłe lub spalające dużo często uważają, że trudno im przybrać bez jedzenia więcej. Wystarczy mała nadwyżka, a duża głównie dokłada tłuszczu. Dokładaj jedzenie małymi krokami, na przykład jedną dodatkową przekąskę lub większą porcję ryżu, i obserwuj trend wagi przez kilka tygodni."
+		},
+		{
+			"title": "Przykład",
+			"text": "Osoba ważąca 65 kg i trenująca cztery razy w tygodniu utrzymuje białko na poziomie około 100–120 gramów dziennie, dodaje codziennie przekąskę z jogurtem i bananem i sprawdza, czy jej masa ciała rośnie tylko nieznacznie w ciągu miesiąca."
+		},
+		{
+			"title": "Jak korzystać z TrainUp",
+			"text": "Na stronie Odżywianie zobaczysz białko i kalorie w podziale na posiłki, a dziennik wagi na Panelu pozwoli śledzić trend. Jeśli trudno Ci zmieścić więcej jedzenia, sekcja Żywność w Sklepie ma opcje białkowe i przekąski."
+		}
+	],
+	"sources": [
+		{
+			"label": "Stanowisko ISSN: białko a ćwiczenia",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Metaanaliza z 2018 r.: suplementacja białka a trening oporowy",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/28698222/"
+		},
+		{
+			"label": "Stanowisko ACSM z 2026 r.",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/41843416/"
+		}
+	]
+}

@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Vad det är",
+			"text": "En kalori är en energienhet. Din kropp använder energi för att hålla dig vid liv, ta dig igenom dagen och träna. När intaget ligger över förbrukningen i flera veckor tenderar vikten att öka. När intaget ligger under förbrukningen tenderar vikten att sjunka."
+		},
+		{
+			"title": "Varför det inte är hela sanningen",
+			"text": "Harvard T.H. Chan School of Public Health säger att det fortfarande är det mest effektiva sättet att kontrollera vikten att minska kalorierna. De påpekar också att kostens kvalitet, arvet, stillasittandet, långvarig stress och dålig sömn alla påverkar vikten. Ett kaloriemål är en utgångspunkt, och det verkliga testet är hur kroppen svarar under flera veckor."
+		},
+		{
+			"title": "Så använder du idén",
+			"text": "Ditt dagliga behov beror på ålder, kön, längd, vikt och aktivitetsnivå, så ett uträknat tal är bara en grov uppskattning. Följ trenden i din kroppsvikt under två till tre veckor i stället för att reagera på en enskild dag. Om trenden går åt fel håll, ändra portionerna lite och kontrollera igen."
+		},
+		{
+			"title": "Exempel",
+			"text": "Din vikt är oförändrad i tre veckor medan du tränar tre gånger i veckan. Det tyder på att ditt nuvarande intag ungefär motsvarar din förbrukning. Vill du gå ner långsamt, minska portionerna något. Vill du bygga muskler, lägg till ett litet mellanmål varje dag."
+		},
+		{
+			"title": "Använda TrainUp",
+			"text": "Sidan Kost visar ett dagligt mål för kalorier och makronutrienter utifrån din profil. Se det som en uppskattning och jämför det med viktloggen på din Dashboard. Fråga en läkare eller dietist om du har ett medicinskt tillstånd eller en historia av ätstörningar."
+		}
+	],
+	"sources": [
+		{
+			"label": "Harvard T.H. Chan School: hälsosam vikt",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/"
+		},
+		{
+			"label": "CDC: ät näringstäta livsmedel",
+			"url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html"
+		},
+		{
+			"label": "ISSN:s ställningstagande: dieter och kroppssammansättning",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5470183/"
+		}
+	]
+}

@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Det vanliga påståendet",
+			"text": "Många tror att allt man äter efter en viss tid, till exempel 20.00, lagras som fett. Kroppen fortsätter att smälta och använda energi på natten, och viktförändringen följer ditt totala intag under dagar och veckor. Harvard T.H. Chan School säger att kaloriintag och kostkvalitet, bland andra faktorer, styr vikten."
+		},
+		{
+			"title": "Vad forskningen säger",
+			"text": "En genomgång från 2015 om nattligt ätande fann att stora blandade måltider som äts sent har kopplats till sämre utfall, särskilt hos personer som äter större delen av sin mat på natten. Den fann också att små mellanmål på cirka 150 kalorier inte verkade skadliga och kan hjälpa muskelproteinuppbyggnaden. ISSN:s ställningstagande om näringstiming noterar att 30–40 gram kasein före sänggåendet kan höja muskelproteinuppbyggnaden under natten."
+		},
+		{
+			"title": "Där sent ätande kan slå tillbaka",
+			"text": "Nasket sent på kvällen framför skärmen, stora tunga portioner och söta mellanmål kan höja ditt dagliga totala intag utan att du märker det. En stor måltid nära sänggåendet kan också störa sömnen, och dålig sömn påverkar aptiten."
+		},
+		{
+			"title": "Exempel",
+			"text": "Om du tränar klockan 20 är en ordentlig middag klockan 21:30 rimlig. En skål yoghurt före sänggåendet är helt okej. En hel påse chips i soffan lägger på extra kalorier när som helst på dygnet."
+		},
+		{
+			"title": "Använda TrainUp",
+			"text": "Måltidsloggen på sidan Kost räknar mat från alla klockslag mot ditt dagliga totala intag, så använd den för att kontrollera hela dagen. Om sent ätande hjälper dig att nå ditt proteinmål, behåll det."
+		}
+	],
+	"sources": [
+		{
+			"label": "The health impact of nighttime eating: old and new perspectives",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/25859885/"
+		},
+		{
+			"label": "ISSN:s ställningstagande: näringstiming",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/"
+		},
+		{
+			"label": "Harvard T.H. Chan School: hälsosam vikt",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/"
+		}
+	]
+}

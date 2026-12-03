@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Varför de är viktiga",
+			"text": "Fiber stöder matsmältningen, hjälper till att reglera hunger och blodsocker och kan minska risken för hjärtsjukdom och diabetes. Harvards Nutrition Source anger 25–35 gram per dag som mål för vuxna och noterar att de flesta amerikaner äter cirka 15 gram. Frukt och grönsaker ger också kalium, C-vitamin och många andra näringsämnen."
+		},
+		{
+			"title": "Hur mycket",
+			"text": "WHO rekommenderar minst 400 gram frukt och grönsaker om dagen. De rekommenderar också minst 25 gram fiber som förekommer naturligt i livsmedel. Fullkorn, bönor, linser, nötter och frön ger extra fiber utöver frukt och grönsaker."
+		},
+		{
+			"title": "Öka intaget",
+			"text": "Lägg till fiber gradvis under några veckor och drick tillräckligt med vätska. Ett plötsligt hopp kan ge uppblåsthet och kramp. Före ett hårt pass kan en stor fiberrik måltid kännas obehaglig, så ät den senare på dagen om du märker det."
+		},
+		{
+			"title": "Exempel",
+			"text": "Om du lägger till en handfull bär på frukosten, en sallad vid lunchen och bönor till middag, kommer du nära ditt mål utan någon stor förändring i vardagen."
+		},
+		{
+			"title": "Använda TrainUp",
+			"text": "Måltidsloggen på sidan Kost visar om grönsaker och frukt finns med i de flesta av dina måltider. Store-sektionen Mat täcker protein, mellanmål och drycker, så färsk frukt och grönt köper du på din vanliga handling."
+		}
+	],
+	"sources": [
+		{
+			"label": "WHO: hälsosam kost",
+			"url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+		},
+		{
+			"label": "Harvard T.H. Chan School: fiber",
+			"url": "https://nutritionsource.hsph.harvard.edu/carbohydrates/fiber/"
+		},
+		{
+			"label": "CDC: ät näringstäta livsmedel",
+			"url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html"
+		}
+	]
+}

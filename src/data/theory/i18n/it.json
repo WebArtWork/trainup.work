@@ -34,7 +34,8 @@
 		"safety": "Sicurezza e limitazioni",
 		"groups": "Gruppi specifici",
 		"progress": "Monitoraggio dei progressi",
-		"myths": "Miti"
+		"myths": "Miti",
+		"nutrition": "Alimentazione"
 	},
 	"theories": {
 		"1": {
@@ -516,6 +517,98 @@
 		"120": {
 			"title": "Mito: niente dolore, niente risultati",
 			"short": "Lo sforzo e un allenamento via via più duro sviluppano la forma, ma non ti servono dolore o forte indolenzimento per migliorare. Punta a una sfida che puoi controllare, a una buona tecnica e al recupero, e non misurare il successo da quanto soffri."
+		},
+		"121": {
+			"title": "Bilancio energetico e calorie",
+			"short": "Le calorie sono l’energia contenuta nel cibo, e l’andamento del tuo peso nel tempo riflette il confronto tra ciò che mangi e ciò che il corpo consuma. Mangiare più di quanto consumi tende a far aumentare il peso, mangiare meno tende a farlo scendere, ma anche la qualità del cibo, il sonno e lo stress influiscono sull’appetito e sui risultati."
+		},
+		"122": {
+			"title": "Quante proteine servono a chi è attivo",
+			"short": "La maggior parte delle persone sane che si allenano con regolarità si trova bene con circa 1.4–2.0 grammi di proteine per chilogrammo di peso corporeo al giorno. Oltre circa 1.6 g/kg, per la maggior parte delle persone il muscolo non aumenta molto di più, quindi di più non è automaticamente meglio."
+		},
+		"123": {
+			"title": "Distribuire le proteine nell’arco della giornata",
+			"short": "Conta soprattutto il totale di proteine della giornata. Se puoi, distribuiscilo su tre o quattro pasti da circa 20–40 grammi ciascuno: i muscoli ricevono così materiale da costruzione con regolarità. È un’abitudine sensata, non una regola rigida."
+		},
+		"124": {
+			"title": "I carboidrati come carburante per l’allenamento",
+			"short": "I carboidrati sono immagazzinati nei muscoli e nel fegato come glicogeno, e sono il carburante principale per gli sforzi intensi e prolungati. La maggior parte delle persone che si allena alcune volte a settimana ha bisogno di una quantità moderata, e il fabbisogno cresce con il volume di allenamento."
+		},
+		"125": {
+			"title": "I grassi nella dieta",
+			"short": "I grassi forniscono acidi grassi essenziali, aiutano ad assorbire alcune vitamine e rendono i pasti più appaganti. Il tipo di grasso conta più di un’etichetta “a basso contenuto di grassi”, e l’OMS suggerisce di ricavare circa il 15–30% dell’energia dai grassi."
+		},
+		"126": {
+			"title": "Fibre, verdura e frutta",
+			"short": "Verdura, frutta e altri alimenti vegetali forniscono fibre, vitamine e minerali che sostengono la salute e il recupero. L’OMS raccomanda almeno 400 grammi di frutta e verdura e almeno 25 grammi di fibre al giorno."
+		},
+		"127": {
+			"title": "Micronutrienti chiave per chi è attivo",
+			"short": "Ferro, vitamina D e calcio sono i micronutrienti su cui chi è attivo chiede più spesso. Una dieta varia copre la maggior parte del fabbisogno, e un esame del sangue è il modo per sapere se sei davvero carente."
+		},
+		"128": {
+			"title": "Mangiare prima dell’allenamento",
+			"short": "Un pasto o uno spuntino con carboidrati e un po’ di proteine prima dell’allenamento ti aiuta a iniziare con energia a sufficienza. Scegli cibi che digerisci bene e provali durante le sessioni normali, mai per la prima volta in un giorno impegnativo."
+		},
+		"129": {
+			"title": "Mangiare dopo l’allenamento",
+			"short": "Dopo un allenamento, un pasto con proteine e carboidrati aiuta i muscoli a ricostruirsi e a rifornire le riserve di carburante. Bere un frullato entro pochi minuti conta meno che mangiare bene nelle ore successive."
+		},
+		"130": {
+			"title": "Mangiare per perdere grasso mentre ci si allena",
+			"short": "Per perdere grasso devi mangiare un po’ meno di quanto consumi, e mantenere alte le proteine e continuare l’allenamento di forza aiuta a conservare il muscolo. Un deficit piccolo e costante è più facile da sostenere e meno probabile che comprometta l’allenamento rispetto a una dieta drastica."
+		},
+		"131": {
+			"title": "Mangiare per costruire muscolo",
+			"short": "Il muscolo cresce quando lo alleni duramente, mangi proteine a sufficienza e assumi energia totale sufficiente a sostenere il nuovo tessuto. Punta a circa 1.4–2.0 g/kg di proteine, pasti regolari e un piccolo surplus calorico, e sii paziente."
+		},
+		"132": {
+			"title": "Pianificare e preparare i pasti della settimana",
+			"short": "Un po’ di pianificazione rende molto più facile mangiare proteine e verdura a sufficienza nei giorni pieni. Cucina in anticipo alcune basi, conservale in sicurezza e combinale nel corso della settimana."
+		},
+		"133": {
+			"title": "Leggere le etichette nutrizionali",
+			"short": "L’etichetta nutrizionale indica cosa c’è in una porzione, e la porzione è spesso più piccola di quanto mangi davvero. Controlla prima la dimensione della porzione, poi calorie, proteine, fibre e zuccheri aggiunti."
+		},
+		"134": {
+			"title": "Stimare le porzioni senza bilancia",
+			"short": "La mano è sempre con te e cresce in proporzione al corpo, quindi è una comoda misura approssimativa delle porzioni. Un palmo di proteine, un pugno di carboidrati e un pollice di grassi danno una stima rapida quando non puoi pesare il cibo."
+		},
+		"135": {
+			"title": "Creatina",
+			"short": "La creatina monoidrato è uno degli integratori sportivi più studiati e può migliorare la capacità di esercizio ad alta intensità e l’aumento della massa magra negli adulti sani. La dose abituale è di 3–5 grammi al giorno, e chi ha problemi renali dovrebbe chiedere prima al medico."
+		},
+		"136": {
+			"title": "Caffeina e prestazione",
+			"short": "La caffeina può migliorare resistenza, forza e vigilanza a dosi di circa 3–6 mg per chilogrammo di peso corporeo, assunta circa un’ora prima dell’esercizio. Dosi più alte portano più effetti collaterali che benefici, e la caffeina tardi nel giorno può costarti il sonno."
+		},
+		"137": {
+			"title": "Integratori: cosa vale la pena e cosa no",
+			"short": "Prima viene il cibo, e solo pochi integratori hanno buone evidenze: le proteine in polvere per comodità, la creatina e la caffeina per la prestazione. La maggior parte degli altri prodotti non è dimostrata, e la qualità varia tra le marche."
+		},
+		"138": {
+			"title": "Bevande sportive ed elettroliti",
+			"short": "Le bevande sportive forniscono liquidi, carboidrati e sodio, che possono aiutare durante sessioni lunghe o con caldo intenso. Per un normale allenamento di un’ora o meno, di solito basta l’acqua."
+		},
+		"139": {
+			"title": "Alcol e allenamento",
+			"short": "L’alcol può rallentare il recupero muscolare dopo l’esercizio, e il CDC osserva che anche un consumo moderato comporta rischi per la salute rispetto a non bere. Se bevi, tienilo contenuto e lontano dalle ore immediatamente successive all’allenamento."
+		},
+		"140": {
+			"title": "Alimentazione vegetale per chi è attivo",
+			"short": "Un’alimentazione vegetale ben pianificata può sostenere l’allenamento e l’aumento di massa muscolare. Mangia una varietà di fonti proteiche, cibo a sufficienza in totale e una fonte affidabile di vitamina B12."
+		},
+		"141": {
+			"title": "Schemi alimentari popolari",
+			"short": "Dieta mediterranea, digiuno intermittente e dieta a basso contenuto di carboidrati possono funzionare per alcune persone, e nessuno schema è il migliore per tutti. Ciò che conta di più è che ti fornisca proteine ed energia a sufficienza per l’allenamento e che tu riesca a mantenerlo nel tempo."
+		},
+		"142": {
+			"title": "Mito: mangiare tardi la sera fa ingrassare",
+			"short": "L’orologio di per sé non trasforma il cibo in grasso. Conta soprattutto ciò che mangi nell’arco dell’intera giornata, anche se pasti tardivi abbondanti possono aggiungere calorie e disturbare il sonno di alcune persone."
+		},
+		"143": {
+			"title": "Sottoalimentazione e bassa disponibilità energetica",
+			"short": "Se mangi troppo poco rispetto a quanto ti alleni, il corpo può rimanere senza energia per le funzioni di base. Si chiama bassa disponibilità energetica e può portare alla Sindrome da Deficit Energetico Relativo nello Sport (RED-S). I segnali d’allarme persistenti meritano una visita medica."
 		}
 	}
 }

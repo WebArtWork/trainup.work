@@ -1,0 +1,9 @@
+[
+	{ "ua": "Лікті", "en": "Elbows", "cs": "Lokty", "de": "Ellbogen", "el": "Αγκώνες", "es": "Codos", "fr": "Coudes", "hu": "Könyök", "it": "Gomiti", "nl": "Ellebogen", "pl": "Łokcie", "pt": "Cotovelos", "ro": "Coate", "sv": "Armbågar" },
+	{ "ua": "Менша вага", "en": "Less weight", "cs": "Menší váha", "de": "Weniger Gewicht", "el": "Λιγότερο βάρος", "es": "Menos peso", "fr": "Moins de poids", "hu": "Kisebb súly", "it": "Meno peso", "nl": "Minder gewicht", "pl": "Mniejszy ciężar", "pt": "Menos peso", "ro": "Greutate mai mică", "sv": "Mindre vikt" },
+	{ "ua": "Більша вага", "en": "More weight", "cs": "Větší váha", "de": "Mehr Gewicht", "el": "Περισσότερο βάρος", "es": "Más peso", "fr": "Plus de poids", "hu": "Nagyobb súly", "it": "Più peso", "nl": "Meer gewicht", "pl": "Większy ciężar", "pt": "Mais peso", "ro": "Greutate mai mare", "sv": "Mer vikt" },
+	{ "ua": "Вага, кг", "en": "Weight, kg", "cs": "Váha, kg", "de": "Gewicht, kg", "el": "Βάρος, kg", "es": "Peso, kg", "fr": "Poids, kg", "hu": "Súly, kg", "it": "Peso, kg", "nl": "Gewicht, kg", "pl": "Ciężar, kg", "pt": "Peso, kg", "ro": "Greutate, kg", "sv": "Vikt, kg" },
+	{ "ua": "кг", "en": "kg", "el": "kg" },
+	{ "ua": "Ваші ваги", "en": "Your weights", "cs": "Vaše váhy", "de": "Deine Gewichte", "el": "Τα βάρη σας", "es": "Tus pesos", "fr": "Vos charges", "hu": "Az Ön súlyai", "it": "I tuoi pesi", "nl": "Je gewichten", "pl": "Twoje ciężary", "pt": "Os seus pesos", "ro": "Greutățile tale", "sv": "Dina vikter" },
+	{ "ua": "Рекорд", "en": "Best", "cs": "Rekord", "de": "Bestwert", "el": "Ρεκόρ", "es": "Récord", "fr": "Record", "hu": "Csúcs", "it": "Record", "nl": "Record", "pl": "Rekord", "pt": "Recorde", "ro": "Record", "sv": "Rekord" }
+]

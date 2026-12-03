@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Mediterránea",
+			"text": "La Fuente de Nutrición de Harvard la describe como una dieta basada sobre todo en alimentos vegetales, con aceite de oliva como grasa principal, pescado al menos dos veces por semana y poca carne roja. Se ha relacionado con un menor riesgo cardiovascular. No fija tamaños de porción, así que solo favorece la pérdida de peso si las calorías también bajan. Es una buena opción por defecto para entrenar, ya que aporta abundantes carbohidratos, fibra y grasas saludables."
+		},
+		{
+			"title": "Ayuno intermitente",
+			"text": "Consiste en comer solo en ciertas horas o en ciertos días. El posicionamiento de la ISSN sobre dietas y composición corporal concluyó que no ofrece una ventaja significativa frente a la restricción calórica diaria en cuanto a composición corporal. Puede convenir a quienes prefieren comer menos veces, pero es más difícil incluir suficientes proteínas y comida previa al entrenamiento en una ventana corta."
+		},
+		{
+			"title": "Baja en carbohidratos",
+			"text": "El posicionamiento de la ISSN concluyó que una amplia gama de enfoques, desde bajos en grasa hasta bajos en carbohidratos o cetogénicos, puede ser igual de eficaz para la composición corporal. Comer muy pocos carbohidratos puede hacer que los esfuerzos intensos y repetidos y las sesiones largas se sientan peor. La Fuente de Nutrición de Harvard señala que los estudios a largo plazo no han demostrado que una dieta supere de forma constante a las demás para perder peso."
+		},
+		{
+			"title": "Ejemplo",
+			"text": "Alguien a quien le gusta saltarse el desayuno podría probar a comer dentro de una ventana de 10 horas y seguir tomando 3 comidas ricas en proteínas. Si los entrenamientos se vuelven apagados o el sueño empeora, vuelve a las comidas habituales."
+		},
+		{
+			"title": "Uso de TrainUp",
+			"text": "La página de Nutrición muestra tus objetivos diarios con cualquier patrón que sigas, así que úsala para comprobar proteínas y calorías. Consulta primero a un médico o a un dietista si estás embarazada, eres menor de 18 años, tienes diabetes, tomas medicación o has tenido un trastorno de la conducta alimentaria."
+		}
+	],
+	"sources": [
+		{
+			"label": "Escuela T.H. Chan de Harvard: dieta mediterránea",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/diet-reviews/mediterranean-diet/"
+		},
+		{
+			"label": "Posicionamiento de la ISSN: dietas y composición corporal",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5470183/"
+		},
+		{
+			"label": "Escuela T.H. Chan de Harvard: peso saludable",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/"
+		}
+	]
+}

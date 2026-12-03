@@ -34,7 +34,8 @@
 		"safety": "Sicherheit und Einschränkungen",
 		"groups": "Besondere Gruppen",
 		"progress": "Fortschritt verfolgen",
-		"myths": "Mythen"
+		"myths": "Mythen",
+		"nutrition": "Ernährung"
 	},
 	"theories": {
 		"1": {
@@ -516,6 +517,98 @@
 		"120": {
 			"title": "Mythos: Ohne Schmerz kein Fortschritt",
 			"short": "Anstrengung und schrittweise härteres Training bauen Fitness auf, aber du brauchst keinen Schmerz oder starken Muskelkater, um dich zu verbessern. Strebe eine Herausforderung an, die du kontrollieren kannst, gute Technik und Erholung, und miss Erfolg nicht daran, wie sehr du leidest."
+		},
+		"121": {
+			"title": "Energiebilanz und Kalorien",
+			"short": "Kalorien sind die Energie in Lebensmitteln, und dein Gewichtstrend über die Zeit zeigt, wie sich deine Zufuhr zu dem verhält, was dein Körper verbraucht. Mehr zu essen, als du verbrauchst, lässt das Gewicht tendenziell steigen, weniger zu essen lässt es tendenziell sinken. Lebensmittelqualität, Schlaf und Stress beeinflussen aber ebenfalls Appetit und Ergebnisse."
+		},
+		"122": {
+			"title": "Wie viel Eiweiß aktive Menschen brauchen",
+			"short": "Die meisten gesunden Menschen, die regelmäßig trainieren, kommen gut mit etwa 1.4–2.0 Gramm Eiweiß pro Kilogramm Körpergewicht und Tag zurecht. Über etwa 1.6 g/kg hinaus bringt das für die meisten Menschen kaum zusätzliche Muskeln, mehr ist also nicht automatisch besser."
+		},
+		"123": {
+			"title": "Eiweiß über den Tag verteilen",
+			"short": "Entscheidend ist vor allem deine gesamte Eiweißmenge am Tag. Wenn möglich, verteile sie auf drei oder vier Mahlzeiten mit jeweils etwa 20–40 Gramm, dann bekommen deine Muskeln regelmäßig Baumaterial. Das ist eine sinnvolle Gewohnheit und keine starre Regel."
+		},
+		"124": {
+			"title": "Kohlenhydrate als Trainingstreibstoff",
+			"short": "Kohlenhydrate werden als Glykogen in Muskeln und Leber gespeichert und sind der wichtigste Brennstoff für harte und lange Belastungen. Die meisten Menschen, die ein paar Mal pro Woche trainieren, brauchen eine moderate Menge, und der Bedarf steigt mit dem Trainingsumfang."
+		},
+		"125": {
+			"title": "Nahrungsfette",
+			"short": "Fett liefert essenzielle Fettsäuren, hilft dir, manche Vitamine aufzunehmen, und macht Mahlzeiten sättigend. Die Art des Fetts ist wichtiger als ein Etikett mit „fettarm“, und die WHO empfiehlt, etwa 15–30% deiner Energie aus Fett zu beziehen."
+		},
+		"126": {
+			"title": "Ballaststoffe, Gemüse und Obst",
+			"short": "Gemüse, Obst und andere pflanzliche Lebensmittel liefern Ballaststoffe, Vitamine und Mineralstoffe, die Gesundheit und Erholung unterstützen. Die WHO empfiehlt mindestens 400 Gramm Obst und Gemüse sowie mindestens 25 Gramm Ballaststoffe pro Tag."
+		},
+		"127": {
+			"title": "Wichtige Mikronährstoffe für aktive Menschen",
+			"short": "Eisen, Vitamin D und Calcium sind die Mikronährstoffe, nach denen aktive Menschen am häufigsten fragen. Eine abwechslungsreiche Ernährung deckt die meisten Bedürfnisse, und ein Bluttest zeigt, ob du tatsächlich einen Mangel hast."
+		},
+		"128": {
+			"title": "Essen vor dem Training",
+			"short": "Eine Mahlzeit oder ein Snack mit Kohlenhydraten und etwas Eiweiß vor dem Training sorgt dafür, dass du mit genug Energie startest. Wähle Lebensmittel, die dir gut im Magen liegen, und teste sie bei normalen Einheiten, nie zuerst an einem harten Tag."
+		},
+		"129": {
+			"title": "Essen nach dem Training",
+			"short": "Nach dem Training hilft eine Mahlzeit mit Eiweiß und Kohlenhydraten deinen Muskeln, sich zu regenerieren und ihre Energiespeicher wieder aufzufüllen. Der Drang, innerhalb weniger Minuten einen Shake zu trinken, ist weniger wichtig, als in den nächsten Stunden gut zu essen."
+		},
+		"130": {
+			"title": "Essen zum Fettabbau während des Trainings",
+			"short": "Um Fett abzubauen, musst du etwas weniger essen, als du verbrauchst. Ein hoher Eiweißanteil und weiterhin Krafttraining helfen dir, Muskeln zu behalten. Ein kleines, stetiges Defizit ist leichter durchzuhalten und schadet deinem Training seltener als eine Crash-Diät."
+		},
+		"131": {
+			"title": "Essen für den Muskelaufbau",
+			"short": "Muskeln wachsen, wenn du sie hart trainierst, genug Eiweiß isst und insgesamt genug Energie für das neue Gewebe zur Verfügung hast. Strebe etwa 1.4–2.0 g/kg Eiweiß, regelmäßige Mahlzeiten und einen kleinen Kalorienüberschuss an, und hab Geduld."
+		},
+		"132": {
+			"title": "Mahlzeiten für die Woche planen und vorbereiten",
+			"short": "Ein wenig Planung macht es an vollen Tagen viel leichter, genug Eiweiß und Gemüse zu essen. Koche ein paar Grundlagen vor, lagere sie sicher und kombiniere sie im Laufe der Woche."
+		},
+		"133": {
+			"title": "Nährwertangaben lesen",
+			"short": "Eine Nährwertangabe sagt dir, was in einer Portion steckt, und die Portion ist oft kleiner als das, was du tatsächlich isst. Prüfe zuerst die Portionsgröße, dann Kalorien, Eiweiß, Ballaststoffe und zugesetzten Zucker."
+		},
+		"134": {
+			"title": "Portionen ohne Waage schätzen",
+			"short": "Deine Hand hast du immer dabei, und sie passt zu deiner Körpergröße, daher ist sie ein praktisches grobes Maß für Portionen. Eine Handfläche Eiweiß, eine Faust Kohlenhydrate und ein Daumen Fett ergeben eine schnelle Schätzung, wenn du Essen nicht wiegen kannst."
+		},
+		"135": {
+			"title": "Kreatin",
+			"short": "Kreatinmonohydrat gehört zu den am besten untersuchten Sportpräparaten und kann bei gesunden Erwachsenen die Leistung bei hochintensiven Belastungen und den Zuwachs an Magermasse verbessern. Üblich sind täglich 3–5 Gramm, und Menschen mit Nierenproblemen sollten vorher ihre Ärztin oder ihren Arzt fragen."
+		},
+		"136": {
+			"title": "Koffein und Leistung",
+			"short": "Koffein kann Ausdauer, Kraft und Wachheit verbessern, bei Dosen von etwa 3–6 mg pro Kilogramm Körpergewicht, etwa eine Stunde vor der Belastung eingenommen. Höhere Dosen bringen mehr Nebenwirkungen als Nutzen, und Koffein am späten Tag kann deinen Schlaf kosten."
+		},
+		"137": {
+			"title": "Nahrungsergänzungsmittel: Was sich lohnt und was nicht",
+			"short": "Essen kommt zuerst, und nur wenige Nahrungsergänzungsmittel sind gut belegt: Eiweißpulver als bequeme Quelle, Kreatin und Koffein für die Leistung. Die meisten anderen Produkte sind nicht bewiesen, und die Qualität schwankt zwischen den Marken."
+		},
+		"138": {
+			"title": "Sportgetränke und Elektrolyte",
+			"short": "Sportgetränke liefern Flüssigkeit, Kohlenhydrate und Natrium, was bei langen oder heißen Einheiten helfen kann. Bei einem normalen Training von einer Stunde oder weniger reicht meist Wasser."
+		},
+		"139": {
+			"title": "Alkohol und Training",
+			"short": "Alkohol kann die Muskelregeneration nach dem Training verlangsamen, und die CDC weist darauf hin, dass selbst moderates Trinken im Vergleich zum Nichttrinken gesundheitliche Risiken birgt. Wenn du trinkst, halte die Menge klein und lass die Stunden direkt nach dem Training frei."
+		},
+		"140": {
+			"title": "Pflanzliche Ernährung für aktive Menschen",
+			"short": "Eine gut geplante pflanzliche Ernährung kann Training und Muskelaufbau unterstützen. Iss eine Vielfalt an Eiweißquellen, genug Essen insgesamt und eine verlässliche Quelle für Vitamin B12."
+		},
+		"141": {
+			"title": "Beliebte Ernährungsmuster",
+			"short": "Mittelmeer-Ernährung, intermittierendes Fasten und kohlenhydratarme Ernährung können für manche Menschen alle funktionieren, und kein einzelnes Muster ist für jeden das beste. Am wichtigsten ist, dass es dir genug Eiweiß und Energie fürs Training gibt und dass du es dauerhaft durchhalten kannst."
+		},
+		"142": {
+			"title": "Mythos: Spätes Essen macht dick",
+			"short": "Die Uhrzeit verwandelt Essen nicht von selbst in Fett. Entscheidend ist, was du über den ganzen Tag isst, auch wenn große späte Mahlzeiten bei manchen Menschen zusätzliche Kalorien bringen und den Schlaf stören können."
+		},
+		"143": {
+			"title": "Zu wenig essen und niedrige Energieverfügbarkeit",
+			"short": "Wenn du für deine Trainingsmenge zu wenig isst, kann dem Körper die Energie für grundlegende Funktionen ausgehen. Das nennt man niedrige Energieverfügbarkeit, und sie kann zu relativem Energiemangel im Sport (REDs) führen. Anhaltende Warnzeichen sollten ein Besuch bei deiner Ärztin oder deinem Arzt sein."
 		}
 	}
 }

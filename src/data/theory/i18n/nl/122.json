@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "De getallen",
+			"text": "Het algemene minimum voor volwassenen is 0.8 gram per kilogram per dag, wat de basisbehoefte van de meeste inactieve mensen dekt. Het ISSN-positionstandpunt over eiwit en sport adviseert voor de meeste mensen die sporten 1.4–2.0 g/kg per dag. Een meta-analyse uit 2018 van krachttrainingsstudies vond dat de toename van vetvrije massa niet verder steeg boven ongeveer 1.6 g/kg per dag."
+		},
+		{
+			"title": "Je bereik berekenen",
+			"text": "Vermenigvuldig je lichaamsgewicht in kilogram met 1.4 en met 2.0. De twee uitkomsten zijn je bereik in gram per dag. Je hoeft geen exact getal te halen. Het is genoeg om de meeste dagen binnen het bereik te zitten."
+		},
+		{
+			"title": "Voorbeeld",
+			"text": "Iemand van 70 kg heeft een bereik van ongeveer 98–140 gram per dag. Dat kan 25–35 gram bij elk van de drie maaltijden zijn, plus een eiwitsnack. Eieren, zuivel, vis, gevogelte, tofu, bonen en linzen tellen allemaal mee."
+		},
+		{
+			"title": "Wie het eerst moet nagaan",
+			"text": "Mensen met nierziekte, en iedereen die te horen heeft gekregen eiwit te beperken, moeten hun arts vragen voordat ze meer eten. Tieners, zwangere mensen en oudere volwassenen kunnen ook het beste een arts of diëtist raadplegen over hun behoefte."
+		},
+		{
+			"title": "Met TrainUp",
+			"text": "De Voedingspagina bevat een eiwitdoel, en elke gelogde maaltijd telt op bij je dagtotaal. De Store-sectie Voeding kan helpen als het lastig is je bereik met gewone voeding te halen. Voor hoe eiwit in het grotere plaatje past, zie de theorie over voedingsbasics."
+		}
+	],
+	"sources": [
+		{
+			"label": "ISSN-positionstandpunt: eiwit en sport",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Meta-analyse uit 2018 over eiwitsuppletie en krachttraining",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/28698222/"
+		},
+		{
+			"label": "Harvard T.H. Chan School: eiwit",
+			"url": "https://nutritionsource.hsph.harvard.edu/what-should-you-eat/protein/"
+		}
+	]
+}

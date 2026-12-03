@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Il metodo della mano",
+			"text": "Un palmo (senza dita) di carne, pesce o tofu cotti è una porzione tipica di proteine. Un pugno o una mano a coppa di riso, pasta o patate è una porzione di carboidrati. Due pugni di verdura fanno una porzione di verdura, e un pollice corrisponde più o meno a una porzione di olio, burro di frutta secca o formaggio. Sono regole empiriche comuni. Sono guide approssimative, e le persone più grandi hanno mani più grandi e di solito hanno bisogno di più cibo."
+		},
+		{
+			"title": "Usa anche il piatto",
+			"text": "Il Piatto Sano di Harvard suggerisce di riempire metà del piatto con verdura e frutta, un quarto con cereali integrali e un quarto con proteine. Descrive le proporzioni come approssimative. Insieme, mano e piatto danno un metodo che funziona al ristorante o a casa di un amico."
+		},
+		{
+			"title": "Verifica con l’etichetta",
+			"text": "Gli alimenti confezionati indicano una dimensione della porzione, ma la FDA precisa che una porzione è una quantità standard e non una raccomandazione. Puoi pesare una volta alcuni cibi che mangi spesso per vedere come si confrontano con la tua mano. Dopo qualche verifica, il tuo colpo d’occhio migliora."
+		},
+		{
+			"title": "Esempio",
+			"text": "A cena metti nel piatto un palmo di salmone, un pugno di riso e due pugni di broccoli, poi aggiungi un pollice di olio d’oliva. È un pasto equilibrato in circa 10 secondi."
+		},
+		{
+			"title": "Usare TrainUp",
+			"text": "Usa le stime con la mano quando registri i pasti nella pagina Nutrizione. Se per una settimana i totali sembrano lontani dal tuo obiettivo, modifica la porzione di mezzo palmo o di mezzo pugno e osserva cosa fa l’andamento del peso."
+		}
+	],
+	"sources": [
+		{
+			"label": "Harvard T.H. Chan School: Healthy Eating Plate",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/"
+		},
+		{
+			"label": "FDA: come capire e usare l’etichetta Nutrition Facts",
+			"url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label"
+		}
+	]
+}

@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Hur stort underskottet ska vara",
+			"text": "ISSN:s ställningstagande om dieter och kroppssammansättning säger att ju mer kroppsfett du har, desto mer aggressivt kan du minska kalorierna, och att långsammare viktminskning hjälper till att bevara fettfri massa hos smalare personer. En måttlig minskning, där vikten sjunker gradvis under veckor, är en förnuftig utgångspunkt. Mycket lågt intag gör träningen svårare och återhämtningen långsammare."
+		},
+		{
+			"title": "Protein och styrketräning",
+			"text": "Mer protein hjälper dig att behålla muskler medan du äter mindre. ISSN:s ställningstagande om dieter noterar att smala, styrketränade personer i ett underskott kan behöva mer protein än vanligt, upp till 2,3–3,1 g per kilo fettfri massa. De flesta klarar sig bra med intervallet 1,4–2,0 g/kg som beskrivs i teorierna om protein. Fortsätt lyfta, eftersom träningsstimulansen signalerar till kroppen att behålla muskeln."
+		},
+		{
+			"title": "Mönstret du väljer",
+			"text": "Harvards Nutrition Source noterar att långsiktiga studier inte konsekvent har visat att en diet är bättre än de andra för viktminskning. Välj ett upplägg med mycket grönsaker, protein och mat du tycker om, eftersom det är det du kan hålla fast vid som fungerar."
+		},
+		{
+			"title": "Exempel",
+			"text": "En person som tränar tre gånger i veckan minskar mellanmålen och de stora kvällsportionerna, behåller protein vid varje måltid och fortsätter att lyfta. Under de kommande 8 veckorna sjunker vågens trend långsamt medan styrkan i lyften håller sig."
+		},
+		{
+			"title": "Använda TrainUp",
+			"text": "Sidan Kost ger ett dagligt mål utifrån din profil, och viktloggen på din Dashboard visar trenden. Om din energi, sömn eller humör sjunker, ät mer. Undvik att banta, och fråga en läkare eller dietist om du är gravid, under 18 år, har ett medicinskt tillstånd eller har haft en ätstörning."
+		}
+	],
+	"sources": [
+		{
+			"label": "ISSN:s ställningstagande: dieter och kroppssammansättning",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5470183/"
+		},
+		{
+			"label": "ISSN:s ställningstagande: protein och träning",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Harvard T.H. Chan School: hälsosam vikt",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/"
+		}
+	]
+}

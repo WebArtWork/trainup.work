@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Parti da un modello",
+			"text": "Il Piatto Sano di Harvard suggerisce di riempire metà del piatto con verdura e frutta, un quarto con cereali integrali e un quarto con proteine. Usalo come schema per ogni pasto e scegli due o tre opzioni per ciascuna parte nell’arco della settimana. Il piatto è una guida approssimativa, quindi adatta le porzioni alla tua fame e al tuo allenamento."
+		},
+		{
+			"title": "Cucinare in grande quantità",
+			"text": "Prepara in batch un cereale come il riso, una fonte di proteine come pollo, fagioli o tofu, e una teglia di verdure arrosto. Tieni a portata di mano frutta, yogurt, uova e pesce in scatola per pasti veloci. Il CDC consiglia di scegliere una varietà di alimenti ricchi di nutrienti e di limitare zuccheri aggiunti, sodio e grassi saturi."
+		},
+		{
+			"title": "Conservare il cibo in sicurezza",
+			"text": "Il CDC dice di refrigerare gli alimenti deperibili entro 2 ore dalla cottura. Tieni il frigorifero a 4 °C (40 °F) o meno e riscalda gli avanzi a 74 °C (165 °F). Congela le porzioni che non mangerai nei prossimi giorni."
+		},
+		{
+			"title": "Esempio",
+			"text": "Di domenica cuoci il riso, inforni le cosce di pollo, arrostisci la verdura e lessi le uova. Dividi tutto in 4 contenitori e congelane 2. I pranzi feriali richiedono poi cinque minuti."
+		},
+		{
+			"title": "Usare TrainUp",
+			"text": "Il registro dei pasti nella pagina Nutrizione può mostrare quali pasti sono carenti di proteine, così sai cosa preparare di più. La sezione Alimentari dello Store ha spuntini e prodotti proteici che si conservano bene."
+		}
+	],
+	"sources": [
+		{
+			"label": "Harvard T.H. Chan School: Healthy Eating Plate",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/"
+		},
+		{
+			"label": "CDC: mangiare alimenti ricchi di nutrienti",
+			"url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html"
+		},
+		{
+			"label": "CDC: prevenire le intossicazioni alimentari",
+			"url": "https://www.cdc.gov/food-safety/prevention/index.html"
+		}
+	]
+}

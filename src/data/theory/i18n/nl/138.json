@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Wat ze bevatten",
+			"text": "Sportdranken combineren water, suikers en natrium. De koolhydraten leveren brandstof en het natrium helpt je het vocht vast te houden. Het gezamenlijke standpunt van de Academy of Nutrition and Dietetics, Dietitians of Canada en ACSM behandelt vocht- en koolhydraatstrategieën voor atleten en koppelt de behoefte aan de duur en intensiteit van de inspanning."
+		},
+		{
+			"title": "Wanneer ze helpen",
+			"text": "Ze zijn het nuttigst bij lange sessies, zware inspanningen in de hitte of erg veel zweten. Het NATA-standpunt over vochtvervanging zegt dat drinkschema's moeten aansluiten bij het zweetverlies, de omgeving en hoe lang je sport. Voor een sportsessie van een uur of minder dekken water en een gewone maaltijd erna het voor de meeste mensen af."
+		},
+		{
+			"title": "Let op",
+			"text": "Sportdranken bevatten suiker, en de WHO adviseert vrije suikers onder 10% van de dagelijkse energie te houden. Grote hoeveelheden van elk vocht boven de dorst kunnen het natrium in het bloed verdunnen, zoals de theorie over hydratatie uitlegt. Vraag je arts voordat je elektrolytenproducten gebruikt als je hoge bloeddruk hebt of een hart- of nierziekte."
+		},
+		{
+			"title": "Voorbeeld",
+			"text": "Op een hete wandeling of lange run van 2 uur neem je misschien een sportdrank mee of eet je een zoute snack. Bij een krachttraining van 45 minuten drink je water als je dorst hebt."
+		},
+		{
+			"title": "Met TrainUp",
+			"text": "De Voedingspagina heeft een watertracker, en de Store-sectie Voeding toont dranken. Controleer suiker en natrium op het etiket voordat je koopt."
+		}
+	],
+	"sources": [
+		{
+			"label": "NATA-standpunt: vochtvervanging voor fysiek actieve mensen",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5634236/"
+		},
+		{
+			"label": "Gezamenlijk standpunt over voeding en sportprestatie",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		},
+		{
+			"label": "WHO: gezond voedingspatroon",
+			"url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+		}
+	]
+}

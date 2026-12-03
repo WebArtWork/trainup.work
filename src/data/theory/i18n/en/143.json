@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "What it is",
+			"text": "Energy availability is the energy left from your food after the cost of exercise. The 2023 IOC consensus statement describes REDs as a syndrome of harmful health and performance outcomes that affects female and male athletes whose energy intake is too low for their exercise. It can happen on purpose, through dieting, or by accident, when training rises and eating doesn’t."
+		},
+		{
+			"title": "Warning signs",
+			"text": "The IOC statements describe effects across many body systems. Signs that may point to it include constant tiredness, poor sleep, frequent illness or injury, slow recovery, falling performance, mood changes, feeling cold, and in women missed or absent periods. Low bone density and stress fractures can follow over time. Men can be affected too. These signs can have many other causes, which is why a doctor should assess them."
+		},
+		{
+			"title": "What to do",
+			"text": "Don’t try to diagnose yourself. See a doctor or a sports dietitian if you notice several of these signs, if you can’t stop worrying about food or weight, or if you have a history of an eating disorder. Treatment usually means eating more, training less for a while and getting support. Help is available and early action works best."
+		},
+		{
+			"title": "Example",
+			"text": "A runner who raised her mileage while also cutting portions notices her periods have stopped and her legs feel heavy. She books an appointment with her doctor instead of training harder."
+		},
+		{
+			"title": "Using TrainUp",
+			"text": "If the calorie target on the Nutrition page feels too hard to eat toward, or you keep cutting below it, stop and talk to a professional. Lighter weeks in your plan are there to help recovery, and under-eating undoes that."
+		}
+	],
+	"sources": [
+		{
+			"label": "2023 IOC consensus statement on REDs",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/37752011/"
+		},
+		{
+			"label": "IOC consensus statement on RED-S: 2018 update",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/29773536/"
+		},
+		{
+			"label": "Joint position on nutrition and athletic performance",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

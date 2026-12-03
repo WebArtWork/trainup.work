@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Co robi tłuszcz",
+			"text": "Twój organizm potrzebuje tłuszczu do budowy błon komórkowych, produkcji hormonów i wchłaniania witamin A, D, E i K. Tłuszcz jest też gęsty energetycznie, ma więcej kalorii na gram niż białko czy węglowodany. Bardzo niskotłuszczowa dieta może sprawić, że będziesz głodny i zabraknie Ci niektórych składników odżywczych."
+		},
+		{
+			"title": "Ile i jakiego",
+			"text": "WHO zaleca, by tłuszcz dostarczał co najmniej 15% i nie więcej niż 30% dziennej energii, przy czym tłuszcze nasycone poniżej 10%, a tłuszcze trans poniżej 1%. Harvard Nutrition Source łączy nienasycone kwasy tłuszczowe z oliwy z oliwek, orzechów, nasion i ryb z niższym ryzykiem chorób. Podaje, że tłuszcze nasycone z czerwonego mięsa, masła i sera są mniej zdrowe niż nienasycone."
+		},
+		{
+			"title": "Praktyczne wybory",
+			"text": "Gotuj na oliwie z oliwek lub oleju rzepakowym, dodawaj do posiłków orzechy lub nasiona i regularnie jedz ryby. W smażonych i paczkowanych produktach sprawdzaj etykiety pod kątem częściowo utwardzonych olejów, które są źródłem tłuszczów trans. Duży tłusty posiłek tuż przed treningiem może być ciężki dla żołądka, więc przedtreningowe jedzenie niech będzie lżejsze."
+		},
+		{
+			"title": "Przykład",
+			"text": "Polewanie sałatki z fasoli oliwą z oliwek i dodanie garści orzechów włoskich daje tłuszcz ze zdrowych źródeł i pomaga przyswoić witaminy z warzyw."
+		},
+		{
+			"title": "Jak korzystać z TrainUp",
+			"text": "Strona Odżywianie pokazuje cel tłuszczowy obok białka i węglowodanów. Jeśli zapisujesz posiłki, zwróć uwagę, czy Twój tłuszcz pochodzi głównie z olejów, orzechów i ryb, czy z potraw smażonych i paczkowanych."
+		}
+	],
+	"sources": [
+		{
+			"label": "WHO: zdrowa dieta",
+			"url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+		},
+		{
+			"label": "Harvard T.H. Chan School: tłuszcze i cholesterol",
+			"url": "https://nutritionsource.hsph.harvard.edu/what-should-you-eat/fats-and-cholesterol/"
+		}
+	]
+}

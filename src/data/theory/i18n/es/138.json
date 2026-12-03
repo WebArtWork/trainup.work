@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Qué contienen",
+			"text": "Las bebidas deportivas combinan agua, azúcares y sodio. Los carbohidratos aportan energía y el sodio ayuda a retener líquidos. La posición conjunta de la Academy of Nutrition and Dietetics, de Dietitians of Canada y del ACSM aborda las estrategias de líquidos y carbohidratos para deportistas y relaciona la necesidad con la duración y la intensidad del ejercicio."
+		},
+		{
+			"title": "Cuándo ayudan",
+			"text": "Son más útiles en sesiones largas, esfuerzos intensos con calor o sudoración muy abundante. La declaración de posición de la NATA sobre la reposición de líquidos dice que los planes de bebida deben reflejar la pérdida de sudor, el ambiente y la duración del ejercicio. Para una sesión de gimnasio de una hora o menos, para la mayoría de las personas basta con agua y una comida normal después."
+		},
+		{
+			"title": "Ten cuidado con",
+			"text": "Las bebidas deportivas contienen azúcar, y la OMS sugiere mantener los azúcares libres por debajo del 10% de la energía diaria. Beber grandes cantidades de cualquier líquido más allá de la sed puede diluir el sodio en sangre, como explica la teoría sobre hidratación. Consulta a tu médico antes de usar productos con electrolitos si tienes presión arterial alta o una enfermedad cardíaca o renal."
+		},
+		{
+			"title": "Ejemplo",
+			"text": "En una caminata de 2 horas con calor o en una carrera larga, puedes llevar una bebida deportiva o añadir un tentempié salado. En una sesión de fuerza de 45 minutos, bebes agua cuando tienes sed."
+		},
+		{
+			"title": "Uso de TrainUp",
+			"text": "La página de Nutrición tiene un registro de agua, y la sección de Alimentos de la Tienda incluye bebidas. Revisa el azúcar y el sodio en la etiqueta antes de comprar."
+		}
+	],
+	"sources": [
+		{
+			"label": "NATA: declaración de posición sobre reposición de líquidos para personas físicamente activas",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5634236/"
+		},
+		{
+			"label": "Posicionamiento conjunto sobre nutrición y rendimiento deportivo",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		},
+		{
+			"label": "OMS: dieta saludable",
+			"url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+		}
+	]
+}

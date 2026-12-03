@@ -1,8 +1,11 @@
 import type { BodyArea } from '@trainup/planner';
 import type { Timestamp } from 'firebase/firestore';
 
-/** 2: adds `rpe`, `pain`, `notes` (Phase 3). Version 1 documents have none of them. */
-export const SESSION_SCHEMA_VERSION = 2;
+/**
+ * 2: adds `rpe`, `pain`, `notes` (Phase 3). Version 1 documents have none of them.
+ * 3: sets of exercises with dumbbells, kettlebells, barbells or machines carry `weightKg`.
+ */
+export const SESSION_SCHEMA_VERSION = 3;
 
 export type SetStatus = 'done' | 'skipped';
 
@@ -12,6 +15,8 @@ export interface SessionSet {
 	reps: number | null;
 	/** Seconds actually held (time-based exercises). */
 	durationSeconds: number | null;
+	/** Weight used, kg (exercises with external load); missing before schema version 3. */
+	weightKg?: number | null;
 }
 
 export interface SessionExercise {

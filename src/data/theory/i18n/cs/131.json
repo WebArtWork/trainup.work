@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Nejdřív trénink",
+			"text": "Jídlo podporuje růst svalů, ale ten spouští postupně náročnější silový trénink. Stanovisko ACSM k silovému tréninku z roku 2026 popisuje, jak trénink buduje svaly a sílu u zdravých dospělých. Bez náročného podnětu se navíc jídlo promění v tělesný tuk."
+		},
+		{
+			"title": "Bílkoviny",
+			"text": "Stanovisko ISSN doporučuje 1,4–2,0 g/kg denně pro lidi, kteří cvičí. Metaanalýza z roku 2018 nezjistila žádný další přírůstek tuk prosté hmoty nad přibližně 1,6 g/kg denně. Rozložte to do tří nebo čtyř jídel."
+		},
+		{
+			"title": "Energie",
+			"text": "Stavba tkáně vyžaduje energii, takže lidé, kteří jsou velmi štíhlí nebo spálí hodně energie, často zjistí, že přibírají těžko, pokud nejedí víc. Malý přebytek stačí, velký přebytek hlavně přidá tuk. Jídlo přidávejte po malých krocích, například jednu extra svačinu nebo větší porci rýže, a sledujte trend hmotnosti během několika týdnů."
+		},
+		{
+			"title": "Příklad",
+			"text": "Člověk, který váží 65 kg a trénuje čtyřikrát týdně, drží bílkoviny kolem 100–120 gramů denně, přidá každý den svačinu s jogurtem a banánem a kontroluje, zda jeho tělesná hmotnost za měsíc vzroste jen mírně."
+		},
+		{
+			"title": "Jak používat TrainUp",
+			"text": "Na stránce Výživa vidíte bílkoviny a kalorie u jednotlivých jídel a záznam hmotnosti v Přehledu ukazuje trend. Pokud je pro vás těžké jíst víc, sekce Potraviny v Obchodu nabízí bílkoviny a svačiny."
+		}
+	],
+	"sources": [
+		{
+			"label": "Stanovisko ISSN: bílkoviny a cvičení",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Metaanalýza z roku 2018: suplementace bílkovin a silový trénink",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/28698222/"
+		},
+		{
+			"label": "Stanovisko ACSM z roku 2026",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/41843416/"
+		}
+	]
+}

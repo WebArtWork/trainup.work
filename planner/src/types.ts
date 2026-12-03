@@ -37,7 +37,15 @@ export type Surface = 'hard-floor' | 'carpet' | 'mat' | 'grass' | 'other' | 'unk
 
 export type YesNoUnknown = 'yes' | 'no' | 'unknown';
 
-export type BodyArea = 'neck' | 'shoulders' | 'wrists' | 'lower-back' | 'hips' | 'knees' | 'ankles';
+export type BodyArea =
+	| 'neck'
+	| 'shoulders'
+	| 'elbows'
+	| 'wrists'
+	| 'lower-back'
+	| 'hips'
+	| 'knees'
+	| 'ankles';
 
 export interface EquipmentItem {
 	type: EquipmentType;

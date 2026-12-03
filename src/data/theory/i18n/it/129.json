@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Proteine",
+			"text": "La posizione ISSN sul timing dei nutrienti suggerisce circa 20–40 grammi (0.25–0.40 g/kg) di proteine di alta qualità dopo l’esercizio, con la prima dose tra subito e circa due ore dopo la sessione. Se hai mangiato un pasto ricco di proteine prima dell’allenamento, il timing conta ancora meno. Il totale dell’intera giornata conta ancora di più."
+		},
+		{
+			"title": "Carboidrati",
+			"text": "La stessa posizione dice che, quando hai meno di 4 ore prima della sessione intensa successiva, è utile un rifornimento rapido di carboidrati. Per la maggior parte delle persone con una sessione al giorno, i pasti normali bastano a ricostituire il glicogeno nell’arco di 24 ore. Riso, patate, pasta, frutta e pane vanno tutti bene."
+		},
+		{
+			"title": "Liquidi",
+			"text": "Reintegra ciò che hai perso con il sudore nelle ore successive, seguendo le indicazioni della teoria sull’idratazione. Per la maggior parte delle sessioni, l’acqua insieme a un pasto è sufficiente."
+		},
+		{
+			"title": "Esempio",
+			"text": "Dopo una sessione serale di forza, puoi mangiare pollo, riso e verdure, oppure uova e pane tostato con frutta. Se non puoi mangiare per un paio d’ore, nel frattempo uno yogurt e una banana andranno bene."
+		},
+		{
+			"title": "Usare TrainUp",
+			"text": "Registra il pasto post-allenamento nella pagina Nutrizione per vedere se le proteine della giornata sono in linea con l’obiettivo. La sezione Alimentari dello Store ha opzioni di proteine e spuntini se ti alleni spesso fuori casa."
+		}
+	],
+	"sources": [
+		{
+			"label": "Posizione ISSN: timing dei nutrienti",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/"
+		},
+		{
+			"label": "Posizione ISSN: proteine ed esercizio",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Posizione congiunta su nutrizione e prestazione atletica",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

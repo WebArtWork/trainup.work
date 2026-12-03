@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Ce este",
+			"text": "Disponibilitatea energiei este energia rămasă din alimente după costul exercițiului. Declarația de consens IOC din 2023 descrie REDs ca pe un sindrom de rezultate dăunătoare pentru sănătate și performanță, care afectează sportivi și sportive al căror aport energetic este prea mic pentru exercițiul lor. Poate apărea intenționat, prin diete, sau din neatenție, când antrenamentul crește și mâncarea nu o urmează."
+		},
+		{
+			"title": "Semnele de avertizare",
+			"text": "Declarațiile IOC descriu efecte asupra multor sisteme ale corpului. Semnele care pot indica problema includ oboseală constantă, somn slab, boli sau accidentări frecvente, recuperare lentă, scăderea performanței, schimbări de dispoziție, senzația de frig și, la femei, menstruații întrerupte sau absente. În timp pot urma densitate osoasă scăzută și fracturi de stres. Și bărbații pot fi afectați. Aceste semne pot avea multe alte cauze, de aceea un medic trebuie să le evalueze."
+		},
+		{
+			"title": "Ce să faci",
+			"text": "Nu încerca să te diagnostichezi singur. Mergi la un medic sau la un dietetician sportiv dacă observi câteva dintre aceste semne, dacă nu poți înceta să te îngrijorezi pentru mâncare sau greutate sau dacă ai un istoric de tulburare alimentară. Tratamentul înseamnă de obicei să mănânci mai mult, să te antrenezi mai puțin o perioadă și să primești sprijin. Ajutorul există, iar acțiunea timpurie funcționează cel mai bine."
+		},
+		{
+			"title": "Exemplu",
+			"text": "O alergătoare care și-a crescut kilometrajul, dar și-a redus porțiile, observă că menstruația i s-a oprit și că picioarele îi sunt grele. Își face o programare la medic în loc să se antreneze mai greu."
+		},
+		{
+			"title": "Folosirea TrainUp",
+			"text": "Dacă obiectivul de calorii de pe pagina Nutrition ți se pare prea greu de atins sau continui să mănânci sub el, oprește-te și vorbește cu un specialist. Săptămânile mai ușoare din planul tău există ca să ajute recuperarea, iar subalimentarea le anulează efectul."
+		}
+	],
+	"sources": [
+		{
+			"label": "Declarația de consens IOC din 2023 privind REDs",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/37752011/"
+		},
+		{
+			"label": "Declarația de consens IOC privind RED-S: actualizarea din 2018",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/29773536/"
+		},
+		{
+			"label": "Poziție comună privind nutriția și performanța sportivă",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

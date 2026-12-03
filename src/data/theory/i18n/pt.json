@@ -34,7 +34,8 @@
 		"safety": "Segurança e limitações",
 		"groups": "Grupos específicos",
 		"progress": "Acompanhamento do progresso",
-		"myths": "Mitos"
+		"myths": "Mitos",
+		"nutrition": "Nutrição"
 	},
 	"theories": {
 		"1": {
@@ -516,6 +517,98 @@
 		"120": {
 			"title": "Mito: sem dor não há ganho",
 			"short": "O esforço e o treino progressivamente mais difícil desenvolvem a condição física, mas não precisa de dor nem de dores musculares intensas para melhorar. Procure um desafio que consiga controlar, boa técnica e recuperação, e não meça o sucesso pelo quanto sofre."
+		},
+		"121": {
+			"title": "Balanço energético e calorias",
+			"short": "As calorias são a energia dos alimentos, e a tendência do seu peso ao longo do tempo reflete como essa ingestão se compara com o que o corpo usa. Comer mais do que gasta tende a aumentar o peso, e comer menos tende a reduzi-lo, mas a qualidade da comida, o sono e o stress também influenciam o apetite e os resultados."
+		},
+		"122": {
+			"title": "Quanta proteína precisam as pessoas ativas",
+			"short": "A maioria das pessoas saudáveis que treinam regularmente dá-se bem com cerca de 1.4–2.0 gramas de proteína por quilo de peso corporal por dia. Acima de cerca de 1.6 g/kg acrescenta pouco músculo extra para a maioria das pessoas, por isso mais nem sempre é melhor."
+		},
+		"123": {
+			"title": "Distribuir a proteína ao longo do dia",
+			"short": "O que mais importa é a proteína total do dia. Se puder, dividi-la por três ou quatro refeições de cerca de 20–40 gramas cada dá aos músculos um material de construção regular, e é um hábito sensato e não uma regra rígida."
+		},
+		"124": {
+			"title": "Os hidratos de carbono como combustível do treino",
+			"short": "Os hidratos de carbono são armazenados nos músculos e no fígado como glicogénio, e são o principal combustível para esforços intensos e longos. A maioria das pessoas que treina algumas vezes por semana precisa de uma quantidade moderada, e as necessidades aumentam com o volume de treino."
+		},
+		"125": {
+			"title": "Gorduras na alimentação",
+			"short": "A gordura fornece ácidos gordos essenciais, ajuda a absorver algumas vitaminas e torna as refeições saciantes. O tipo de gordura importa mais do que um rótulo de baixo teor de gordura, e a OMS sugere obter cerca de 15–30% da energia a partir da gordura."
+		},
+		"126": {
+			"title": "Fibra, legumes e fruta",
+			"short": "Os legumes, a fruta e outros alimentos de origem vegetal fornecem fibra, vitaminas e minerais que apoiam a saúde e a recuperação. A OMS recomenda pelo menos 400 gramas de fruta e legumes e pelo menos 25 gramas de fibra por dia."
+		},
+		"127": {
+			"title": "Micronutrientes essenciais para pessoas ativas",
+			"short": "O ferro, a vitamina D e o cálcio são os micronutrientes sobre os quais as pessoas ativas mais perguntam. Uma alimentação variada cobre a maioria das necessidades, e uma análise ao sangue é a forma de descobrir se está realmente em falta."
+		},
+		"128": {
+			"title": "Comer antes do treino",
+			"short": "Uma refeição ou um lanche com hidratos de carbono e um pouco de proteína antes do treino ajuda a começar com energia disponível. Escolha alimentos que lhe assentem bem no estômago e experimente-os em sessões normais, nunca pela primeira vez num dia exigente."
+		},
+		"129": {
+			"title": "Comer depois do treino",
+			"short": "Depois do treino, uma refeição com proteína e hidratos de carbono ajuda os músculos a reconstruírem-se e a repor as reservas de combustível. A pressa de beber um batido em poucos minutos importa menos do que comer bem nas horas seguintes."
+		},
+		"130": {
+			"title": "Comer para perder gordura enquanto treina",
+			"short": "Para perder gordura, precisa de comer um pouco menos do que gasta, e manter a proteína alta e o treino de força ajuda a conservar o músculo. Um défice pequeno e constante é mais fácil de manter e menos provável de prejudicar o treino do que uma dieta radical."
+		},
+		"131": {
+			"title": "Comer para ganhar músculo",
+			"short": "O músculo cresce quando o treina com intensidade, come proteína suficiente e ingere energia total suficiente para sustentar o novo tecido. Procure cerca de 1.4–2.0 g/kg de proteína, refeições regulares e um pequeno excedente calórico, e tenha paciência."
+		},
+		"132": {
+			"title": "Planear e preparar refeições para a semana",
+			"short": "Um pouco de planeamento torna muito mais fácil comer proteína e legumes suficientes em dias ocupados. Cozinhe alguns básicos em grande quantidade, conserve-os em segurança e combine-os ao longo da semana."
+		},
+		"133": {
+			"title": "Ler os rótulos nutricionais",
+			"short": "O rótulo nutricional indica o que existe numa porção, e a porção costuma ser menor do que aquilo que realmente come. Verifique primeiro o tamanho da porção e depois as calorias, a proteína, a fibra e os açúcares adicionados."
+		},
+		"134": {
+			"title": "Estimar porções sem balança",
+			"short": "A sua mão está sempre consigo e acompanha o tamanho do seu corpo, por isso é uma medida prática aproximada das porções. Uma palma de proteína, um punho de hidratos de carbono e um polegar de gordura dão uma estimativa rápida quando não consegue pesar a comida."
+		},
+		"135": {
+			"title": "Creatina",
+			"short": "A creatina monohidratada é um dos suplementos desportivos mais estudados, podendo melhorar a capacidade de exercício de alta intensidade e os ganhos de massa magra em adultos saudáveis. A dose habitual é de 3–5 gramas por dia, e as pessoas com problemas renais devem consultar primeiro o médico."
+		},
+		"136": {
+			"title": "Cafeína e desempenho",
+			"short": "A cafeína pode melhorar a resistência, a força e o estado de alerta com doses de cerca de 3–6 mg por quilo de peso corporal, tomada cerca de uma hora antes do exercício. Doses mais altas trazem mais efeitos secundários do que benefícios, e a cafeína ao fim do dia pode custar-lhe sono."
+		},
+		"137": {
+			"title": "Suplementos: o que compensa e o que não",
+			"short": "A comida vem primeiro, e apenas alguns suplementos têm boa evidência: o pó de proteína pela comodidade, e a creatina e a cafeína para o desempenho. A maioria dos outros produtos não está comprovada, e a qualidade varia entre marcas."
+		},
+		"138": {
+			"title": "Bebidas desportivas e eletrólitos",
+			"short": "As bebidas desportivas fornecem líquidos, hidratos de carbono e sódio, o que pode ajudar em sessões longas ou com calor. Para um treino normal de uma hora ou menos, a água costuma bastar."
+		},
+		"139": {
+			"title": "Álcool e treino",
+			"short": "O álcool pode atrasar a recuperação muscular após o exercício, e o CDC refere que mesmo o consumo moderado comporta riscos para a saúde em comparação com não beber. Se beber, mantenha-o em quantidades pequenas e longe das horas logo a seguir ao treino."
+		},
+		"140": {
+			"title": "Alimentação de base vegetal para pessoas ativas",
+			"short": "Uma alimentação de base vegetal bem planeada pode apoiar o treino e o ganho muscular. Coma uma variedade de fontes de proteína, comida suficiente no total e uma fonte fiável de vitamina B12."
+		},
+		"141": {
+			"title": "Padrões alimentares populares",
+			"short": "A dieta mediterrânica, o jejum intermitente e as dietas baixas em hidratos de carbono podem funcionar para algumas pessoas, e nenhum padrão é o melhor para toda a gente. O mais importante é que lhe dê proteína e energia suficientes para treinar e que consiga mantê-la."
+		},
+		"142": {
+			"title": "Mito: comer tarde à noite faz engordar",
+			"short": "O relógio em si não transforma a comida em gordura. O que mais importa é o que come ao longo de todo o dia, embora refeições grandes e tardias possam acrescentar calorias extra e perturbar o sono de algumas pessoas."
+		},
+		"143": {
+			"title": "Comer pouco e disponibilidade energética baixa",
+			"short": "Se come muito pouco para a quantidade que treina, o corpo pode ficar sem energia para as funções básicas. Isto chama-se disponibilidade energética baixa e pode levar ao Défice Energético Relativo no Desporto (REDs). Sinais de alerta persistentes merecem uma consulta com o médico."
 		}
 	}
 }

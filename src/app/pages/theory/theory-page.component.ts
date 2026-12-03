@@ -23,24 +23,9 @@ import {
 	`,
 	template: `
 		@if (view(); as v) {
-			<article class="page-wrap max-w-[52rem] py-10 sm:py-14">
-				<nav class="text-sm font-semibold" [attr.aria-label]="v.ui['backToList']">
-					<a class="link inline-flex min-h-11 items-center gap-1" routerLink="/theories">
-						<span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
-						{{ v.ui['backToList'] }}
-					</a>
-					<span class="text-[var(--c-text-muted)]" aria-hidden="true"> · </span>
-					<a
-						class="link inline-flex min-h-11 items-center"
-						routerLink="/theories"
-						[queryParams]="{ topic: item.topic }"
-					>
-						{{ v.topic }}
-					</a>
-				</nav>
-
+			<article class="py-4">
 				<h1
-					class="mt-4 font-display text-4xl leading-tight text-balance text-[var(--c-text-strong)] sm:text-5xl"
+					class="font-display text-4xl leading-tight text-balance text-[var(--c-text-strong)] sm:text-5xl"
 				>
 					{{ v.title }}
 				</h1>

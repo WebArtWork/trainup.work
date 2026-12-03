@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Lo que sugiere la investigación",
+			"text": "El posicionamiento de la ISSN sobre proteínas indica unos 0.25 gramos de proteína de alta calidad por kilogramo de peso corporal, o un valor absoluto de 20–40 gramos, por comida. Sugiere repartir estas dosis aproximadamente cada 3–4 horas a lo largo del día. Una revisión de estudios sobre la proteína en una sola comida llega a una conclusión práctica similar sobre la distribución diaria, aunque el total diario sigue siendo el factor más importante."
+		},
+		{
+			"title": "Por qué puede ayudar",
+			"text": "Cada comida rica en proteínas estimula la síntesis de proteína muscular durante unas horas. Varias dosis moderadas proporcionan más de estos periodos que una sola cena abundante. Mucha gente toma la mayor parte de sus proteínas por la noche, así que añadir algo en el desayuno suele ser el cambio más fácil."
+		},
+		{
+			"title": "Antes de dormir",
+			"text": "El posicionamiento de la ISSN sobre el momento de la ingesta de nutrientes indica que 30–40 gramos de caseína antes de acostarse pueden aumentar la síntesis de proteína muscular durante la noche. Es opcional. Un vaso de leche o un bol de yogur es una forma sencilla de hacerlo."
+		},
+		{
+			"title": "Ejemplo",
+			"text": "Una persona que pesa 80 kg podría proponerse 20–30 gramos en el desayuno, la comida y la cena, más un tentempié. Tres huevos con una tostada, un bol de pollo con arroz y una cena de pescado con alubias cubren gran parte de ello."
+		},
+		{
+			"title": "Uso de TrainUp",
+			"text": "El registro de comidas de la página de Nutrición muestra tus proteínas de cada comida, así que puedes ver si el desayuno está casi vacío. Si es así, incorpora un poco de proteína allí antes de añadir nada nuevo."
+		}
+	],
+	"sources": [
+		{
+			"label": "Posicionamiento de la ISSN: proteínas y ejercicio",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "¿Cuánta proteína puede usar el cuerpo en una sola comida?",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5828430/"
+		},
+		{
+			"label": "Posicionamiento de la ISSN: momento de la ingesta de nutrientes",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/"
+		}
+	]
+}

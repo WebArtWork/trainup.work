@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Zuerst kommt das Training",
+			"text": "Essen unterstützt das Muskelwachstum, aber das progressive Krafttraining setzt es in Gang. Das Positionspapier des ACSM von 2026 zum Krafttraining beschreibt, wie Training bei gesunden Erwachsenen Muskeln und Kraft aufbaut. Ohne einen anspruchsvollen Reiz wird zusätzliches Essen zu Körperfett."
+		},
+		{
+			"title": "Eiweiß",
+			"text": "Das ISSN-Positionspapier empfiehlt 1.4–2.0 g/kg pro Tag für Menschen, die Sport treiben. Eine Metaanalyse von 2018 ergab keinen weiteren Zuwachs an fettfreier Masse über etwa 1.6 g/kg pro Tag hinaus. Verteile die Menge auf drei oder vier Mahlzeiten."
+		},
+		{
+			"title": "Energie",
+			"text": "Der Aufbau von Gewebe kostet Energie, deshalb fällt es sehr schlanken Menschen oder Menschen mit hohem Energieverbrauch oft schwer, ohne mehr Essen zuzunehmen. Ein kleiner Überschuss reicht, ein großer führt größtenteils zu Fett. Erhöhe die Menge in kleinen Schritten, zum Beispiel mit einem zusätzlichen Snack oder einer größeren Portion Reis, und beobachte den Gewichtstrend über mehrere Wochen."
+		},
+		{
+			"title": "Beispiel",
+			"text": "Eine Person mit 65 kg, die viermal pro Woche trainiert, hält das Eiweiß bei etwa 100–120 Gramm pro Tag, ergänzt täglich einen Snack aus Joghurt und Banane und achtet darauf, dass ihr Körpergewicht über einen Monat nur leicht steigt."
+		},
+		{
+			"title": "Mit TrainUp",
+			"text": "Nutze die Seite Ernährung, um dein Eiweiß und deine Kalorien pro Mahlzeit zu sehen, und das Gewichtsprotokoll auf dem Dashboard, um den Trend zu verfolgen. Der Bereich Lebensmittel im Store bietet Eiweiß- und Snackoptionen, wenn es schwerfällt, zusätzliches Essen unterzubringen."
+		}
+	],
+	"sources": [
+		{
+			"label": "ISSN-Positionspapier: Eiweiß und Bewegung",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Metaanalyse 2018 zu Eiweißergänzung und Krafttraining",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/28698222/"
+		},
+		{
+			"label": "ACSM-Positionspapier 2026",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/41843416/"
+		}
+	]
+}

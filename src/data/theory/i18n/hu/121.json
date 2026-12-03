@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Mi ez",
+			"text": "A kalória az energia mértékegysége. A tested energiát használ arra, hogy életben tartson, átvészeld a napot és edzeni tudj. Ha a bevitel hetekig meghaladja a felhasználást, a testsúly hajlamos nőni. Ha a bevitel tartósan a felhasználás alatt marad, a testsúly hajlamos csökkenni."
+		},
+		{
+			"title": "Miért nem ez a teljes történet",
+			"text": "A Harvard T.H. Chan Közegészségügyi Iskola szerint a kalóriacsökkentés továbbra is a leghatékonyabb módszer a testsúly szabályozására. Azt is megjegyzik, hogy az étrend minősége, a genetika, a mozgásszegény életmód, a krónikus stressz és a rossz alvás mind hatással van a testsúlyra. A kalóriacél csak kiindulási becslés, a valódi próba az, hogyan reagál a tested több hét alatt."
+		},
+		{
+			"title": "Hogyan használd a gondolatot",
+			"text": "A napi szükségleted az életkortól, a nemtől, a magasságtól, a testsúlytól és az aktivitási szinttől függ, így minden kiszámolt szám csak durva becslés. Két-három hét alatt figyeld a testsúlyod trendjét, ne egyetlen nap alapján reagálj. Ha a trend rossz irányba mozdul, változtasd meg kicsit az adagjaidat, aztán ellenőrizd újra."
+		},
+		{
+			"title": "Példa",
+			"text": "A testsúlyod három héten át ugyanaz marad, miközben hetente háromszor edzel. Ez azt jelzi, hogy a jelenlegi bevitel nagyjából megegyezik a felhasználásoddal. Ha lassan szeretnél fogyni, kicsit csökkentsd az adagjaidat. Ha izomtömeget szeretnél építeni, iktass be naponta egy kis snacket."
+		},
+		{
+			"title": "A TrainUp használata",
+			"text": "A Táplálkozás oldal a profilod alapján napi kalória- és makrotápanyag-célt mutat. Tekintsd becslésnek, és hasonlítsd össze a testsúlynaplóval az Irányítópulton. Ha orvosi problémád van, vagy korábban evészavarral küzdöttél, kérj tanácsot orvostól vagy dietetikustól."
+		}
+	],
+	"sources": [
+		{
+			"label": "Harvard T.H. Chan Iskola: egészséges testsúly",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/"
+		},
+		{
+			"label": "CDC: tápanyagban gazdag ételek fogyasztása",
+			"url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html"
+		},
+		{
+			"label": "ISSN állásfoglalás: diéták és testösszetétel",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5470183/"
+		}
+	]
+}

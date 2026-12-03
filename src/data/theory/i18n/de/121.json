@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Was es ist",
+			"text": "Eine Kalorie ist eine Energieeinheit. Dein Körper braucht Energie, um dich am Leben zu halten, durch den Tag zu kommen und zu trainieren. Liegt die Zufuhr wochenlang über dem Verbrauch, steigt das Gewicht tendenziell. Liegt die Zufuhr wochenlang unter dem Verbrauch, sinkt es tendenziell."
+		},
+		{
+			"title": "Warum das nicht die ganze Wahrheit ist",
+			"text": "Die Harvard T.H. Chan School of Public Health sagt, dass die Reduzierung von Kalorien weiterhin der wirksamste Ansatz zur Gewichtskontrolle ist. Sie weist außerdem darauf hin, dass Ernährungsqualität, Genetik, Bewegungsmangel, chronischer Stress und schlechter Schlaf das Gewicht beeinflussen. Ein Kalorienziel ist eine Schätzung als Ausgangspunkt, und die Reaktion deines Körpers über mehrere Wochen ist der eigentliche Test."
+		},
+		{
+			"title": "So nutzt du die Idee",
+			"text": "Dein täglicher Bedarf hängt von Alter, Geschlecht, Größe, Gewicht und Aktivitätsniveau ab, deshalb ist jede berechnete Zahl nur eine grobe Schätzung. Beobachte den Trend deines Körpergewichts über zwei bis drei Wochen, statt auf einen einzelnen Tag zu reagieren. Wenn sich der Trend in die falsche Richtung bewegt, passe deine Portionen leicht an und prüfe erneut."
+		},
+		{
+			"title": "Beispiel",
+			"text": "Dein Gewicht bleibt drei Wochen lang gleich, während du dreimal pro Woche trainierst. Das deutet darauf hin, dass deine aktuelle Zufuhr ungefähr deinem Verbrauch entspricht. Wenn du langsam abnehmen möchtest, reduziere deine Portionen etwas. Wenn du Muskeln aufbauen möchtest, füge jeden Tag einen kleinen Snack hinzu."
+		},
+		{
+			"title": "Mit TrainUp",
+			"text": "Die Seite Ernährung zeigt dir ein tägliches Kalorien- und Makronährstoffziel auf Basis deines Profils. Betrachte es als Schätzung und vergleiche es mit dem Protokoll deines Körpergewichts auf dem Dashboard. Frage eine Ärztin, einen Arzt oder eine Ernährungsfachkraft um Rat, wenn du eine Erkrankung hast oder in der Vergangenheit eine Essstörung hattest."
+		}
+	],
+	"sources": [
+		{
+			"label": "Harvard T.H. Chan School: gesundes Gewicht",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/"
+		},
+		{
+			"label": "CDC: nährstoffreiche Lebensmittel essen",
+			"url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html"
+		},
+		{
+			"label": "ISSN-Positionspapier: Diäten und Körperzusammensetzung",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5470183/"
+		}
+	]
+}

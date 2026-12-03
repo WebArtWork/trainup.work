@@ -1,4 +1,4 @@
-import { booleanAttribute, Component, inject, input, output } from '@angular/core';
+import { booleanAttribute, Component, computed, inject, input, output, signal } from '@angular/core';
 import { NgOptimizedImage } from '@angular/common';
 import { RouterLink, RouterLinkActive } from '@angular/router';
 import { TranslateDirective } from '@wawjs/ngx-translate';
@@ -23,6 +23,10 @@ export class TopbarComponent {
 
 	/** Show the signed-in user's profile button (app pages); the value is the avatar URL. */
 	readonly profile = input<{ photoUrl?: string | null } | null>(null);
+	/** A photo URL that failed to load (expired or rate-limited); the person icon shows instead. */
+	protected readonly brokenPhoto = signal<string | null>(null);
+	/** Three or more quick-action icons leave no room for the title on phones; it stays for screen readers. */
+	protected readonly crowded = computed(() => this.links().length > 2);
 
 	/** Show the "open app" call to action (marketing pages). */
 	readonly cta = input(false, { transform: booleanAttribute });

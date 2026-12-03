@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Ferro",
+			"text": "Il ferro trasporta l’ossigeno nel sangue. Il NHS britannico indica 8.7 mg al giorno per gli uomini e 14.8 mg per le donne di età compresa tra 19 e 49 anni, soprattutto da carne rossa, fagioli, noci, frutta secca e cereali fortificati. Mestruazioni abbondanti aumentano il rischio di carenza di ferro. Dosi superiori a 20 mg possono causare stitichezza, nausea e dolori di stomaco, quindi assumi integratori di ferro solo dopo che un medico ne ha confermato la necessità."
+		},
+		{
+			"title": "Vitamina D",
+			"text": "La vitamina D sostiene ossa e muscoli. Il NHS consiglia 10 microgrammi al giorno e suggerisce un integratore da circa ottobre a inizio marzo, quando nel Regno Unito il sole è troppo debole per produrla. Pesce grasso, tuorli d’uovo e alimenti fortificati ne forniscono una parte. Il NHS avverte di non assumerne più di 100 microgrammi (4.000 UI) al giorno. Il tuo fabbisogno reale dipende da dove vivi e da quanto sole prendi."
+		},
+		{
+			"title": "Calcio",
+			"text": "Il calcio costruisce le ossa e aiuta i muscoli a contrarsi. Il NHS afferma che gli adulti di età compresa tra 19 e 64 anni hanno bisogno di 700 mg al giorno, che una dieta varia di solito fornisce con latticini, bevande vegetali fortificate, verdure a foglia verde e pesce mangiato con le lische. Assunzioni superiori a 1.500 mg al giorno possono causare dolori di stomaco e diarrea."
+		},
+		{
+			"title": "Esempio",
+			"text": "Un corridore vegetariano che si sente insolitamente stanco da settimane può chiedere al medico un esame del sangue che includa le riserve di ferro. È più sicuro che iniziare un integratore ad alto dosaggio senza saperlo."
+		},
+		{
+			"title": "Usare TrainUp",
+			"text": "La pagina Nutrizione tiene traccia di calorie e macronutrienti, ma non di vitamine e minerali. Se segui una dieta restrittiva, hai mestruazioni abbondanti o ti senti stanco da settimane, chiedi al medico o a un dietista."
+		}
+	],
+	"sources": [
+		{
+			"label": "NHS: ferro",
+			"url": "https://www.nhs.uk/conditions/vitamins-and-minerals/iron/"
+		},
+		{
+			"label": "NHS: vitamina D",
+			"url": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/"
+		},
+		{
+			"label": "NHS: calcio",
+			"url": "https://www.nhs.uk/conditions/vitamins-and-minerals/calcium/"
+		}
+	]
+}

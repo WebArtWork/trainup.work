@@ -1,0 +1,166 @@
+<div class="flex flex-col gap-5">
+	@let stateValue = state();
+	@switch (stateValue) {
+		@case ('loading') {
+			<app-state-message tone="loading" title="Завантажуємо ваш план" />
+		}
+		@case ('error') {
+			<app-state-message
+				tone="error"
+				icon="cloud_off"
+				title="Не вдалося завантажити план"
+				text="Перевірте з’єднання з інтернетом і спробуйте ще раз."
+			>
+				<button class="btn btn-outline" type="button" (click)="load()" translate>
+					Спробувати ще раз
+				</button>
+			</app-state-message>
+		}
+		@case ('ready') {
+			@if (!catalog.exercises().length) {
+				<app-state-message
+					icon="menu_book"
+					title="Каталог вправ ще готується"
+					text="Щойно вправи пройдуть перевірку фахівцем, тут можна буде скласти план."
+				/>
+			} @else if (!plan()) {
+				<app-state-message
+					icon="event_upcoming"
+					title="Складемо ваш план"
+					text="TrainUp підбере вправи під вашу ціль, обладнання, простір і графік на 4 тижні."
+				>
+					<button
+						class="btn btn-primary btn-lg"
+						type="button"
+						[disabled]="generating()"
+						[attr.aria-busy]="generating()"
+						(click)="generate()"
+					>
+						@if (generating()) {
+							<span class="material-symbols-outlined animate-spin text-[20px]" aria-hidden="true">
+								progress_activity
+							</span>
+						}
+						<span translate>Скласти план</span>
+					</button>
+				</app-state-message>
+			} @else {
+				@if (todayDay(); as day) {
+					@if (completed().has(day.index)) {
+						<app-session-card [day]="day" [done]="true" [limit]="3" />
+					}
+				}
+
+				@if (nextDay(); as day) {
+					@if (day !== todayDay()) {
+						<h2 class="font-display text-xl text-[var(--c-text-strong)]" translate>
+							Наступне тренування
+						</h2>
+					}
+					<app-session-card [day]="day" [progress]="progress()">
+						<a class="btn btn-primary btn-lg btn-block" [routerLink]="['/workout', day.index]">
+							<span class="material-symbols-outlined text-[24px]" aria-hidden="true">play_arrow</span>
+							<span translate>Почати тренування</span>
+						</a>
+					</app-session-card>
+				} @else {
+					<app-state-message
+						icon="emoji_events"
+						title="План завершено"
+						text="Ви пройшли всі тренування цього плану. Складіть новий, щоб продовжити."
+					>
+						<button
+							class="btn btn-primary btn-lg"
+							type="button"
+							[disabled]="generating()"
+							(click)="generate()"
+							translate
+						>
+							Скласти новий план
+						</button>
+					</app-state-message>
+				}
+
+				@if (planService.isOutdated()) {
+					<div
+						class="surface flex flex-col gap-3 border-2 border-[var(--c-primary)] p-4 sm:flex-row sm:items-center sm:justify-between"
+						role="status"
+					>
+						<p class="text-sm leading-6 text-[var(--c-text)]" translate>
+							Ваші налаштування змінилися. Оновіть план, щоб наступні тренування їх врахували; виконані тренування збережуться.
+						</p>
+						<button
+							class="btn btn-outline btn-sm shrink-0"
+							type="button"
+							[disabled]="generating()"
+							[attr.aria-busy]="generating()"
+							(click)="generate()"
+							translate
+						>
+							Оновити план
+						</button>
+					</div>
+				}
+
+				@if (planService.needsReview()) {
+					<div
+						class="surface flex flex-col gap-3 border-2 border-[var(--c-error)] p-4 sm:flex-row sm:items-center sm:justify-between"
+						role="status"
+					>
+						<p class="text-sm leading-6 text-[var(--c-text)]" translate>
+							Деякі вправи призупинено через біль, а вони ще є в наступних тренуваннях. Оновіть план, щоб їх замінити.
+						</p>
+						<button
+							class="btn btn-outline btn-sm shrink-0"
+							type="button"
+							[disabled]="generating()"
+							(click)="generate()"
+							translate
+						>
+							Оновити план
+						</button>
+					</div>
+				} @else if (adjustmentSuggestion(); as suggestion) {
+					<div
+						class="surface flex flex-col gap-3 border-2 border-[var(--c-primary)] p-4 sm:flex-row sm:items-center sm:justify-between"
+						role="status"
+					>
+						<p class="text-sm leading-6 text-[var(--c-text)]">
+							@if (suggestion === 'ease') {
+								<span translate>Останні тренування були заважкими. Оновіть план — у ньому буде менше підходів і легше зусилля.</span>
+							} @else if (suggestion === 'progress') {
+								<span translate>Тренування даються легко. Оновіть план, щоб додати по одному підходу.</span>
+							} @else {
+								<span translate>За вашими відгуками навантаження можна повернути до звичайного.</span>
+							}
+						</p>
+						<button
+							class="btn btn-outline btn-sm shrink-0"
+							type="button"
+							[disabled]="generating()"
+							(click)="generate()"
+							translate
+						>
+							Оновити план
+						</button>
+					</div>
+				}
+			}
+
+			@if (infeasibility(); as reason) {
+				<app-plan-infeasibility [infeasibility]="reason" />
+			}
+
+			@if (generateError()) {
+				<p
+					class="surface border-2 border-[var(--c-error)] p-4 text-sm leading-6 text-[var(--c-error)]"
+					role="alert"
+					translate
+				>
+					Не вдалося зберегти план. Перевірте з’єднання та спробуйте ще раз.
+				</p>
+			}
+		}
+		@default never;
+	}
+</div>

@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Pourquoi ils comptent",
+			"text": "Les fibres favorisent la digestion, aident à réguler la faim et la glycémie, et peuvent réduire le risque de maladies cardiaques et de diabète. La Nutrition Source de Harvard fixe l’objectif pour les adultes à 25–35 grammes par jour et note que la plupart des Américains en consomment environ 15. Les fruits et légumes apportent aussi du potassium, de la vitamine C et de nombreux autres nutriments."
+		},
+		{
+			"title": "Quelle quantité",
+			"text": "L’OMS recommande au moins 400 grammes de fruits et légumes par jour. Elle recommande aussi au moins 25 grammes de fibres naturellement présentes dans les aliments. Les céréales complètes, les haricots, les lentilles, les noix et les graines apportent des fibres en plus des fruits et légumes."
+		},
+		{
+			"title": "Augmenter sa consommation",
+			"text": "Augmentez les fibres progressivement sur quelques semaines et buvez suffisamment. Une hausse brutale peut causer des ballonnements et des crampes. Avant une séance intense, un gros repas riche en fibres peut être inconfortable : si c’est le cas, mangez-le plus tard dans la journée."
+		},
+		{
+			"title": "Exemple",
+			"text": "Ajouter une poignée de baies à votre petit-déjeuner, une salade d’accompagnement au déjeuner et des haricots au dîner vous rapproche de votre objectif sans bouleverser vos habitudes."
+		},
+		{
+			"title": "Utiliser TrainUp",
+			"text": "Le journal des repas de la page Nutrition indique si les légumes et les fruits figurent dans la plupart de vos repas. La section Alimentation de la boutique couvre les protéines, les collations et les boissons, donc les produits frais viennent de vos courses habituelles."
+		}
+	],
+	"sources": [
+		{
+			"label": "OMS : alimentation saine",
+			"url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+		},
+		{
+			"label": "Harvard T.H. Chan School : fibres",
+			"url": "https://nutritionsource.hsph.harvard.edu/carbohydrates/fiber/"
+		},
+		{
+			"label": "CDC : manger des aliments riches en nutriments",
+			"url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html"
+		}
+	]
+}

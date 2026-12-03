@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Les portions d’abord",
+			"text": "La FDA conseille de vérifier le nombre de portions contenues dans l’emballage, car chaque chiffre de l’étiquette s’applique à une portion. En manger deux double les calories et les nutriments. La taille de portion est une quantité standard et ne correspond pas à une recommandation de quantité à manger."
+		},
+		{
+			"title": "Valeur quotidienne en pourcentage",
+			"text": "Le %VQ indique la part qu’une portion apporte à un objectif quotidien. La FDA considère que 5 % ou moins est faible et 20 % ou plus est élevé. Visez des %VQ élevés pour les fibres, le calcium, le fer et le potassium, et des %VQ faibles pour les graisses saturées, le sodium et les sucres ajoutés."
+		},
+		{
+			"title": "Sucres et liste des ingrédients",
+			"text": "Les sucres ajoutés figurent séparément des sucres totaux, qui incluent les sucres naturels du lait et des fruits. L’OMS suggère de garder les sucres libres sous 10 % de l’énergie quotidienne. Les ingrédients sont listés du plus présent au moins présent en poids, donc un sucre en haut de la liste en dit long."
+		},
+		{
+			"title": "Exemple",
+			"text": "Une barre de céréales indique 150 calories et 8 grammes de sucres ajoutés par portion, mais l’emballage contient deux barres. Si vous les mangez toutes les deux, vous obtenez 300 calories et 16 grammes de sucres ajoutés. Si votre objectif est les protéines, comparez les protéines par portion entre marques, à taille de portion égale."
+		},
+		{
+			"title": "Utiliser TrainUp",
+			"text": "Lorsque vous enregistrez un aliment emballé sur la page Nutrition, indiquez la quantité que vous avez réellement mangée et non la portion de l’étiquette. La section Alimentation de la boutique liste les protéines, les collations et les boissons, que vous pouvez comparer de la même façon."
+		}
+	],
+	"sources": [
+		{
+			"label": "FDA : comprendre et utiliser l’étiquette Informations nutritionnelles",
+			"url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label"
+		},
+		{
+			"label": "OMS : alimentation saine",
+			"url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+		}
+	]
+}

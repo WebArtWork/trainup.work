@@ -321,3 +321,29 @@ Myths / Міфи
 118. **Myth: Strength Training Makes Women Bulky.** Hormonal and training reasons; realistic muscle gain rates; benefits for women.
 119. **Myth: Cardio Destroys Muscle Gains.** What the interference research shows; how to combine safely.
 120. **Myth: No Pain, No Gain.** Effort vs pain; soreness and progress; why sustainable training wins.
+
+### Nutrition
+
+121. **Energy Balance and Calories.** What a calorie is; intake vs use over weeks; why quality, sleep and stress matter; using the weight trend.
+122. **How Much Protein Active People Need.** 0.8 g/kg minimum vs 1.4–2.0 g/kg for people who train; the plateau near 1.6 g/kg; who should ask a doctor first.
+123. **Spreading Protein Across the Day.** 20–40 g per meal every 3–4 hours; adding protein at breakfast; optional pre-sleep protein.
+124. **Carbohydrates as Training Fuel.** Glycogen; needs rising with training volume; whole-grain choices; example training day.
+125. **Dietary Fats.** What fat does; WHO 15–30% of energy, saturated and trans limits; unsaturated sources; fat before training.
+126. **Fiber, Vegetables and Fruit.** WHO 400 g fruit and vegetables and 25 g fiber; raising fiber gradually.
+127. **Key Micronutrients for Active People.** Iron, vitamin D and calcium: amounts, sources, upper limits; test before supplementing.
+128. **Eating Before Training.** Meal and snack timing; carbohydrate with some protein; familiar foods; avoiding heavy fat and fiber right before.
+129. **Eating After Training.** 20–40 g protein within about two hours; carbohydrate refill when sessions are close together; fluids.
+130. **Eating for Fat Loss While You Train.** Modest deficit; protein and strength training to keep muscle; picking a pattern you can keep; safety notes.
+131. **Eating to Build Muscle.** Training first; protein range; small surplus; patience and tracking the trend.
+132. **Planning and Preparing Meals for the Week.** Plate template; batch cooking; refrigerating within 2 hours; freezing portions.
+133. **Reading Nutrition Labels.** Serving size first; %DV 5% and 20% rules; added sugars; comparing products.
+134. **Estimating Portions Without a Scale.** Hand method rules of thumb; the plate model; checking against labels.
+135. **Creatine.** What it is; 3–5 g per day; optional loading; safety evidence; who should ask a doctor.
+136. **Caffeine and Performance.** 3–6 mg/kg about 60 minutes before; side effects at high doses; sleep; who should ask a doctor.
+137. **Supplements: What Is Worth It and What Is Not.** Protein powder as convenience; creatine and caffeine; weak evidence for most others; third-party testing.
+138. **Sports Drinks and Electrolytes.** What they contain; when they help; sugar and sodium; when water is enough.
+139. **Alcohol and Training.** Effect on muscle protein building after exercise; CDC drinking limits; practical tips.
+140. **Plant-Based Eating for Active People.** Protein variety; vitamin B12, iron, calcium and vitamin D; example day.
+141. **Popular Diet Patterns.** Mediterranean, intermittent fasting and low-carb: what the evidence says and how to choose.
+142. **Myth: Eating Late at Night Makes You Gain Fat.** What the review shows about late meals and snacks; where late eating backfires.
+143. **Under-Eating and Low Energy Availability.** REDs; warning signs; when to see a doctor or sports dietitian.

@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "La méthode de la main",
+			"text": "Une paume (sans les doigts) de viande, de poisson ou de tofu cuit correspond à une portion de protéines type. Un poing ou une main en coupe de riz, de pâtes ou de pommes de terre correspond à une portion de glucides. Deux poings de légumes forment une portion de légumes, et un pouce représente environ une portion d’huile, de beurre de noix ou de fromage. Ce sont des règles empiriques courantes. Ce sont des repères approximatifs, et les personnes plus grandes ont de plus grandes mains et ont généralement besoin de plus de nourriture."
+		},
+		{
+			"title": "Utiliser aussi l’assiette",
+			"text": "L’assiette de l’alimentation saine de Harvard suggère de remplir la moitié de l’assiette de légumes et de fruits, un quart de céréales complètes et un quart de protéines. Elle décrit ces proportions comme approximatives. Ensemble, la main et l’assiette forment une méthode qui fonctionne au restaurant ou chez un ami."
+		},
+		{
+			"title": "Vérifier avec l’étiquette",
+			"text": "Les aliments emballés indiquent une taille de portion, mais la FDA précise qu’une portion est une quantité standard et non une recommandation. Vous pouvez peser une fois quelques aliments que vous mangez souvent, pour voir comment ils se comparent à votre main. Après quelques vérifications, votre coup d’œil s’améliore."
+		},
+		{
+			"title": "Exemple",
+			"text": "Pour le dîner, vous mettez dans l’assiette une paume de saumon, un poing de riz et deux poings de brocolis, puis ajoutez un pouce d’huile d’olive. C’est un repas équilibré en une dizaine de secondes."
+		},
+		{
+			"title": "Utiliser TrainUp",
+			"text": "Utilisez vos estimations à la main lorsque vous enregistrez vos repas sur la page Nutrition. Si les totaux semblent très éloignés de votre objectif pendant une semaine, ajustez la portion d’une demi-paume ou d’un demi-poing et voyez ce que fait la tendance de votre poids."
+		}
+	],
+	"sources": [
+		{
+			"label": "Harvard T.H. Chan School : assiette de l’alimentation saine",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/"
+		},
+		{
+			"label": "FDA : comprendre et utiliser l’étiquette Informations nutritionnelles",
+			"url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label"
+		}
+	]
+}

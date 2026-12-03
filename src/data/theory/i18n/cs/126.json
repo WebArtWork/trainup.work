@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Proč jsou důležité",
+			"text": "Vláknina podporuje trávení, pomáhá regulovat hlad a hladinu cukru v krvi a může snižovat riziko srdečních onemocnění a cukrovky. Harvardský zdroj o výživě uvádí 25–35 gramů denně jako cíl pro dospělé a zmiňuje, že většina Američanů sní zhruba 15 gramů. Ovoce a zelenina dodávají také draslík, vitamin C a mnoho dalších živin."
+		},
+		{
+			"title": "Kolik",
+			"text": "Světová zdravotnická organizace doporučuje alespoň 400 gramů ovoce a zeleniny denně. Doporučuje také alespoň 25 gramů vlákniny přirozeně obsažené v potravinách. Celozrnné výrobky, fazole, čočka, ořechy a semínka přidávají vlákninu nad rámec ovoce a zeleniny."
+		},
+		{
+			"title": "Jak příjem zvýšit",
+			"text": "Vlákninu přidávejte postupně během několika týdnů a pijte dostatek tekutin. Náhlý nárůst může způsobit nadýmání a křeče. Před náročným tréninkem může být velké jídlo bohaté na vlákninu nepříjemné, takže ho jezte spíš později během dne, pokud to zpozorujete."
+		},
+		{
+			"title": "Příklad",
+			"text": "Přidání hrsti bobulí k snídani, malého zeleninového salátu k obědu a fazolí k večeři vás dostane blízko k cíli bez velké změny režimu."
+		},
+		{
+			"title": "Jak používat TrainUp",
+			"text": "Záznam jídel na stránce Výživa ukazuje, zda se zelenina a ovoce objevují ve většině vašich jídel. Sekce Potraviny v Obchodu pokrývá bílkoviny, svačiny a nápoje, takže čerstvé produkty si kupujete v běžném nákupu."
+		}
+	],
+	"sources": [
+		{
+			"label": "WHO: zdravá strava",
+			"url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+		},
+		{
+			"label": "Harvardská škola T. H. Chan: vláknina",
+			"url": "https://nutritionsource.hsph.harvard.edu/carbohydrates/fiber/"
+		},
+		{
+			"label": "CDC: jezte potraviny bohaté na živiny",
+			"url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html"
+		}
+	]
+}

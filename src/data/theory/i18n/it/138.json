@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Cosa contengono",
+			"text": "Le bevande sportive uniscono acqua, zuccheri e sodio. I carboidrati forniscono energia e il sodio aiuta a trattenere i liquidi. La posizione congiunta di Academy of Nutrition and Dietetics, Dietitians of Canada e ACSM tratta le strategie di liquidi e carboidrati per gli atleti e collega il fabbisogno alla durata e all’intensità dell’esercizio."
+		},
+		{
+			"title": "Quando aiutano",
+			"text": "Sono più utili nelle sessioni lunghe, negli sforzi intensi con caldo o in caso di sudorazione molto abbondante. La dichiarazione di posizione NATA sulla reintegrazione dei liquidi afferma che i piani di idratazione devono riflettere la perdita di sudore, l’ambiente e la durata dell’esercizio. Per una sessione in palestra di un’ora o meno, acqua e un normale pasto dopo coprono le esigenze della maggior parte delle persone."
+		},
+		{
+			"title": "Attenzione a",
+			"text": "Le bevande sportive contengono zucchero, e l’OMS suggerisce di mantenere gli zuccheri liberi sotto il 10% dell’energia giornaliera. Bere grandi quantità di qualsiasi liquido oltre la sete può diluire il sodio nel sangue, come spiega la teoria sull’idratazione. Chiedi al medico prima di usare prodotti elettrolitici se hai pressione alta o malattie cardiache o renali."
+		},
+		{
+			"title": "Esempio",
+			"text": "Durante un’escursione di 2 ore con caldo o una corsa lunga, potresti portare una bevanda sportiva o aggiungere uno spuntino salato. In una sessione di forza di 45 minuti, bevi acqua quando hai sete."
+		},
+		{
+			"title": "Usare TrainUp",
+			"text": "La pagina Nutrizione ha un contatore dell’acqua, e la sezione Alimentari dello Store elenca le bevande. Controlla zucchero e sodio sull’etichetta prima di acquistare."
+		}
+	],
+	"sources": [
+		{
+			"label": "Dichiarazione di posizione NATA: reintegrazione di liquidi per persone fisicamente attive",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5634236/"
+		},
+		{
+			"label": "Posizione congiunta su nutrizione e prestazione atletica",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		},
+		{
+			"label": "OMS: dieta sana",
+			"url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+		}
+	]
+}

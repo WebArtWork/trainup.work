@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Börja med en mall",
+			"text": "Harvards tallrik för hälsosam mat föreslår att du fyller halva tallriken med grönsaker och frukt, en fjärdedel med fullkorn och en fjärdedel med protein. Använd den som mönster för varje måltid och välj två eller tre alternativ för varje del under veckan. Tallriken är en grov vägledning, så justera storleken efter din hunger och din träning."
+		},
+		{
+			"title": "Laga i större mängd",
+			"text": "Laga en stor sats av ett sädesslag, till exempel ris, en proteinkälla som kyckling, bönor eller tofu, och en plåt rostade grönsaker. Ha frukt, yoghurt, ägg och konserverad fisk till hands för snabba måltider. CDC rekommenderar att man väljer en mängd olika näringstäta livsmedel och begränsar tillsatt socker, salt och mättat fett."
+		},
+		{
+			"title": "Förvara maten säkert",
+			"text": "CDC säger att man ska kyla ner lättfördärvliga livsmedel inom 2 timmar efter tillagning. Håll kylskåpet på 4 °C (40 °F) eller lägre och värm upp rester till 74 °C (165 °F). Frys portioner som du inte äter inom några dagar."
+		},
+		{
+			"title": "Exempel",
+			"text": "På söndagen kokar du ris, steker kycklinglår, rostar grönsaker och kokar ägg. Du portionerar dem i 4 behållare och fryser 2. Under vardagens lunchar tar det sedan fem minuter."
+		},
+		{
+			"title": "Använda TrainUp",
+			"text": "Måltidsloggen på sidan Kost kan visa vilka måltider som har för lite protein, så att du vet vad du ska förbereda mer av. Store-sektionen Mat har mellanmål och proteinvaror som håller sig bra."
+		}
+	],
+	"sources": [
+		{
+			"label": "Harvard T.H. Chan School: Healthy Eating Plate",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/"
+		},
+		{
+			"label": "CDC: ät näringstäta livsmedel",
+			"url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html"
+		},
+		{
+			"label": "CDC: förebygga matförgiftning",
+			"url": "https://www.cdc.gov/food-safety/prevention/index.html"
+		}
+	]
+}

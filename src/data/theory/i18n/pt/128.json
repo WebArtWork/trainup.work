@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Para que serve",
+			"text": "Comer antes do treino reabastece a sua energia e pode aliviar a fome durante a sessão. A posição oficial da ISSN sobre o momento da ingestão de nutrientes refere que o tamanho e a hora da refeição pré-exercício podem mudar a quantidade que precisa de comer depois. Treinar em jejum é possível em sessões leves e curtas, mas as sessões intensas ou longas costumam correr melhor com comida."
+		},
+		{
+			"title": "Momento",
+			"text": "Um guia prático comum é uma refeição completa cerca de 2–4 horas antes do treino e um pequeno lanche na hora que antecede. Os estômagos variam, por isso use isto como ponto de partida. Alimentos ricos em gordura e em fibra digerem-se devagar e podem causar desconforto se comidos mesmo antes de um esforço intenso."
+		},
+		{
+			"title": "O que comer",
+			"text": "Escolha sobretudo hidratos de carbono com um pouco de proteína, como aveia com leite, torrada com ovo, iogurte com fruta ou uma banana com um punhado de frutos secos. Mantenha alimentos familiares. A posição conjunta da Academy of Nutrition and Dietetics, da Dietitians of Canada e do ACSM insiste em praticar as estratégias alimentares durante o treino, para que não sejam uma surpresa num dia mais importante."
+		},
+		{
+			"title": "Exemplo",
+			"text": "Se treina depois do trabalho às 18h00, almoce por volta das 13h00 e coma uma banana com iogurte por volta das 17h00. Se treina às 7h00 e não consegue comer muito, uma banana e um copo de leite podem chegar."
+		},
+		{
+			"title": "Como usar o TrainUp",
+			"text": "As dicas dos dias de treino na página de Nutrição podem lembrá-lo de comer antes da sessão. Registe o lanche e anote depois como se sentiu, para perceber o que funciona para si."
+		}
+	],
+	"sources": [
+		{
+			"label": "Posição oficial da ISSN: momento da ingestão de nutrientes",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/"
+		},
+		{
+			"label": "Posição conjunta sobre nutrição e desempenho desportivo",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

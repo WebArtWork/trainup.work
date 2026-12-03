@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Wo die Belege gut sind",
+			"text": "Eine Metaanalyse von 2018 ergab, dass Eiweißergänzung die Zuwächse an Muskelkraft und Muskelmasse beim Krafttraining verbessert. Eiweißpulver ist einfach eine bequeme Eiweißquelle, und Essen wirkt genauso gut. Die ISSN-Positionspapiere unterstützen Kreatinmonohydrat und Koffein für die Leistung, wie in den Theorien zu Kreatin und Koffein beschrieben."
+		},
+		{
+			"title": "Wo sie schwach sind",
+			"text": "Die gemeinsame Position der Academy of Nutrition and Dietetics, der Dietitians of Canada und des ACSM rät Sportlerinnen und Sportlern, sich für individuelle Beratung, auch zu Nahrungsergänzungsmitteln, an eine Ernährungsberatung mit anerkannter Qualifikation zu wenden. Fatburner, Testosteronbooster, die meisten Aminosäureprodukte und viele Multivitamin-Mischungen haben für gesunde Menschen kaum gute Belege, und manche enthalten Stimulanzien."
+		},
+		{
+			"title": "Qualität und Sicherheit",
+			"text": "Nahrungsergänzungsmittel werden weniger streng kontrolliert als Medikamente, und Produkte können Mengen enthalten, die von der Angabe abweichen, oder Inhaltsstoffe, die nicht deklariert sind. Wähle nach Möglichkeit Produkte, die von einer unabhängigen Stelle geprüft wurden. Frag deine Ärztin oder deinen Arzt, bevor du Präparate nimmst, wenn du Medikamente einnimmst, eine Erkrankung hast, schwanger bist oder unter 18 Jahre alt bist."
+		},
+		{
+			"title": "Beispiel",
+			"text": "Eine Studentin, der es schwerfällt, auf 100 Gramm Eiweiß zu kommen, kauft schlichtes Wheyprotein-Pulver und rührt eine Portion in ihr Frühstückshaferflocken. Den Fatburner, der schnelle Ergebnisse verspricht, lässt sie weg."
+		},
+		{
+			"title": "Mit TrainUp",
+			"text": "Der Bereich Lebensmittel im Store enthält Eiweißprodukte. Nutze sie, um Lücken zu füllen, vergleiche auf dem Etikett das Eiweiß pro Portion und den zugesetzten Zucker, und lass echte Mahlzeiten die Basis bleiben."
+		}
+	],
+	"sources": [
+		{
+			"label": "Metaanalyse 2018 zu Eiweißergänzung und Krafttraining",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/28698222/"
+		},
+		{
+			"label": "ISSN-Positionspapier: Eiweiß und Bewegung",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Gemeinsame Position zu Ernährung und sportlicher Leistung",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

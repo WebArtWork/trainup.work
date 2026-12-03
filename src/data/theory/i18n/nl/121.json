@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Wat het is",
+			"text": "Een calorie is een eenheid van energie. Je lichaam gebruikt energie om je in leven te houden, om door de dag te komen en om te trainen. Als de inname weken lang hoger ligt dan het verbruik, neemt je gewicht meestal toe. Als de inname weken lang lager ligt dan het verbruik, neemt het gewicht meestal af."
+		},
+		{
+			"title": "Waarom het niet het hele verhaal is",
+			"text": "De Harvard T.H. Chan School of Public Health zegt dat minder calorieën eten nog steeds de meest effectieve aanpak is om je gewicht te beheersen. Ze wijst er ook op dat voedingskwaliteit, genetica, weinig bewegen, chronische stress en slechte slaap allemaal invloed hebben op het gewicht. Een calorierdoel is een schatting om mee te beginnen, en de reactie van je lichaam over meerdere weken is de echte test."
+		},
+		{
+			"title": "Zo gebruik je het idee",
+			"text": "Je dagelijkse behoefte hangt af van leeftijd, geslacht, lengte, gewicht en activiteitenniveau, dus elk berekend getal is een ruwe schatting. Let op de trend van je lichaamsgewicht over twee tot drie weken, in plaats van op één dag te reageren. Als de trend de verkeerde kant op gaat, pas je porties een beetje aan en controleer het opnieuw."
+		},
+		{
+			"title": "Voorbeeld",
+			"text": "Je gewicht blijft drie weken gelijk terwijl je drie keer per week traint. Dat suggereert dat je huidige inname ongeveer overeenkomt met wat je verbruikt. Wil je langzaam afvallen, dan kun je je porties iets verkleinen. Wil je spiermassa opbouwen, voeg dan elke dag een klein tussendoortje toe."
+		},
+		{
+			"title": "Met TrainUp",
+			"text": "De Voedingspagina toont een dagelijks doel voor calorieën en macro's op basis van je profiel. Zie het als een schatting en vergelijk het met het gewichtslogboek op je Dashboard. Vraag een arts of diëtist om advies als je een medische aandoening hebt of in het verleden een eetstoornis had."
+		}
+	],
+	"sources": [
+		{
+			"label": "Harvard T.H. Chan School: gezond gewicht",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/"
+		},
+		{
+			"label": "CDC: voedingsrijke voedingsmiddelen eten",
+			"url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html"
+		},
+		{
+			"label": "ISSN-positionstandpunt: diëten en lichaamssamenstelling",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5470183/"
+		}
+	]
+}

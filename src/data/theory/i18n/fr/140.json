@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Muscle et protéines",
+			"text": "Une étude de 2021 a montré qu’un régime végétal riche en protéines (environ 1.6 g/kg par jour, avec des protéines de soja) soutient les gains de force et de masse musculaires aussi bien qu’un régime mixte à apport protéique égal, chez de jeunes hommes non entraînés. La Nutrition Source de Harvard note que les protéines végétales manquent souvent de certains acides aminés essentiels lorsqu’elles sont seules, et que la variété de légumineuses, de noix, de graines et de céréales complètes comble ce manque. Les aliments protéinés végétaux sont généralement moins riches en protéines, donc vous aurez peut-être besoin de plus grandes portions."
+		},
+		{
+			"title": "Nutriments à surveiller",
+			"text": "Le NHS indique que la vitamine B12 ne se trouve naturellement ni dans les fruits, ni dans les légumes, ni dans les céréales, donc les personnes végétaliennes risquent de ne pas en avoir assez. Utilisez des aliments enrichis ou un complément, et demandez à votre médecin ou à un diététicien une prise de sang. Le fer des haricots, des noix et des fruits secs est moins bien absorbé que celui de la viande, et la théorie sur le fer couvre les risques d’apports trop faibles ou trop élevés. Le calcium et la vitamine D méritent aussi un contrôle."
+		},
+		{
+			"title": "Couvrir ses besoins",
+			"text": "Construisez vos repas autour du tofu, du tempeh, des lentilles, des haricots, du lait de soja et des pois, avec des céréales et des noix. Mangez suffisamment au total, car les aliments végétaux riches en fibres rassasient vite."
+		},
+		{
+			"title": "Exemple",
+			"text": "Une personne végétalienne de 70 kg qui s’entraîne vise environ 110 grammes de protéines par jour : une brouillade de tofu au petit-déjeuner, une soupe de lentilles au déjeuner, du tempeh et du riz au dîner, et un yaourt de soja en collation. Elle prend un complément de B12."
+		},
+		{
+			"title": "Utiliser TrainUp",
+			"text": "Le journal des repas de la page Nutrition indique vos protéines par repas, et la section Alimentation de la boutique peut aider à combler les manques. Demandez l’aide d’un diététicien si vous êtes enceinte, âgée de moins de 18 ans ou si vous vous entraînez intensément."
+		}
+	],
+	"sources": [
+		{
+			"label": "Étude de 2021 sur les régimes végétaux et omnivores et l’entraînement en résistance",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/33599941/"
+		},
+		{
+			"label": "NHS : vitamine B12",
+			"url": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-b/"
+		},
+		{
+			"label": "Harvard T.H. Chan School : protéines",
+			"url": "https://nutritionsource.hsph.harvard.edu/what-should-you-eat/protein/"
+		}
+	]
+}

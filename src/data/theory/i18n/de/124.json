@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Was Kohlenhydrate bewirken",
+			"text": "Muskelglykogen versorgt wiederholte harte Sätze, Intervalle und lange Einheiten mit Energie. Wenn es knapp wird, fühlt sich das Training oft schwerer an und du wirst womöglich langsamer. Brot, Reis, Nudeln, Haferflocken, Kartoffeln, Obst und Hülsenfrüchte sind übliche Quellen."
+		},
+		{
+			"title": "Wie viel",
+			"text": "Das ISSN-Positionspapier zum Timing von Nährstoffen sagt, dass die Glykogenspeicher mit einer sehr hohen Zufuhr von etwa 8–12 Gramm pro Kilogramm und Tag maximal gefüllt werden. Dieses Niveau gilt für Sportlerinnen und Sportler, die mehrere Stunden am Tag trainieren. Wer drei oder vier normale Einheiten pro Woche absolviert, braucht deutlich weniger. Die gemeinsame Position der Academy of Nutrition and Dietetics, der Dietitians of Canada und des ACSM richtet die Kohlenhydratzufuhr nach dem Trainingsumfang aus und nennt keine feste Zahl."
+		},
+		{
+			"title": "Qualität",
+			"text": "Der Harvard Healthy Eating Plate empfiehlt, etwa ein Viertel des Tellers mit Vollkornprodukten zu füllen, und Getreide in unverarbeiteter Form wie Haferflocken, Vollkornreis und Quinoa zu wählen. Raffinierte Lebensmittel und zuckerhaltige Getränke können in harte Einheiten passen, sollten aber nicht den größten Teil deiner Kohlenhydrate ausmachen."
+		},
+		{
+			"title": "Beispiel",
+			"text": "An einem Tag mit einem abendlichen Lauf könntest du zum Frühstück Haferflocken mit Obst essen, mittags Reis mit Bohnen und vor dem Lauf eine Banane. Danach folgt eine Mahlzeit mit Kartoffeln oder Nudeln."
+		},
+		{
+			"title": "Mit TrainUp",
+			"text": "Die Seite Ernährung zeigt ein Kohlenhydratziel neben Eiweiß und Fett. An Trainingstagen können dich die Tipps daran erinnern, vor und nach der Einheit genug zu essen."
+		}
+	],
+	"sources": [
+		{
+			"label": "ISSN-Positionspapier: Timing von Nährstoffen",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/"
+		},
+		{
+			"label": "Gemeinsame Position zu Ernährung und sportlicher Leistung",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		},
+		{
+			"label": "Harvard T.H. Chan School: Healthy Eating Plate",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/"
+		}
+	]
+}

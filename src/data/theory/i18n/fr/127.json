@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Fer",
+			"text": "Le fer transporte l’oxygène dans le sang. Le NHS britannique indique 8.7 mg par jour pour les hommes et 14.8 mg pour les femmes âgées de 19 à 49 ans, provenant surtout de la viande rouge, des haricots, des noix, des fruits secs et des céréales enrichies. Des règles abondantes augmentent le risque de carence en fer. Des doses supérieures à 20 mg peuvent provoquer constipation, nausées et douleurs d’estomac, donc ne prenez des compléments de fer qu’une fois qu’un médecin a confirmé le besoin."
+		},
+		{
+			"title": "Vitamine D",
+			"text": "La vitamine D soutient les os et les muscles. Le NHS recommande 10 microgrammes par jour et suggère un complément d’environ octobre à début mars, période pendant laquelle le soleil est trop faible au Royaume-Uni pour la produire. Le poisson gras, les jaunes d’œufs et les aliments enrichis en apportent une partie. Le NHS met en garde contre une prise de plus de 100 microgrammes (4 000 UI) par jour. Vos besoins réels dépendent de votre lieu de vie et de votre exposition au soleil."
+		},
+		{
+			"title": "Calcium",
+			"text": "Le calcium construit les os et aide les muscles à se contracter. Le NHS indique que les adultes de 19 à 64 ans ont besoin de 700 mg par jour, ce qu’une alimentation variée fournit en général grâce aux produits laitiers, aux boissons végétales enrichies, aux légumes verts et au poisson consommé avec les arêtes. Des apports supérieurs à 1 500 mg par jour peuvent causer des douleurs d’estomac et de la diarrhée."
+		},
+		{
+			"title": "Exemple",
+			"text": "Un coureur végétarien qui se sent anormalement fatigué depuis des semaines peut demander à son médecin une prise de sang incluant les réserves de fer. C’est plus sûr que de commencer une supplémentation à forte dose sans savoir."
+		},
+		{
+			"title": "Utiliser TrainUp",
+			"text": "La page Nutrition suit les calories et les macronutriments, mais pas les vitamines ni les minéraux. Si votre alimentation est restrictive, si vos règles sont abondantes ou si vous vous sentez fatigué depuis des semaines, consultez votre médecin ou un diététicien."
+		}
+	],
+	"sources": [
+		{
+			"label": "NHS : fer",
+			"url": "https://www.nhs.uk/conditions/vitamins-and-minerals/iron/"
+		},
+		{
+			"label": "NHS : vitamine D",
+			"url": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/"
+		},
+		{
+			"label": "NHS : calcium",
+			"url": "https://www.nhs.uk/conditions/vitamins-and-minerals/calcium/"
+		}
+	]
+}

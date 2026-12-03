@@ -34,7 +34,8 @@
 		"safety": "Bezpieczeństwo i ograniczenia",
 		"groups": "Grupy szczególne",
 		"progress": "Śledzenie postępów",
-		"myths": "Mity"
+		"myths": "Mity",
+		"nutrition": "Odżywianie"
 	},
 	"theories": {
 		"1": {
@@ -516,6 +517,98 @@
 		"120": {
 			"title": "Mit: bez bólu nie ma efektów",
 			"short": "Wysiłek i stopniowo trudniejszy trening budują sprawność, ale nie potrzebujesz bólu ani silnej bolesności, by się poprawiać. Dąż do wyzwania, które kontrolujesz, dobrej techniki i regeneracji, a sukcesu nie mierz tym, ile cierpisz."
+		},
+		"121": {
+			"title": "Bilans energetyczny i kalorie",
+			"short": "Kaloria to energia zawarta w jedzeniu, a trend Twojej wagi w czasie pokazuje, jak Twoje spożycie ma się do tego, co organizm zużywa. Jedzenie ponad zapotrzebowanie zwykle dodaje kilogramów, a jedzenie poniżej zapotrzebowania zwykle je odejmuje. Na apetyt i wyniki wpływają jednak także jakość jedzenia, sen i stres."
+		},
+		"122": {
+			"title": "Ile białka potrzebują aktywni ludzie",
+			"short": "Większość zdrowych osób regularnie ćwiczących dobrze funkcjonuje przy około 1,4–2,0 grama białka na kilogram masy ciała dziennie. Powyżej mniej więcej 1,6 g/kg większość osób zyskuje niewiele dodatkowej masy mięśniowej, więc więcej nie znaczy automatycznie lepiej."
+		},
+		"123": {
+			"title": "Rozłożenie białka w ciągu dnia",
+			"short": "Najważniejsza jest suma białka za cały dzień. Jeśli możesz, rozłóż ją na trzy lub cztery posiłki po około 20–40 gramów, a mięśnie dostaną regularny materiał budulcowy. To rozsądny nawyk, a nie sztywna zasada."
+		},
+		"124": {
+			"title": "Węglowodany jako paliwo do treningu",
+			"short": "Węglowodany są magazynowane w mięśniach i wątrobie jako glikogen i są głównym paliwem przy intensywnym i długim wysiłku. Większość osób trenujących kilka razy w tygodniu potrzebuje umiarkowanej ilości, a zapotrzebowanie rośnie wraz z objętością treningu."
+		},
+		"125": {
+			"title": "Tłuszcze w diecie",
+			"short": "Tłuszcz dostarcza niezbędnych kwasów tłuszczowych, pomaga wchłaniać niektóre witaminy i sprawia, że posiłki dają sytość. Liczy się rodzaj tłuszczu bardziej niż etykieta „niskotłuszczowy”."
+		},
+		"126": {
+			"title": "Błonnik, warzywa i owoce",
+			"short": "Warzywa, owoce i inne produkty roślinne dostarczają błonnika, witamin i minerałów, które wspierają zdrowie i regenerację. WHO zaleca co najmniej 400 gramów owoców i warzyw oraz co najmniej 25 gramów błonnika dziennie."
+		},
+		"127": {
+			"title": "Kluczowe mikroskładniki dla aktywnych osób",
+			"short": "Żelazo, witamina D i wapń to mikroskładniki, o które aktywni ludzie pytają najczęściej. Zróżnicowana dieta pokrywa większość potrzeb, a badanie krwi pokaże, czy faktycznie masz niedobór."
+		},
+		"128": {
+			"title": "Jedzenie przed treningiem",
+			"short": "Posiłek lub przekąska z węglowodanami i odrobiną białka przed treningiem pomaga zacząć z zapasem paliwa. Wybieraj jedzenie, które dobrze znosi Twój żołądek, i testuj je na zwykłych treningach, nigdy po raz pierwszy w ciężki dzień."
+		},
+		"129": {
+			"title": "Jedzenie po treningu",
+			"short": "Po treningu posiłek z białkiem i węglowodanami pomaga mięśniom się odbudować i uzupełnić zapasy paliwa. Pośpiech, by wypić koktajl w ciągu minut, ma mniejsze znaczenie niż dobre jedzenie przez kolejne kilka godzin."
+		},
+		"130": {
+			"title": "Jedzenie na redukcję podczas treningu",
+			"short": "Aby stracić tkankę tłuszczową, musisz jeść trochę mniej, niż zużywasz. Utrzymanie wysokiego spożycia białka i kontynuowanie treningu siłowego pomaga zachować mięśnie. Mały, stały deficyt łatwiej wytrzymać i mniej zaszkodzi treningowi niż dieta drastyczna."
+		},
+		"131": {
+			"title": "Jedzenie na budowę mięśni",
+			"short": "Mięśnie rosną, gdy trenujesz je mocno, jesz wystarczająco dużo białka i dostarczasz odpowiednią całkowitą energię, by wspierać nową tkankę. Celuj w około 1,4–2,0 g/kg białka, regularne posiłki i niewielką nadwyżkę kalorii. Bądź cierpliwy."
+		},
+		"132": {
+			"title": "Planowanie i przygotowanie posiłków na tydzień",
+			"short": "Odrobina planowania znacznie ułatwia zjedzenie wystarczającej ilości białka i warzyw w napięte dni. Ugotuj kilka podstaw od razu, bezpiecznie je przechowuj i mieszaj przez tydzień."
+		},
+		"133": {
+			"title": "Czytanie etykiet żywieniowych",
+			"short": "Etykieta mówi, co jest w jednej porcji, a porcja jest często mniejsza niż to, co faktycznie zjadasz. Najpierw sprawdź wielkość porcji, potem kalorie, białko, błonnik i dodane cukry."
+		},
+		"134": {
+			"title": "Szacowanie porcji bez wagi",
+			"short": "Dłoń jest zawsze z Tobą i rośnie razem z ciałem, więc jest wygodną przybliżoną miarą porcji. Dłoń białka, pięść węglowodanów i kciuk tłuszczu dają szybki szacunek, gdy nie możesz zważyć jedzenia."
+		},
+		"135": {
+			"title": "Kreatyna",
+			"short": "Monohydrat kreatyny to jeden z najlepiej przebadanych suplementów sportowych. Może poprawić zdolność do wysiłku o wysokiej intensywności i przyrost beztłuszczowej masy u zdrowych dorosłych. Typowa dawka to 3–5 gramów dziennie, a osoby z chorobami nerek powinny najpierw zapytać lekarza."
+		},
+		"136": {
+			"title": "Kofeina a wydolność",
+			"short": "Kofeina może poprawić wytrzymałość, siłę i czujność w dawkach około 3–6 mg na kilogram masy ciała, przyjętych mniej więcej godzinę przed ćwiczeniami. Wyższe dawki dokładają skutków ubocznych zamiast korzyści, a kofeina późnym popołudniem może zabrać sen."
+		},
+		"137": {
+			"title": "Suplementy: co się opłaca, a co nie",
+			"short": "Na pierwszym miejscu jest jedzenie, a tylko kilka suplementów ma dobre dowody: odżywka białkowa dla wygody, kreatyna i kofeina dla wydolności. Większość pozostałych produktów nie ma potwierdzonej skuteczności, a jakość różni się między markami."
+		},
+		"138": {
+			"title": "Napoje sportowe i elektrolity",
+			"short": "Napoje sportowe dostarczają płyny, węglowodany i sód, co może pomóc podczas długich lub gorących sesji. Przy zwykłym treningu trwającym godzinę lub krócej zwykle wystarcza woda."
+		},
+		"139": {
+			"title": "Alkohol a trening",
+			"short": "Alkohol może spowalniać regenerację mięśni po wysiłku, a CDC zauważa, że nawet umiarkowane picie wiąże się z ryzykiem zdrowotnym w porównaniu z abstynencją. Jeśli pijesz, rób to z umiarem i z dala od godzin tuż po treningu."
+		},
+		"140": {
+			"title": "Dieta roślinna dla aktywnych osób",
+			"short": "Dobrze zaplanowana dieta roślinna może wspierać trening i przyrost mięśni. Jedz różne źródła białka, wystarczającą ilość jedzenia i wiarygodne źródło witaminy B12."
+		},
+		"141": {
+			"title": "Popularne wzorce diet",
+			"short": "Dieta śródziemnomorska, post przerywany i dieta niskowęglowodanowa mogą działać u niektórych osób, a żaden pojedynczy wzorzec nie jest najlepszy dla wszystkich. Najważniejsze, by dawał dość białka i energii do treningu i żebyś mógł/mogła go utrzymać."
+		},
+		"142": {
+			"title": "Mit: jedzenie późno w nocy powoduje tycie",
+			"short": "Sam zegar nie zamienia jedzenia w tłuszcz. Najbardziej liczy się to, co jesz w ciągu całego dnia, choć duże późne posiłki mogą u niektórych osób dodać kalorie i zakłócić sen."
+		},
+		"143": {
+			"title": "Zbyt mało jedzenia i niska dostępność energii",
+			"short": "Jeśli jesz za mało w stosunku do ilości treningu, organizm może zabraknąć energii na podstawowe funkcje. Nazywa się to niską dostępnością energii i może prowadzić do zespołu REDs (względny deficyt energii w sporcie). Utrzymujące się sygnały ostrzegawcze są powodem do wizyty u lekarza."
 		}
 	}
 }

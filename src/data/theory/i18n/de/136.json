@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Was die Forschung zeigt",
+			"text": "Das ISSN-Positionspapier berichtet, dass Koffein die sportliche Leistung bei 3–6 mg/kg Körpermasse zuverlässig verbessert. Niedrigere Dosen, vielleicht schon ab 2 mg/kg, können trotzdem helfen. Der übliche Zeitpunkt liegt etwa 60 Minuten vor der Belastung, koffeinhaltiger Kaugummi kann schneller wirken."
+		},
+		{
+			"title": "Zu viel",
+			"text": "Das ISSN-Positionspapier sagt, dass sehr hohe Dosen wie 9 mg/kg eine hohe Rate an Nebenwirkungen mit sich bringen und für den Nutzen nicht nötig sind. Zittern, Herzrasen, Magenbeschwerden und Angst sind die üblichen Beschwerden. Koffein wirkt bei Menschen unterschiedlich, unter anderem wegen der Genetik. Fang deshalb niedrig an und beobachte, wie du reagierst."
+		},
+		{
+			"title": "Schlaf",
+			"text": "Koffein bleibt stundenlang im Körper, daher kann eine späte Dosis den Schlaf stören, was der Erholung schadet. Trainierst du abends, verzichte darauf oder nimm nur eine kleine Menge. Frag zuerst deine Ärztin oder deinen Arzt, wenn du schwanger bist, eine Herzerkrankung, Bluthochdruck oder Angststörungen hast."
+		},
+		{
+			"title": "Beispiel",
+			"text": "Eine Person mit 70 kg würde im Bereich von 3–6 mg/kg etwa 210–420 mg bekommen, das entspricht ungefähr einem großen Kaffee oder zwei. Probiere zuerst 2 mg/kg (etwa 140 mg) und notiere, wie die Einheit und dein Schlaf verlaufen sind."
+		},
+		{
+			"title": "Mit TrainUp",
+			"text": "Auf der Seite Ernährung gibt es einen Wassertracker, und der Bereich Lebensmittel im Store listet Getränke auf. Prüfe den Koffeingehalt auf dem Etikett, denn Energydrinks und Pre-Workout-Produkte unterscheiden sich stark."
+		}
+	],
+	"sources": [
+		{
+			"label": "ISSN-Positionspapier: Koffein und sportliche Leistung",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7777221/"
+		},
+		{
+			"label": "Gemeinsame Position zu Ernährung und sportlicher Leistung",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

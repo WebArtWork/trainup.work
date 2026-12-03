@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "O que fazem os hidratos de carbono",
+			"text": "O glicogénio muscular alimenta séries intensas repetidas, intervalos e sessões longas. Quando fica baixo, o treino costuma parecer mais pesado e pode abrandar. Pão, arroz, massa, aveia, batatas, fruta e leguminosas são fontes comuns."
+		},
+		{
+			"title": "Quanto",
+			"text": "A posição oficial da ISSN sobre o momento da ingestão de nutrientes diz que as reservas de glicogénio são maximizadas com uma ingestão muito elevada de cerca de 8–12 gramas por quilo por dia. Esse nível destina-se a atletas que treinam várias horas por dia. Quem faz três ou quatro sessões normais por semana precisa de muito menos. A posição conjunta da Academy of Nutrition and Dietetics, da Dietitians of Canada e do ACSM ajusta a ingestão de hidratos de carbono à quantidade de treino e não indica um número fixo."
+		},
+		{
+			"title": "Qualidade",
+			"text": "O Prato Saudável de Harvard sugere encher cerca de um quarto do prato com cereais integrais e escolher cereais inteiros como aveia, arroz integral e quinoa. Os alimentos refinados e as bebidas açucaradas podem caber em torno das sessões exigentes, mas não devem constituir a maior parte dos seus hidratos de carbono."
+		},
+		{
+			"title": "Exemplo",
+			"text": "Num dia com corrida ao fim da tarde, pode comer aveia com fruta ao pequeno-almoço, almoçar arroz com feijão e comer uma banana antes de sair. Depois da corrida, acrescente uma refeição com batata ou massa."
+		},
+		{
+			"title": "Como usar o TrainUp",
+			"text": "A página de Nutrição mostra um objetivo de hidratos de carbono ao lado da proteína e da gordura. Nos dias de treino, as suas dicas podem lembrá-lo de comer o suficiente antes e depois da sessão."
+		}
+	],
+	"sources": [
+		{
+			"label": "Posição oficial da ISSN: momento da ingestão de nutrientes",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/"
+		},
+		{
+			"label": "Posição conjunta sobre nutrição e desempenho desportivo",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		},
+		{
+			"label": "Escola T.H. Chan de Harvard: Prato Saudável",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/"
+		}
+	]
+}

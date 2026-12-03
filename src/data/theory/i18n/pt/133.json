@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Primeiro as porções",
+			"text": "A FDA aconselha a verificar quantas porções contém a embalagem, porque cada número do rótulo se aplica a uma porção. Comer duas porções duplica as calorias e os nutrientes. O tamanho da porção é uma quantidade padrão e não uma recomendação de quanto comer."
+		},
+		{
+			"title": "Valor diário percentual",
+			"text": "A %VD indica quanto uma porção contribui para um objetivo diário. A FDA diz que 5% ou menos é baixo e 20% ou mais é alto. Procure uma %VD mais alta em fibra, cálcio, ferro e potássio, e mais baixa em gordura saturada, sódio e açúcares adicionados."
+		},
+		{
+			"title": "Açúcares e lista de ingredientes",
+			"text": "Os açúcares adicionados são indicados à parte dos açúcares totais, que incluem os açúcares naturais do leite e da fruta. A OMS sugere manter os açúcares livres abaixo de 10% da energia diária. Os ingredientes são listados do que tem mais peso para o que tem menos, por isso um açúcar perto do início da lista diz-lhe algo."
+		},
+		{
+			"title": "Exemplo",
+			"text": "Uma barra de granola indica 150 calorias e 8 gramas de açúcar adicionado por porção, mas a embalagem tem duas barras. Se comer as duas, ficam 300 calorias e 16 gramas de açúcar adicionado. Se o seu objetivo for a proteína, compare a proteína por porção entre marcas com o mesmo tamanho de porção."
+		},
+		{
+			"title": "Como usar o TrainUp",
+			"text": "Quando registar um alimento embalado na página de Nutrição, introduza a quantidade que comeu de facto, e não a porção do rótulo. A secção Alimentação da Loja lista proteínas, lanches e bebidas, e pode compará-los da mesma forma."
+		}
+	],
+	"sources": [
+		{
+			"label": "FDA: como compreender e usar o rótulo nutricional",
+			"url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label"
+		},
+		{
+			"label": "OMS: alimentação saudável",
+			"url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+		}
+	]
+}

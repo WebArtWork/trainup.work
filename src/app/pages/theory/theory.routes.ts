@@ -22,6 +22,8 @@ export const THEORY_ROUTES: Routes = [
 			image: buildAbsoluteUrl(companyProfile.siteUrl, `/seo/theory/${theory.slug}.jpg`),
 			title: texts.theories[theory.n].title,
 			description: shorten(texts.theories[theory.n].short),
+			// The app area defaults to noindex; the theory pages are public.
+			robots: 'index, follow',
 		},
 	},
 	loadComponent: () => import('./theory-page.component').then((m) => m.TheoryPageComponent),
@@ -34,11 +36,14 @@ export const THEORIES_ROUTES: Routes = [
 		path: '',
 		pathMatch: 'full',
 		data: {
+			barTitle: true,
+			filters: 'theories',
 			meta: {
 				...buildRouteMeta(companyProfile, '/theories'),
 				image: buildAbsoluteUrl(companyProfile.siteUrl, '/seo/theories.jpg'),
 				title: texts.ui['title'],
 				description: shorten(texts.ui['intro']),
+				robots: 'index, follow',
 			},
 		},
 		loadComponent: () => import('./theories.component').then((m) => m.TheoriesComponent),

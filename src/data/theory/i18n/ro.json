@@ -34,7 +34,8 @@
 		"safety": "Siguranță și limitări",
 		"groups": "Grupuri specifice",
 		"progress": "Urmărirea progresului",
-		"myths": "Mituri"
+		"myths": "Mituri",
+		"nutrition": "Nutriție"
 	},
 	"theories": {
 		"1": {
@@ -516,6 +517,98 @@
 		"120": {
 			"title": "Mit: fără durere nu există progres",
 			"short": "Efortul și antrenamentul treptat mai greu dezvoltă condiția fizică, dar nu ai nevoie de durere sau de febră musculară severă ca să te îmbunătățești. Țintește o provocare pe care o poți controla, tehnică bună și refacere, și nu măsura succesul prin cât suferi."
+		},
+		"121": {
+			"title": "Echilibrul energetic și caloriile",
+			"short": "Caloriile sunt energia din alimente, iar tendința greutății tale în timp reflectă cum se compară aportul cu ceea ce folosește corpul tău. Când mănânci mai mult decât consumi, greutatea tinde să crească, iar când mănânci mai puțin, tinde să scadă. Calitatea alimentelor, somnul și stresul modelează, de asemenea, pofta de mâncare și rezultatele."
+		},
+		"122": {
+			"title": "Câte proteine au nevoie persoanele active",
+			"short": "Majoritatea persoanelor sănătoase care se antrenează regulat se descurcă bine cu aproximativ 1,4–2,0 grame de proteine pe kilogram de greutate corporală pe zi. Depășirea a aproximativ 1,6 g/kg adaugă puțin mușchi în plus pentru majoritatea oamenilor, deci mai mult nu înseamnă automat mai bine."
+		},
+		"123": {
+			"title": "Distribuirea proteinelor pe parcursul zilei",
+			"short": "Totalul zilnic de proteine contează cel mai mult. Dacă poți, împărțirea lui în trei sau patru mese de aproximativ 20–40 de grame fiecare oferă mușchilor tăi material de construcție constant și este un obicei rezonabil, nu o regulă strictă."
+		},
+		"124": {
+			"title": "Carbohidrații ca sursă de energie pentru antrenament",
+			"short": "Carbohidrații sunt stocați în mușchi și în ficat sub formă de glicogen și sunt principala sursă de energie pentru eforturile intense și lungi. Majoritatea oamenilor care se antrenează de câteva ori pe săptămână au nevoie de o cantitate moderată, iar nevoile cresc odată cu volumul antrenamentului."
+		},
+		"125": {
+			"title": "Grăsimile din alimentație",
+			"short": "Grăsimile furnizează acizi grași esențiali, te ajută să absorbi unele vitamine și țin mesele sățioase. Tipul de grăsime contează mai mult decât o etichetă cu «puține grăsimi», iar OMS sugerează ca aproximativ 15–30% din energia ta să provină din grăsimi."
+		},
+		"126": {
+			"title": "Fibre, legume și fructe",
+			"short": "Legumele, fructele și alte alimente vegetale oferă fibre, vitamine și minerale care susțin sănătatea și recuperarea. OMS recomandă cel puțin 400 de grame de fructe și legume și cel puțin 25 de grame de fibre pe zi."
+		},
+		"127": {
+			"title": "Microelemente esențiale pentru persoanele active",
+			"short": "Fierul, vitamina D și calciul sunt microelementele despre care persoanele active întreabă cel mai des. O dietă variată acoperă majoritatea nevoilor, iar un test de sânge este modul de a afla dacă ești de fapt deficitar."
+		},
+		"128": {
+			"title": "Mâncatul înainte de antrenament",
+			"short": "O masă sau o gustare cu carbohidrați și puțină proteină înainte de antrenament te ajută să începi cu energie. Alege alimente care stau bine în stomac și testează-le în sesiuni obișnuite, niciodată prima dată într-o zi grea."
+		},
+		"129": {
+			"title": "Mâncatul după antrenament",
+			"short": "După un antrenament, o masă cu proteine și carbohidrați ajută mușchii să se refacă și să își refacă rezervele de energie. Graba de a bea un shake în câteva minute contează mai puțin decât a mânca bine în următoarele ore."
+		},
+		"130": {
+			"title": "Cum mănânci pentru a pierde grăsime în timp ce te antrenezi",
+			"short": "Pentru a pierde grăsime, trebuie să mănânci puțin mai puțin decât consumi, iar menținerea unui aport ridicat de proteine și a antrenamentului de forță te ajută să păstrezi mușchii. Un deficit mic și constant este mai ușor de susținut și mai puțin probabil să îți afecteze antrenamentul decât o dietă drastică."
+		},
+		"131": {
+			"title": "Cum mănânci pentru a construi mușchi",
+			"short": "Mușchii cresc când îi antrenezi intens, mănânci suficiente proteine și primești suficientă energie totală pentru a susține țesutul nou. Urmărește aproximativ 1,4–2,0 g/kg de proteine, mese regulate și un mic surplus caloric și fii răbdător."
+		},
+		"132": {
+			"title": "Planificarea și pregătirea meselor pentru săptămână",
+			"short": "Puțină planificare face mult mai ușor să mănânci suficiente proteine și legume în zilele aglomerate. Gătește câteva elemente de bază în cantitate mare, păstrează-le în siguranță și combină-le pe parcursul săptămânii."
+		},
+		"133": {
+			"title": "Citirea etichetelor nutriționale",
+			"short": "Eticheta nutrițională îți spune ce conține o porție, iar porția este adesea mai mică decât ceea ce mănânci de fapt. Verifică mai întâi mărimea porției, apoi caloriile, proteinele, fibrele și zaharurile adăugate."
+		},
+		"134": {
+			"title": "Estimarea porțiilor fără cântar",
+			"short": "Mâna ta este mereu cu tine și se scalează după corpul tău, așa că este o măsură aproximativă utilă pentru porții. O palmă de proteine, un pumn de carbohidrați și un deget mare de grăsimi oferă o estimare rapidă când nu poți cântări mâncarea."
+		},
+		"135": {
+			"title": "Creatina",
+			"short": "Creatina monohidrat este unul dintre cele mai studiate suplimente sportive și poate îmbunătăți capacitatea de exercițiu de intensitate mare și câștigurile de masă slabă la adulții sănătoși. Doza obișnuită este de 3–5 grame pe zi, iar persoanele cu probleme renale ar trebui să ceară mai întâi sfatul medicului."
+		},
+		"136": {
+			"title": "Cafeina și performanța",
+			"short": "Cafeina poate îmbunătăți rezistența, forța și starea de veghe la doze de aproximativ 3–6 mg pe kilogram de greutate corporală, luate cu aproximativ o oră înainte de exercițiu. Dozele mai mari aduc mai multe efecte adverse decât beneficii, iar cafeina luată târziu în zi îți poate fura somnul."
+		},
+		"137": {
+			"title": "Suplimentele: ce merită și ce nu",
+			"short": "Mâncarea vine întâi, iar doar câteva suplimente au dovezi bune: pudra de proteine pentru comoditate, creatina și cafeina pentru performanță. Majoritatea celorlalte produse nu sunt dovedite, iar calitatea variază între mărci."
+		},
+		"138": {
+			"title": "Băuturile sportive și electroliții",
+			"short": "Băuturile sportive furnizează lichide, carbohidrați și sodiu, ceea ce poate ajuta în sesiuni lungi sau pe căldură. Pentru un antrenament obișnuit de o oră sau mai puțin, apa este de obicei suficientă."
+		},
+		"139": {
+			"title": "Alcoolul și antrenamentul",
+			"short": "Alcoolul poate încetini recuperarea musculară după exercițiu, iar CDC notează că și consumul moderat are riscuri pentru sănătate în comparație cu abstinența. Dacă bei, păstrează cantitatea mică și departe de orele imediat după antrenament."
+		},
+		"140": {
+			"title": "Alimentația vegetală pentru persoanele active",
+			"short": "O dietă vegetală bine planificată poate susține antrenamentul și creșterea musculară. Mănâncă o varietate de surse de proteine, suficient aliment în total și o sursă sigură de vitamina B12."
+		},
+		"141": {
+			"title": "Modele populare de alimentație",
+			"short": "Dietele mediteraneene, postul intermitent și dietele sărace în carbohidrați pot funcționa pentru unii oameni, iar niciun model nu este cel mai bun pentru toată lumea. Cel mai important este să îți ofere suficiente proteine și energie pentru antrenament și să poți să o menții."
+		},
+		"142": {
+			"title": "Mit: mâncatul târziu noaptea te face să te îngrași",
+			"short": "Ceasul în sine nu transformă mâncarea în grăsime. Cel mai important este ce mănânci pe parcursul întregii zile, deși mesele mari târzii pot adăuga calorii în plus și pot tulbura somnul unor oameni."
+		},
+		"143": {
+			"title": "Subalimentarea și disponibilitatea scăzută de energie",
+			"short": "Dacă mănânci prea puțin față de cât te antrenezi, corpul tău poate rămâne fără suficientă energie pentru funcțiile de bază. Aceasta se numește disponibilitate scăzută de energie și poate duce la Relative Energy Deficiency in Sport (REDs). Semnele de avertizare persistente merită o vizită la medic."
 		}
 	}
 }

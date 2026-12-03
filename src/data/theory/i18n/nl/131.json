@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Eerst de training",
+			"text": "Voeding ondersteunt spiergroei, maar progressieve krachttraining zet het proces in gang. Het ACSM-positionstandpunt over krachttraining uit 2026 beschrijft hoe training spieren en kracht opbouwt bij gezonde volwassenen. Zonder een uitdagende prikkel wordt extra eten lichaamsvet."
+		},
+		{
+			"title": "Eiwit",
+			"text": "Het ISSN-positionstandpunt adviseert 1.4–2.0 g/kg per dag voor mensen die sporten. Een meta-analyse uit 2018 vond geen verdere toename van vetvrije massa boven ongeveer 1.6 g/kg per dag. Verdeel het over drie of vier maaltijden."
+		},
+		{
+			"title": "Energie",
+			"text": "Weefsel opbouwen kost energie, dus mensen die erg slank zijn of veel verbruiken, vinden het vaak moeilijk om aan te komen zonder meer te eten. Een klein overschot is genoeg, een groot overschot levert vooral vet op. Voeg eten in kleine stappen toe, bijvoorbeeld één extra tussendoortje of een grotere portie rijst, en volg de gewichtstrend over meerdere weken."
+		},
+		{
+			"title": "Voorbeeld",
+			"text": "Iemand van 65 kg die vier keer per week traint, houdt het eiwit rond 100–120 gram per dag, voegt elke dag een yoghurt met banaan als snack toe en controleert of het lichaamsgewicht in een maand maar licht stijgt."
+		},
+		{
+			"title": "Met TrainUp",
+			"text": "Gebruik de Voedingspagina om je eiwit en calorieën per maaltijd te zien, en het gewichtslogboek op het Dashboard om de trend te volgen. De Store-sectie Voeding heeft eiwit- en snackopties als het lastig is om extra eten in te passen."
+		}
+	],
+	"sources": [
+		{
+			"label": "ISSN-positionstandpunt: eiwit en sport",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Meta-analyse uit 2018 over eiwitsuppletie en krachttraining",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/28698222/"
+		},
+		{
+			"label": "ACSM-positionstandpunt uit 2026",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/41843416/"
+		}
+	]
+}

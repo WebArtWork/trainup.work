@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Os números",
+			"text": "O mínimo geral para adultos é de 0.8 gramas por quilo por dia, o que cobre as necessidades básicas da maioria das pessoas sedentárias. A posição oficial da ISSN sobre proteínas e exercício sugere 1.4–2.0 g/kg por dia para a maioria das pessoas que praticam exercício. Uma meta-análise de 2018 sobre estudos de treino de força concluiu que o ganho de massa isenta de gordura não aumentava para além de cerca de 1.6 g/kg por dia."
+		},
+		{
+			"title": "Calcular o seu intervalo",
+			"text": "Multiplique o seu peso corporal em quilogramas por 1.4 e por 2.0. Os dois resultados são o seu intervalo em gramas por dia. Não precisa de atingir um número exato. Estar dentro do intervalo na maioria dos dias é suficiente."
+		},
+		{
+			"title": "Exemplo",
+			"text": "Uma pessoa com 70 kg tem um intervalo de cerca de 98–140 gramas por dia. Isso pode ser 25–35 gramas em cada uma das três refeições mais um lanche proteico. Ovos, lacticínios, peixe, aves, tofu, feijão e lentilhas contam."
+		},
+		{
+			"title": "Quem deve consultar primeiro",
+			"text": "Pessoas com doença renal, ou quem tenha sido aconselhado a limitar as proteínas, devem consultar o médico antes de comer mais. Adolescentes, grávidas e adultos mais velhos devem também pedir a um médico ou nutricionista orientação sobre as suas necessidades."
+		},
+		{
+			"title": "Como usar o TrainUp",
+			"text": "A página de Nutrição inclui um objetivo de proteína, e cada refeição registada soma ao total diário. A secção Alimentação da Loja pode ajudar se for difícil atingir o seu intervalo com alimentos comuns. Para perceber como a proteína se encaixa no quadro geral, consulte a teoria sobre noções básicas de nutrição."
+		}
+	],
+	"sources": [
+		{
+			"label": "Posição oficial da ISSN: proteínas e exercício",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Meta-análise de 2018 sobre suplementação proteica e treino de força",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/28698222/"
+		},
+		{
+			"label": "Escola T.H. Chan de Harvard: proteínas",
+			"url": "https://nutritionsource.hsph.harvard.edu/what-should-you-eat/protein/"
+		}
+	]
+}

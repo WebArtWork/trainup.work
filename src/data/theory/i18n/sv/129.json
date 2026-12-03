@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Protein",
+			"text": "ISSN:s ställningstagande om näringstiming föreslår cirka 20–40 gram (0,25–0,40 g/kg) protein av hög kvalitet efter träning, där den första dosen ges mellan direkt och cirka två timmar efter passet. Om du åt en proteinrik måltid före träningen spelar timingen ännu mindre roll. Ditt totala protein för hela dagen är fortfarande det viktigaste."
+		},
+		{
+			"title": "Kolhydrater",
+			"text": "Samma ställningstagande säger att när det är mindre än 4 timmar till nästa hårda pass är en snabbare påfyllning av kolhydrater användbar. För de flesta med ett pass per dag räcker vanliga måltider för att fylla på glykogen under 24 timmar. Ris, potatis, pasta, frukt och bröd fungerar alla."
+		},
+		{
+			"title": "Vätska",
+			"text": "Ersätt det du förlorat i svett under de följande timmarna, enligt riktlinjerna i teorin om hydrering. Vatten till en måltid räcker för de flesta pass."
+		},
+		{
+			"title": "Exempel",
+			"text": "Efter ett kvällspass med styrketräning kan du äta kyckling, ris och grönsaker, eller ägg och rostat bröd med frukt. Om du inte kan äta på ett par timmar duger en yoghurt och en banan under tiden."
+		},
+		{
+			"title": "Använda TrainUp",
+			"text": "Logga din måltid efter träningen på sidan Kost för att se om ditt protein för dagen ligger rätt. Store-sektionen Mat har proteinprodukter och mellanmål om du ofta tränar borta från hemmet."
+		}
+	],
+	"sources": [
+		{
+			"label": "ISSN:s ställningstagande: näringstiming",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/"
+		},
+		{
+			"label": "ISSN:s ställningstagande: protein och träning",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Gemensamt ställningstagande om kost och idrottsprestation",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

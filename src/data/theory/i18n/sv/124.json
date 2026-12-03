@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Vad kolhydrater gör",
+			"text": "Muskelglykogen driver upprepade hårda set, intervaller och långa pass. När det tar slut känns träningen ofta tyngre och du kan bli långsammare. Bröd, ris, pasta, havregryn, potatis, frukt och baljväxter är vanliga källor."
+		},
+		{
+			"title": "Hur mycket",
+			"text": "ISSN:s ställningstagande om näringstiming säger att glykogenlagren fylls maximalt vid mycket högt intag, cirka 8–12 gram per kilo kroppsvikt och dag. Den nivån är avsedd för idrottare som tränar flera timmar om dagen. Någon som tränar tre eller fyra vanliga pass i veckan behöver betydligt mindre. Det gemensamma ställningstagandet från Academy of Nutrition and Dietetics, Dietitians of Canada och ACSM anpassar kolhydratintaget efter träningsmängden och anger inget fast tal."
+		},
+		{
+			"title": "Kvalitet",
+			"text": "Harvards tallrik för hälsosam mat föreslår att cirka en fjärdedel av tallriken fylls med fullkorn, och att man väljer intakta sädesslag som havre, brunt ris och quinoa. Raffinerade livsmedel och sockerdrycker kan få plats runt hårda pass, men de bör inte utgöra största delen av dina kolhydrater."
+		},
+		{
+			"title": "Exempel",
+			"text": "En dag med kvällslöpning kan du äta havregryn med frukt till frukost, ris med bönor till lunch och en banan innan du ger dig iväg. Efter löpningen tar du en måltid med potatis eller pasta."
+		},
+		{
+			"title": "Använda TrainUp",
+			"text": "Sidan Kost visar ett kolhydratmål bredvid protein och fett. På träningsdagar kan dess tips påminna dig om att äta tillräckligt före och efter passet."
+		}
+	],
+	"sources": [
+		{
+			"label": "ISSN:s ställningstagande: näringstiming",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/"
+		},
+		{
+			"label": "Gemensamt ställningstagande om kost och idrottsprestation",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		},
+		{
+			"label": "Harvard T.H. Chan School: Healthy Eating Plate",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/"
+		}
+	]
+}

@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Mediterranean",
+			"text": "Harvard’s Nutrition Source describes it as mostly plant foods, with olive oil as the main fat, fish at least twice a week and little red meat. Evidence links it with lower cardiovascular risk. It doesn’t set portion sizes, so it supports weight loss only if calories also come down. It is a good default for training, since it supplies plenty of carbohydrate, fiber and healthy fat."
+		},
+		{
+			"title": "Intermittent fasting",
+			"text": "This means eating only in certain hours or on certain days. The ISSN position stand on diets and body composition found that it shows no significant advantage over daily calorie restriction for body composition. It can suit people who like fewer meals, but it is harder to fit enough protein and pre-workout food into a short window."
+		},
+		{
+			"title": "Low-carb",
+			"text": "The ISSN stand concluded that a wide range of approaches, from low-fat to low-carbohydrate or ketogenic, can be similarly effective for body composition. Very low-carb eating can make hard, repeated efforts and long sessions feel worse. Harvard’s Nutrition Source notes that long-term studies haven’t shown one diet consistently beating others for weight loss."
+		},
+		{
+			"title": "Example",
+			"text": "Someone who likes breakfast skipping could try eating within a 10-hour window while still getting 3 protein-rich meals. If workouts feel flat or sleep gets worse, they go back to regular meals."
+		},
+		{
+			"title": "Using TrainUp",
+			"text": "The Nutrition page shows your daily targets whichever pattern you follow, so use it to check protein and calories. Ask a doctor or dietitian first if you are pregnant, are under 18, have diabetes, take medication or have had an eating disorder."
+		}
+	],
+	"sources": [
+		{
+			"label": "Harvard T.H. Chan School: Mediterranean diet",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/diet-reviews/mediterranean-diet/"
+		},
+		{
+			"label": "ISSN position stand: diets and body composition",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5470183/"
+		},
+		{
+			"label": "Harvard T.H. Chan School: healthy weight",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/"
+		}
+	]
+}

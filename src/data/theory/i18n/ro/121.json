@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Ce este",
+			"text": "Caloria este o unitate de energie. Corpul tău folosește energie ca să te mențină în viață, ca să te miști pe parcursul zilei și ca să te antrenezi. Când aportul rămâne peste consum timp de săptămâni, greutatea tinde să crească. Când aportul rămâne sub consum, greutatea tinde să scadă."
+		},
+		{
+			"title": "De ce nu este totul",
+			"text": "Școala de Sănătate Publică T.H. Chan de la Harvard spune că reducerea caloriilor rămâne cea mai eficientă metodă de control al greutății. Ea mai notează că calitatea dietei, genetica, sedentarismul, stresul cronic și somnul slab afectează toate greutatea. Un obiectiv caloric este o estimare de start, iar reacția corpului tău în câteva săptămâni este adevăratul test."
+		},
+		{
+			"title": "Cum folosești ideea",
+			"text": "Nevoile tale zilnice depind de vârstă, sex, înălțime, greutate și nivelul de activitate, așa că orice număr calculat este o estimare aproximativă. Urmărește tendința greutății corporale pe două–trei săptămâni, în loc să reacționezi la o singură zi. Dacă tendința merge în direcția greșită, schimbă puțin porțiile și verifică din nou."
+		},
+		{
+			"title": "Exemplu",
+			"text": "Greutatea ta rămâne constantă trei săptămâni, în timp ce te antrenezi de trei ori pe săptămână. Asta sugerează că aportul actual corespunde aproximativ consumului tău. Dacă vrei să slăbești treptat, reduce ușor porțiile. Dacă vrei să câștigi masă musculară, adaugă o gustare mică în fiecare zi."
+		},
+		{
+			"title": "Folosirea TrainUp",
+			"text": "Pagina Nutrition arată un obiectiv zilnic de calorii și macronutrienți în funcție de profilul tău. Consideră-o o estimare și compar-o cu jurnalul greutății din Dashboard. Cere sfatul unui medic sau dietetician dacă ai o afecțiune medicală sau un istoric de tulburări alimentare."
+		}
+	],
+	"sources": [
+		{
+			"label": "Școala T.H. Chan de la Harvard: greutate sănătoasă",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/"
+		},
+		{
+			"label": "CDC: mănâncă alimente bogate în nutrienți",
+			"url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html"
+		},
+		{
+			"label": "Poziția ISSN: dietele și compoziția corporală",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5470183/"
+		}
+	]
+}

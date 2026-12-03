@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Ce que disent les recherches",
+			"text": "La position de l’ISSN indique que la caféine améliore régulièrement la performance sportive à raison de 3–6 mg/kg de masse corporelle. Des doses plus faibles, peut-être aussi basses que 2 mg/kg, peuvent encore aider. Le moment le plus courant est environ 60 minutes avant l’exercice, et le chewing-gum à la caféine peut agir plus vite."
+		},
+		{
+			"title": "Trop",
+			"text": "La position de l’ISSN indique que des doses très élevées, comme 9 mg/kg, entraînent un taux élevé d’effets secondaires et ne sont pas nécessaires pour obtenir le bénéfice. Les tremblements, l’accélération du cœur, les troubles digestifs et l’anxiété sont les plaintes habituelles. La caféine affecte les gens différemment, en partie à cause de la génétique : commencez donc par une petite dose et observez votre réaction."
+		},
+		{
+			"title": "Sommeil",
+			"text": "La caféine reste dans le corps pendant plusieurs heures, donc une dose en fin de journée peut perturber le sommeil, ce qui nuit à la récupération. Si vous vous entraînez le soir, envisagez de vous en passer ou de prendre une petite quantité. Demandez d’abord l’avis de votre médecin si vous êtes enceinte, si vous avez une maladie cardiaque, une hypertension ou de l’anxiété."
+		},
+		{
+			"title": "Exemple",
+			"text": "Une personne qui pèse 70 kg recevrait environ 210–420 mg dans la fourchette de 3–6 mg/kg, soit à peu près un grand café ou deux. Essayez d’abord 2 mg/kg (environ 140 mg), et notez comment se sont passées la séance et votre nuit."
+		},
+		{
+			"title": "Utiliser TrainUp",
+			"text": "La page Nutrition propose un suivi de l’eau, et la section Alimentation de la boutique présente des boissons. Vérifiez la teneur en caféine sur l’étiquette, car les boissons énergisantes et les produits d’avant-séance varient beaucoup."
+		}
+	],
+	"sources": [
+		{
+			"label": "Position de l’ISSN : caféine et performance sportive",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7777221/"
+		},
+		{
+			"label": "Position commune sur la nutrition et la performance sportive",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

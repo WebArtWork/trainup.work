@@ -24,6 +24,7 @@ export interface Limitation extends LimitationInput {
 export const BODY_AREA_OPTIONS: ChoiceOption<BodyArea>[] = [
 	{ value: 'neck', label: 'Шия' },
 	{ value: 'shoulders', label: 'Плечі' },
+	{ value: 'elbows', label: 'Лікті' },
 	{ value: 'wrists', label: 'Зап’ястя' },
 	{ value: 'lower-back', label: 'Поперек' },
 	{ value: 'hips', label: 'Кульшові суглоби' },

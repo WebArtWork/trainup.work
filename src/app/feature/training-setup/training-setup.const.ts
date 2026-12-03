@@ -26,7 +26,10 @@ export const EQUIPMENT_OPTIONS: EquipmentOption[] = [
 		label: 'Гантелі',
 		icon: 'fitness_center',
 		detail: 'weights',
-		weightOptionsKg: [1, 2, 3, 4, 5, 6, 8, 10, 12, 15, 20, 25],
+		// 1–10 kg in 1 kg steps, then 12–40 kg in 2 kg steps; 15 and 25 kg are common fixed pairs (and sold in the store).
+		weightOptionsKg: [
+			1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 22, 24, 25, 26, 28, 30, 32, 34, 36, 38, 40,
+		],
 	},
 	{
 		value: 'resistance-bands',

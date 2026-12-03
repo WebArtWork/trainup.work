@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Récupération",
+			"text": "Dans une étude de 2014 portant sur 8 hommes actifs, boire une grande quantité d’alcool (environ 1.5 g/kg, soit à peu près 12 verres standard) après une séance intense a réduit la construction des protéines musculaires d’environ 24 %, même lorsque des protéines étaient consommées en même temps. Sans protéines, la baisse était d’environ 37 %. La dose était bien supérieure à une consommation modérée et le groupe était petit : l’étude indique donc une tendance, et non un effet exact pour une consommation ordinaire."
+		},
+		{
+			"title": "Risques pour la santé",
+			"text": "Le CDC définit une consommation modérée comme pas plus d’un verre par jour pour les femmes et deux pour les hommes. Il indique qu’une consommation modérée présente moins de risques qu’une consommation excessive, et que ne pas boire est le choix le moins risqué. Les personnes qui ne boivent pas ne devraient pas commencer."
+		},
+		{
+			"title": "Conseils pratiques",
+			"text": "L’alcool peut aussi altérer la qualité du sommeil et le jugement, et les calories supplémentaires s’accumulent vite. Si vous buvez, mangez d’abord un vrai repas avec des protéines, buvez de l’eau à côté et laissez un délai après l’entraînement. Évitez l’alcool avant l’entraînement. Certaines personnes ne devraient pas boire du tout, notamment les femmes enceintes, les personnes de moins de 21 ans aux États-Unis, celles qui prennent des médicaments avec lesquels l’alcool interagit, et les personnes ayant des antécédents de problèmes d’alcool."
+		},
+		{
+			"title": "Exemple",
+			"text": "Après un match le samedi, vous mangez d’abord un repas complet avec des protéines et des glucides, puis prenez un verre avec vos amis et de l’eau entre-temps."
+		},
+		{
+			"title": "Utiliser TrainUp",
+			"text": "Si vous enregistrez vos repas sur la page Nutrition, ajoutez aussi vos boissons, car elles comptent dans votre énergie. Demandez l’aide de votre médecin ou d’un conseiller si vous avez du mal à réduire."
+		}
+	],
+	"sources": [
+		{
+			"label": "Étude de 2014 sur l’alcool et la synthèse protéique musculaire après l’exercice",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/24533082/"
+		},
+		{
+			"label": "CDC : à propos de la consommation modérée d’alcool",
+			"url": "https://www.cdc.gov/alcohol/about-alcohol-use/moderate-alcohol-use.html"
+		}
+	]
+}

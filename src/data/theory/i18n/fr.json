@@ -34,7 +34,8 @@
 		"safety": "Sécurité et limites",
 		"groups": "Publics spécifiques",
 		"progress": "Suivi des progrès",
-		"myths": "Idées reçues"
+		"myths": "Idées reçues",
+		"nutrition": "Alimentation"
 	},
 	"theories": {
 		"1": {
@@ -516,6 +517,98 @@
 		"120": {
 			"title": "Idée reçue : « no pain, no gain »",
 			"short": "L’effort et un entraînement progressivement plus difficile développent la forme, mais vous n’avez pas besoin de douleur ni de courbatures sévères pour progresser. Visez un défi que vous pouvez contrôler, une bonne technique et de la récupération, et ne mesurez pas votre réussite à ce que vous souffrez."
+		},
+		"121": {
+			"title": "Bilan énergétique et calories",
+			"short": "Les calories sont l’énergie contenue dans les aliments, et la tendance de votre poids au fil du temps reflète la comparaison entre ce que vous mangez et ce que votre corps utilise. Manger plus que ce que vous dépensez tend à faire prendre du poids, manger moins tend à en faire perdre, mais la qualité des aliments, le sommeil et le stress influencent aussi l’appétit et les résultats."
+		},
+		"122": {
+			"title": "Quelle quantité de protéines il faut aux personnes actives",
+			"short": "La plupart des personnes en bonne santé qui s’entraînent régulièrement s’en sortent bien avec environ 1.4–2.0 grammes de protéines par kilogramme de poids corporel et par jour. Au-delà d’environ 1.6 g/kg, la plupart des gens ne gagnent guère de muscle en plus, donc davantage n’est pas automatiquement mieux."
+		},
+		"123": {
+			"title": "Répartir les protéines sur la journée",
+			"short": "Le total de protéines de la journée compte le plus. Si vous le pouvez, répartissez-le sur trois ou quatre repas d’environ 20–40 grammes chacun : vos muscles reçoivent ainsi une matière de construction régulière. C’est une habitude sensée, pas une règle stricte."
+		},
+		"124": {
+			"title": "Les glucides comme carburant de l’entraînement",
+			"short": "Les glucides sont stockés dans les muscles et le foie sous forme de glycogène, et ils sont le principal carburant des efforts intenses et longs. La plupart des personnes qui s’entraînent quelques fois par semaine ont besoin d’une quantité modérée, et les besoins augmentent avec le volume d’entraînement."
+		},
+		"125": {
+			"title": "Les graisses alimentaires",
+			"short": "Les lipides fournissent des acides gras essentiels, aident à absorber certaines vitamines et rendent les repas plus rassasiants. Le type de graisse compte plus que l’étiquette « pauvre en graisses », et l’OMS suggère de tirer environ 15–30 % de son énergie des lipides."
+		},
+		"126": {
+			"title": "Fibres, légumes et fruits",
+			"short": "Les légumes, les fruits et les autres aliments végétaux apportent des fibres, des vitamines et des minéraux qui soutiennent la santé et la récupération. L’OMS recommande au moins 400 grammes de fruits et légumes et au moins 25 grammes de fibres par jour."
+		},
+		"127": {
+			"title": "Micronutriments clés pour les personnes actives",
+			"short": "Le fer, la vitamine D et le calcium sont les micronutriments sur lesquels les personnes actives posent le plus souvent des questions. Une alimentation variée couvre la plupart des besoins, et une prise de sang permet de savoir si vous êtes réellement en carence."
+		},
+		"128": {
+			"title": "Manger avant l’entraînement",
+			"short": "Un repas ou une collation riche en glucides et contenant un peu de protéines avant l’entraînement vous permet de commencer avec de l’énergie. Choisissez des aliments qui passent bien et testez-les lors de séances ordinaires, jamais pour la première fois lors d’une journée difficile."
+		},
+		"129": {
+			"title": "Manger après l’entraînement",
+			"short": "Après une séance, un repas avec des protéines et des glucides aide vos muscles à se reconstruire et à reconstituer leurs réserves. Boire un shaker dans les minutes qui suivent compte moins que bien manger dans les heures suivantes."
+		},
+		"130": {
+			"title": "Manger pour perdre du gras tout en s’entraînant",
+			"short": "Pour perdre du gras, il faut manger un peu moins que ce que vous dépensez. Garder des protéines élevées et continuer l’entraînement de force aide à conserver le muscle. Un déficit modéré et régulier est plus facile à tenir et moins susceptible de nuire à l’entraînement qu’un régime drastique."
+		},
+		"131": {
+			"title": "Manger pour prendre du muscle",
+			"short": "Le muscle se développe quand vous l’entraînez fort, que vous mangez assez de protéines et que votre énergie totale suffit à soutenir les nouveaux tissus. Visez environ 1.4–2.0 g/kg de protéines, des repas réguliers et un léger surplus calorique, et soyez patient."
+		},
+		"132": {
+			"title": "Planifier et préparer ses repas pour la semaine",
+			"short": "Un peu de planification facilite beaucoup la consommation de protéines et de légumes en quantité suffisante les jours chargés. Cuisinez quelques basiques en grande quantité, conservez-les en toute sécurité et combinez-les au fil de la semaine."
+		},
+		"133": {
+			"title": "Lire les étiquettes nutritionnelles",
+			"short": "L’étiquette nutritionnelle indique ce qu’il y a dans une portion, et la portion est souvent plus petite que ce que vous mangez réellement. Vérifiez d’abord la taille de la portion, puis les calories, les protéines, les fibres et les sucres ajoutés."
+		},
+		"134": {
+			"title": "Estimer les portions sans balance",
+			"short": "Votre main est toujours avec vous et elle est proportionnelle à votre corps, ce qui en fait une mesure approximative pratique des portions. Une paume de protéines, un poing de glucides et un pouce de lipides donnent une estimation rapide quand vous ne pouvez pas peser les aliments."
+		},
+		"135": {
+			"title": "Créatine",
+			"short": "La créatine monohydrate est l’un des compléments sportifs les plus étudiés, et elle peut améliorer la capacité d’effort intense et les gains de masse maigre chez les adultes en bonne santé. La dose habituelle est de 3–5 grammes par jour, et les personnes souffrant de problèmes rénaux doivent d’abord consulter un médecin."
+		},
+		"136": {
+			"title": "Caféine et performance",
+			"short": "La caféine peut améliorer l’endurance, la force et la vigilance à des doses d’environ 3–6 mg par kilogramme de poids corporel, prises environ une heure avant l’exercice. Des doses plus élevées apportent davantage d’effets indésirables que de bénéfices, et la caféine en fin de journée peut vous faire perdre du sommeil."
+		},
+		"137": {
+			"title": "Compléments : ce qui vaut la peine et ce qui ne la vaut pas",
+			"short": "L’alimentation passe en premier, et seuls quelques compléments ont de bonnes preuves : la poudre de protéines pour la praticité, la créatine et la caféine pour la performance. La plupart des autres produits ne sont pas prouvés, et la qualité varie selon les marques."
+		},
+		"138": {
+			"title": "Boissons pour sportifs et électrolytes",
+			"short": "Les boissons pour sportifs apportent du liquide, des glucides et du sodium, ce qui peut aider lors des séances longues ou par forte chaleur. Pour un entraînement normal d’une heure ou moins, l’eau suffit généralement."
+		},
+		"139": {
+			"title": "Alcool et entraînement",
+			"short": "L’alcool peut ralentir la récupération musculaire après l’exercice, et le CDC note que même une consommation modérée comporte des risques pour la santé par rapport à l’abstinence. Si vous buvez, restez mesuré et évitez les heures qui suivent immédiatement l’entraînement."
+		},
+		"140": {
+			"title": "Alimentation végétale pour les personnes actives",
+			"short": "Une alimentation végétale bien planifiée peut soutenir l’entraînement et la prise de muscle. Mangez une variété de sources de protéines, suffisamment d’aliments au total, et une source fiable de vitamine B12."
+		},
+		"141": {
+			"title": "Régimes alimentaires populaires",
+			"short": "Le régime méditerranéen, le jeûne intermittent et les régimes pauvres en glucides peuvent tous fonctionner pour certaines personnes, et aucun schéma n’est le meilleur pour tout le monde. Le plus important est qu’il vous apporte assez de protéines et d’énergie pour l’entraînement et que vous puissiez le tenir sur la durée."
+		},
+		"142": {
+			"title": "Mythe : manger tard le soir fait grossir",
+			"short": "L’heure ne transforme pas les aliments en graisse. Ce qui compte le plus, c’est ce que vous mangez sur l’ensemble de la journée, même si de gros repas tardifs peuvent ajouter des calories et perturber le sommeil de certaines personnes."
+		},
+		"143": {
+			"title": "Sous-alimentation et faible disponibilité énergétique",
+			"short": "Si vous mangez trop peu par rapport à votre entraînement, votre corps peut manquer d’énergie pour les fonctions de base. C’est ce qu’on appelle une faible disponibilité énergétique, qui peut mener au syndrome de déficit énergétique relatif dans le sport (RED-S). Les signes d’alerte persistants méritent une consultation médicale."
 		}
 	}
 }

@@ -162,7 +162,6 @@ export class ProfileComponent {
 	protected readonly resuming = signal<string | null>(null);
 	protected readonly links = [
 		{ path: '/reminders', label: 'Нагадування', icon: 'notifications' },
-		{ path: '/todos', label: 'Справи', icon: 'checklist' },
 		...(environment.mobile
 			? []
 			: [{ path: '/store/orders', label: 'Мої замовлення', icon: 'receipt_long' }]),

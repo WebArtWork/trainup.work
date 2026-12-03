@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Die Handmethode",
+			"text": "Eine Handfläche (ohne Finger) gekochtes Fleisch, Fisch oder Tofu ist eine typische Eiweißportion. Eine Faust oder eine hohle Hand Reis, Nudeln oder Kartoffeln ist eine Kohlenhydratportion. Zwei Fäuste Gemüse ergeben eine Gemüseportion, und ein Daumen entspricht etwa einer Portion Öl, Nussmus oder Käse. Das sind übliche Faustregeln. Sie sind grobe Orientierungen, und größere Menschen haben größere Hände und brauchen meist mehr Essen."
+		},
+		{
+			"title": "Nimm auch den Teller",
+			"text": "Der Harvard Healthy Eating Plate empfiehlt, die Hälfte des Tellers mit Gemüse und Obst zu füllen, ein Viertel mit Vollkornprodukten und ein Viertel mit Eiweiß. Die Anteile beschreibt er als ungefähr. Zusammen ergeben Hand und Teller eine Methode, die im Restaurant oder bei Freunden zu Hause funktioniert."
+		},
+		{
+			"title": "Mit dem Etikett abgleichen",
+			"text": "Verpackte Lebensmittel nennen eine Portionsgröße, aber die FDA weist darauf hin, dass eine Portion eine Standardmenge und keine Empfehlung ist. Du kannst einige Lebensmittel, die du oft isst, einmal wiegen, um zu sehen, wie sie sich zu deiner Hand verhalten. Nach ein paar Kontrollen wird dein Blick genauer."
+		},
+		{
+			"title": "Beispiel",
+			"text": "Zum Abendessen legst du eine Handfläche Lachs, eine Faust Reis und zwei Fäuste Brokkoli auf den Teller und gibst einen Daumen Olivenöl dazu. Das ist in etwa 10 Sekunden eine ausgewogene Mahlzeit."
+		},
+		{
+			"title": "Mit TrainUp",
+			"text": "Nutze deine Handschätzungen, wenn du Mahlzeiten auf der Seite Ernährung erfasst. Wenn die Summen eine Woche lang deutlich vom Ziel abweichen, passe die Portion um eine halbe Handfläche oder eine halbe Faust an und beobachte, was der Gewichtstrend macht."
+		}
+	],
+	"sources": [
+		{
+			"label": "Harvard T.H. Chan School: Healthy Eating Plate",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/"
+		},
+		{
+			"label": "FDA: So verstehst und nutzt du die Nährwertangaben",
+			"url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label"
+		}
+	]
+}

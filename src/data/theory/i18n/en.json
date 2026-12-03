@@ -34,7 +34,8 @@
 		"safety": "Safety and limitations",
 		"groups": "Specific groups",
 		"progress": "Progress tracking",
-		"myths": "Myths"
+		"myths": "Myths",
+		"nutrition": "Nutrition"
 	},
 	"theories": {
 		"1": {
@@ -516,6 +517,98 @@
 		"120": {
 			"title": "Myth: No Pain, No Gain",
 			"short": "Effort and gradually harder training build fitness, but you don’t need pain or severe soreness to improve. Aim for a challenge you can control, good technique and recovery, and don’t measure success by how much you suffer."
+		},
+		"121": {
+			"title": "Energy Balance and Calories",
+			"short": "Calories are the energy in food, and your weight trend over time reflects how that intake compares with what your body uses. Eating more than you use tends to add weight and eating less tends to lose it, but food quality, sleep and stress also shape appetite and results."
+		},
+		"122": {
+			"title": "How Much Protein Active People Need",
+			"short": "Most healthy people who train regularly do well with about 1.4–2.0 grams of protein per kilogram of body weight per day. Going above roughly 1.6 g/kg adds little extra muscle for most people, so more is not automatically better."
+		},
+		"123": {
+			"title": "Spreading Protein Across the Day",
+			"short": "Your total protein for the day matters most. If you can, splitting it over three or four meals of about 20–40 grams each gives your muscles regular building material, and it is a sensible habit rather than a strict rule."
+		},
+		"124": {
+			"title": "Carbohydrates as Training Fuel",
+			"short": "Carbohydrates are stored in your muscles and liver as glycogen, and they are the main fuel for hard and long efforts. Most people who train a few times a week need a moderate amount, and needs rise with training volume."
+		},
+		"125": {
+			"title": "Dietary Fats",
+			"short": "Fat supplies essential fatty acids, helps you absorb some vitamins and keeps meals satisfying. The type of fat matters more than a low-fat label, and the WHO suggests getting about 15–30% of your energy from fat."
+		},
+		"126": {
+			"title": "Fiber, Vegetables and Fruit",
+			"short": "Vegetables, fruit and other plant foods supply fiber, vitamins and minerals that support health and recovery. The WHO recommends at least 400 grams of fruit and vegetables and at least 25 grams of fiber per day."
+		},
+		"127": {
+			"title": "Key Micronutrients for Active People",
+			"short": "Iron, vitamin D and calcium are the micronutrients that active people most often ask about. A varied diet covers most needs, and a blood test is the way to find out whether you are actually low."
+		},
+		"128": {
+			"title": "Eating Before Training",
+			"short": "A meal or snack with carbohydrate and some protein before training helps you start with fuel in the tank. Pick foods that sit well in your stomach and test them on ordinary sessions, never first on a hard day."
+		},
+		"129": {
+			"title": "Eating After Training",
+			"short": "After a workout, a meal with protein and carbohydrate helps your muscles rebuild and refill their fuel stores. The rush to drink a shake within minutes matters less than eating well over the next few hours."
+		},
+		"130": {
+			"title": "Eating for Fat Loss While You Train",
+			"short": "To lose fat you need to eat a little less than you use, and keeping your protein high and your strength training going helps you hold on to muscle. A small, steady deficit is easier to live with and less likely to hurt your training than a crash diet."
+		},
+		"131": {
+			"title": "Eating to Build Muscle",
+			"short": "Muscle grows when you train it hard, eat enough protein and take in enough total energy to support the new tissue. Aim for about 1.4–2.0 g/kg of protein, regular meals and a small calorie surplus, and be patient."
+		},
+		"132": {
+			"title": "Planning and Preparing Meals for the Week",
+			"short": "A little planning makes it much easier to eat enough protein and vegetables on busy days. Cook a few basics in bulk, store them safely and mix them through the week."
+		},
+		"133": {
+			"title": "Reading Nutrition Labels",
+			"short": "A nutrition label tells you what is in one serving, and the serving is often smaller than what you actually eat. Check the serving size first, then calories, protein, fiber and added sugars."
+		},
+		"134": {
+			"title": "Estimating Portions Without a Scale",
+			"short": "Your hand is always with you and scales with your body, so it makes a handy rough measure of portions. A palm of protein, a fist of carbohydrate and a thumb of fat give a quick estimate when you can’t weigh food."
+		},
+		"135": {
+			"title": "Creatine",
+			"short": "Creatine monohydrate is one of the most studied sports supplements, and it can improve high-intensity exercise capacity and lean mass gains in healthy adults. A daily 3–5 grams is the usual dose, and people with kidney problems should ask a doctor first."
+		},
+		"136": {
+			"title": "Caffeine and Performance",
+			"short": "Caffeine can improve endurance, strength and alertness at doses of about 3–6 mg per kilogram of body weight, taken around an hour before exercise. Higher doses add side effects more than benefit, and caffeine late in the day can cost you sleep."
+		},
+		"137": {
+			"title": "Supplements: What Is Worth It and What Is Not",
+			"short": "Food comes first, and only a few supplements have good evidence: protein powder for convenience, creatine and caffeine for performance. Most other products are unproven, and quality varies between brands."
+		},
+		"138": {
+			"title": "Sports Drinks and Electrolytes",
+			"short": "Sports drinks supply fluid, carbohydrate and sodium, which can help during long or hot sessions. For a normal workout of an hour or less, water is usually enough."
+		},
+		"139": {
+			"title": "Alcohol and Training",
+			"short": "Alcohol can slow muscle recovery after exercise, and the CDC notes that even moderate drinking carries health risks compared with not drinking. If you drink, keep it small and away from the hours right after training."
+		},
+		"140": {
+			"title": "Plant-Based Eating for Active People",
+			"short": "A well-planned plant-based diet can support training and muscle gain. Eat a variety of protein sources, enough total food and a reliable source of vitamin B12."
+		},
+		"141": {
+			"title": "Popular Diet Patterns",
+			"short": "Mediterranean, intermittent fasting and low-carb diets can all work for some people, and no single pattern is best for everyone. What counts most is that it gives you enough protein and energy for training and that you can keep it up."
+		},
+		"142": {
+			"title": "Myth: Eating Late at Night Makes You Gain Fat",
+			"short": "The clock itself doesn’t turn food into fat. What you eat across the whole day matters most, though large late meals can add extra calories and disturb sleep for some people."
+		},
+		"143": {
+			"title": "Under-Eating and Low Energy Availability",
+			"short": "If you eat too little for the amount you train, your body can run short of energy for basic functions. This is called low energy availability, and it can lead to Relative Energy Deficiency in Sport (REDs). Persistent warning signs deserve a visit to your doctor."
 		}
 	}
 }

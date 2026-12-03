@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Cosa dicono le ricerche",
+			"text": "La posizione ISSN sulle proteine indica circa 0.25 grammi di proteine di alta qualità per chilogrammo di peso corporeo, cioè in termini assoluti 20–40 grammi a pasto. Suggerisce di distribuire queste dosi circa ogni 3–4 ore nel corso della giornata. Una revisione delle ricerche sulle proteine in un singolo pasto arriva a una conclusione pratica simile sulla distribuzione quotidiana, anche se il totale giornaliero resta il fattore più importante."
+		},
+		{
+			"title": "Perché può aiutare",
+			"text": "Ogni pasto ricco di proteine stimola la sintesi delle proteine muscolari per alcune ore. Più dosi moderate coprono più di questi periodi rispetto a una sola cena abbondante. Molte persone mangiano la maggior parte delle proteine la sera, quindi aggiungerne a colazione è spesso il cambiamento più semplice."
+		},
+		{
+			"title": "Prima di dormire",
+			"text": "La posizione ISSN sul timing dei nutrienti osserva che 30–40 grammi di caseina prima di dormire possono aumentare la sintesi proteica muscolare durante la notte. È facoltativo. Un bicchiere di latte o una ciotola di yogurt sono un modo semplice per farlo."
+		},
+		{
+			"title": "Esempio",
+			"text": "Una persona che pesa 80 kg potrebbe puntare a 20–30 grammi a colazione, a pranzo e a cena, più uno spuntino. Tre uova con una fetta di pane tostato, una ciotola di pollo e riso e una cena di pesce con fagioli coprono gran parte del fabbisogno."
+		},
+		{
+			"title": "Usare TrainUp",
+			"text": "Il registro dei pasti nella pagina Nutrizione mostra le proteine di ogni pasto, così puoi vedere se la colazione è quasi vuota. In tal caso, aggiungi un po’ di proteine a quel pasto prima di introdurre qualcos’altro di nuovo."
+		}
+	],
+	"sources": [
+		{
+			"label": "Posizione ISSN: proteine ed esercizio",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Quante proteine può utilizzare il corpo in un singolo pasto?",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5828430/"
+		},
+		{
+			"label": "Posizione ISSN: timing dei nutrienti",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/"
+		}
+	]
+}

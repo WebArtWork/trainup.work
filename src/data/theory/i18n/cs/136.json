@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Co říká výzkum",
+			"text": "Stanovisko ISSN uvádí, že kofein v dávkách 3–6 mg/kg tělesné hmotnosti trvale zlepšuje sportovní výkon. I nižší dávky, možná až 2 mg/kg, mohou stále pomoci. Nejběžnější načasování je zhruba 60 minut před cvičením, a žvýkačka s kofeinem může působit rychleji."
+		},
+		{
+			"title": "Příliš mnoho",
+			"text": "Stanovisko ISSN uvádí, že velmi vysoké dávky, například 9 mg/kg, přinášejí vysoké riziko vedlejších účinků a k dosažení přínosu nejsou potřeba. Mezi obvyklé potíže patří třes, zrychlený tep, podrážděný žaludek a úzkost. Kofein působí na každého jinak, částečně kvůli genetice, takže začněte s malou dávkou a sledujte, jak reagujete."
+		},
+		{
+			"title": "Spánek",
+			"text": "Kofein zůstává v těle hodiny, takže dávka pozdě odpoledne může narušit spánek, a tím i regeneraci. Pokud trénujete večer, zvažte jeho vynechání nebo užití malého množství. Pokud jste těhotné, máte srdeční onemocnění, vysoký krevní tlak nebo úzkost, nejdřív se poraďte s lékařem."
+		},
+		{
+			"title": "Příklad",
+			"text": "Člověk, který váží 70 kg, dostane v rozmezí 3–6 mg/kg zhruba 210–420 mg, což odpovídá zhruba jedné až dvěma velkým kávám. Nejdřív zkuste 2 mg/kg (asi 140 mg) a zapisujte si, jak jste se během tréninku a v noci cítili."
+		},
+		{
+			"title": "Jak používat TrainUp",
+			"text": "Stránka Výživa má sledování vody a sekce Potraviny v Obchodu nabízí nápoje. Kontrolujte obsah kofeinu na etiketě, protože energetické nápoje a předtréninkové produkty se hodně liší."
+		}
+	],
+	"sources": [
+		{
+			"label": "Stanovisko ISSN: kofein a sportovní výkon",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7777221/"
+		},
+		{
+			"label": "Společné stanovisko k výživě a sportovnímu výkonu",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

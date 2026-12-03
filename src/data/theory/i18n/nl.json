@@ -34,7 +34,8 @@
 		"safety": "Veiligheid en beperkingen",
 		"groups": "Specifieke groepen",
 		"progress": "Voortgang bijhouden",
-		"myths": "Mythes"
+		"myths": "Mythes",
+		"nutrition": "Voeding"
 	},
 	"theories": {
 		"1": {
@@ -516,6 +517,98 @@
 		"120": {
 			"title": "Mythe: no pain, no gain",
 			"short": "Inspanning en geleidelijk zwaardere training bouwen fitheid op, maar je hebt geen pijn of ernstige spierpijn nodig om te verbeteren. Streef naar een uitdaging die je kunt beheersen, goede techniek en herstel, en meet succes niet af aan hoeveel je afziet."
+		},
+		"121": {
+			"title": "Energiebalans en calorieën",
+			"short": "Calorieën zijn de energie in voedsel, en je gewichtstrend over tijd laat zien hoe je inname zich verhoudt tot wat je lichaam verbruikt. Meer eten dan je verbruikt zorgt meestal voor gewichtstoename, minder eten meestal voor gewichtsverlies. Voedingskwaliteit, slaap en stress bepalen echter ook je eetlust en resultaten."
+		},
+		"122": {
+			"title": "Hoeveel eiwit actieve mensen nodig hebben",
+			"short": "De meeste gezonde mensen die regelmatig trainen doen het goed met ongeveer 1.4–2.0 gram eiwit per kilogram lichaamsgewicht per dag. Boven ongeveer 1.6 g/kg levert dat voor de meeste mensen weinig extra spiermassa op, dus meer is niet automatisch beter."
+		},
+		"123": {
+			"title": "Eiwit over de dag verdelen",
+			"short": "Je totale eiwit voor de dag is het belangrijkst. Als het kan, verdeel je het over drie of vier maaltijden van elk ongeveer 20–40 gram, dan krijgen je spieren regelmatig bouwmateriaal. Het is een verstandige gewoonte en geen strikte regel."
+		},
+		"124": {
+			"title": "Koolhydraten als trainingsbrandstof",
+			"short": "Koolhydraten worden als glycogeen opgeslagen in spieren en lever, en zijn de belangrijkste brandstof voor zware en lange inspanningen. De meeste mensen die een paar keer per week trainen hebben een matige hoeveelheid nodig, en de behoefte stijgt met het trainingsvolume."
+		},
+		"125": {
+			"title": "Voedingsvetten",
+			"short": "Vet levert essentiële vetzuren, helpt je om sommige vitamines op te nemen en maakt maaltijden verzadigend. Het type vet is belangrijker dan een vetarm-label, en de WHO adviseert om ongeveer 15–30% van je energie uit vet te halen."
+		},
+		"126": {
+			"title": "Vezels, groente en fruit",
+			"short": "Groente, fruit en andere plantaardige voedingsmiddelen leveren vezels, vitamines en mineralen die gezondheid en herstel ondersteunen. De WHO adviseert minstens 400 gram fruit en groente en minstens 25 gram vezels per dag."
+		},
+		"127": {
+			"title": "Belangrijke micronutriënten voor actieve mensen",
+			"short": "IJzer, vitamine D en calcium zijn de micronutriënten waar actieve mensen het vaakst naar vragen. Een gevarieerd dieet dekt de meeste behoeften, en een bloedtest is de manier om te achterhalen of je echt een tekort hebt."
+		},
+		"128": {
+			"title": "Eten voor de training",
+			"short": "Een maaltijd of tussendoortje met koolhydraten en wat eiwit voor de training helpt je beginnen met voldoende brandstof. Kies voedsel dat goed in je maag ligt en test het bij gewone trainingen, nooit voor het eerst op een zware dag."
+		},
+		"129": {
+			"title": "Eten na de training",
+			"short": "Na een training helpt een maaltijd met eiwit en koolhydraten je spieren om te herstellen en hun brandstofvoorraden weer aan te vullen. De drang om binnen enkele minuten een shake te drinken is minder belangrijk dan goed eten in de uren erna."
+		},
+		"130": {
+			"title": "Eten voor vetverlies tijdens het trainen",
+			"short": "Om vet te verliezen moet je iets minder eten dan je verbruikt. Een hoge eiwitinname en doorgaan met krachttraining helpen je om spiermassa te behouden. Een klein, gestaag tekort is makkelijker vol te houden en schaadt je training minder dan een crashdieet."
+		},
+		"131": {
+			"title": "Eten om spieren op te bouwen",
+			"short": "Spieren groeien wanneer je ze hard traint, voldoende eiwit eet en genoeg totale energie binnenkrijgt om het nieuwe weefsel te ondersteunen. Streef naar ongeveer 1.4–2.0 g/kg eiwit, regelmatige maaltijden en een klein calorieoverschot, en wees geduldig."
+		},
+		"132": {
+			"title": "Maaltijden voor de week plannen en voorbereiden",
+			"short": "Een beetje plannen maakt het veel makkelijker om op drukke dagen genoeg eiwit en groente te eten. Kook een paar basisproducten in grote hoeveelheden, bewaar ze veilig en combineer ze gedurende de week."
+		},
+		"133": {
+			"title": "Voedingsetiketten lezen",
+			"short": "Een voedingsetiket vertelt wat er in één portie zit, en de portie is vaak kleiner dan wat je werkelijk eet. Controleer eerst de portiegrootte, daarna calorieën, eiwit, vezels en toegevoegde suikers."
+		},
+		"134": {
+			"title": "Porties inschatten zonder weegschaal",
+			"short": "Je hand heb je altijd bij je en hij past bij je lichaamsgrootte, dus het is een handige ruwe maat voor porties. Een handpalm eiwit, een vuist koolhydraten en een duim vet geven een snelle schatting als je eten niet kunt wegen."
+		},
+		"135": {
+			"title": "Creatinesuppletie",
+			"short": "Creatinemonohydraat is een van de best onderzochte sportsupplementen en kan de capaciteit bij hoge intensiteit en de toename van vetvrije massa bij gezonde volwassenen verbeteren. Dagelijks 3–5 gram is de gebruikelijke dosis, en mensen met nierproblemen moeten eerst een arts raadplegen."
+		},
+		"136": {
+			"title": "Cafeïne en prestatie",
+			"short": "Cafeïne kan uithoudingsvermogen, kracht en alertheid verbeteren bij doses van ongeveer 3–6 mg per kilogram lichaamsgewicht, ongeveer een uur voor het sporten ingenomen. Hogere doses geven meer bijwerkingen dan voordeel, en cafeïne laat in de dag kan je slaap kosten."
+		},
+		"137": {
+			"title": "Supplementen: wat het waard is en wat niet",
+			"short": "Eten komt eerst, en maar weinig supplementen hebben goed bewijs: eiwitpoeder als handig gemak, creatine en cafeïne voor de prestatie. De meeste andere producten zijn niet bewezen, en de kwaliteit verschilt per merk."
+		},
+		"138": {
+			"title": "Sportdranken en elektrolyten",
+			"short": "Sportdranken leveren vocht, koolhydraten en natrium, wat kan helpen tijdens lange of hete sessies. Voor een gewone training van een uur of minder is water meestal genoeg."
+		},
+		"139": {
+			"title": "Alcohol en training",
+			"short": "Alcohol kan het herstel van spieren na het sporten vertragen, en de CDC wijst erop dat zelfs matig drinken gezondheidsrisico's met zich meebrengt in vergelijking met niet drinken. Als je drinkt, houd het dan beperkt en uit de buurt van de uren direct na de training."
+		},
+		"140": {
+			"title": "Plantaardig eten voor actieve mensen",
+			"short": "Een goed gepland plantaardig dieet kan training en spiergroei ondersteunen. Eet een variatie aan eiwitbronnen, genoeg eten in totaal en een betrouwbare bron van vitamine B12."
+		},
+		"141": {
+			"title": "Populaire dieetpatronen",
+			"short": "Mediterraan eten, intermitterend vasten en koolhydraatarm eten kunnen allemaal werken voor sommige mensen, en geen enkel patroon is het beste voor iedereen. Het belangrijkste is dat het je genoeg eiwit en energie voor training geeft en dat je het vol kunt houden."
+		},
+		"142": {
+			"title": "Mythe: laat eten maakt je dik",
+			"short": "De klok zelf verandert eten niet in vet. Wat je over de hele dag eet, is het belangrijkst, al kunnen grote late maaltijden bij sommige mensen extra calorieën toevoegen en de slaap verstoren."
+		},
+		"143": {
+			"title": "Te weinig eten en lage energiebeschikbaarheid",
+			"short": "Als je te weinig eet voor de hoeveelheid die je traint, kan je lichaam tekortkomen aan energie voor basisfuncties. Dit heet lage energiebeschikbaarheid en het kan leiden tot Relative Energy Deficiency in Sport (REDs). Aanhoudende waarschuwingssignalen verdienen een bezoek aan je arts."
 		}
 	}
 }

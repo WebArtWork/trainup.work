@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Méditerranéen",
+			"text": "La Nutrition Source de Harvard le décrit comme un régime principalement végétal, avec l’huile d’olive comme principale matière grasse, du poisson au moins deux fois par semaine et peu de viande rouge. Il est associé à un risque cardiovasculaire plus faible. Il ne fixe pas de portions, donc il ne favorise la perte de poids que si les calories baissent aussi. C’est un bon choix par défaut pour l’entraînement, car il apporte beaucoup de glucides, de fibres et de bonnes graisses."
+		},
+		{
+			"title": "Jeûne intermittent",
+			"text": "Il consiste à ne manger qu’à certaines heures ou certains jours. La position de l’ISSN sur les régimes et la composition corporelle n’a trouvé aucun avantage significatif par rapport à une restriction calorique quotidienne pour la composition corporelle. Cela peut convenir aux personnes qui aiment moins de repas, mais il est plus difficile de placer assez de protéines et un repas d’avant-séance dans une fenêtre courte."
+		},
+		{
+			"title": "Pauvre en glucides",
+			"text": "La position de l’ISSN conclut qu’une grande variété d’approches, des régimes pauvres en lipides aux régimes pauvres en glucides ou cétogènes, peuvent être tout aussi efficaces pour la composition corporelle. Une alimentation très pauvre en glucides peut rendre les efforts intenses et répétés, ainsi que les longues séances, plus difficiles. La Nutrition Source de Harvard note que les études à long terme n’ont pas montré qu’un régime l’emporte constamment sur les autres pour la perte de poids."
+		},
+		{
+			"title": "Exemple",
+			"text": "Une personne qui aime sauter le petit-déjeuner peut essayer de manger dans une fenêtre de 10 heures tout en prenant 3 repas riches en protéines. Si les séances semblent plates ou si le sommeil se dégrade, elle revient à des repas réguliers."
+		},
+		{
+			"title": "Utiliser TrainUp",
+			"text": "La page Nutrition affiche vos objectifs quotidiens quel que soit le schéma suivi, donc utilisez-la pour vérifier protéines et calories. Demandez d’abord l’avis d’un médecin ou d’un diététicien si vous êtes enceinte, âgée de moins de 18 ans, diabétique, si vous prenez un traitement ou si vous avez eu des troubles du comportement alimentaire."
+		}
+	],
+	"sources": [
+		{
+			"label": "Harvard T.H. Chan School : régime méditerranéen",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/diet-reviews/mediterranean-diet/"
+		},
+		{
+			"label": "Position de l’ISSN : régimes et composition corporelle",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5470183/"
+		},
+		{
+			"label": "Harvard T.H. Chan School : poids santé",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/"
+		}
+	]
+}

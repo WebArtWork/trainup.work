@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Wat vet doet",
+			"text": "Je lichaam heeft vet nodig voor celmembranen, hormonen en de opname van de vitamines A, D, E en K. Vet is ook energierijk, met meer calorieën per gram dan eiwit of koolhydraten. Heel vetarm eten kan je hongerig laten zijn en je van sommige voedingsstoffen laten tekortkomen."
+		},
+		{
+			"title": "Hoeveel en welk soort",
+			"text": "De WHO adviseert dat vet minimaal 15% en maximaal 30% van de dagelijkse energie levert, met verzadigd vet onder 10% en transvet onder 1%. De Nutrition Source van Harvard koppelt onverzadigde vetten uit olijfolie, noten, zaden en vis aan een lager risico op ziekten. Het zegt dat verzadigde vetten uit rood vlees, boter en kaas minder gezond zijn dan onverzadigde vetten."
+		},
+		{
+			"title": "Praktische keuzes",
+			"text": "Bak met olijf- of koolzaadolie, voeg noten of zaden aan maaltijden toe en eet regelmatig vis. Controleer bij gefrituurde en verpakte producten het etiket op gedeeltelijk gehard vet, een bron van transvet. Een grote vettige maaltijd vlak voor de training kan zwaar in je maag liggen, dus houd het eten van tevoren lichter."
+		},
+		{
+			"title": "Voorbeeld",
+			"text": "Een bonensalade aanmaken met olijfolie en een handje walnoten geeft je vet uit gezonde bronnen en helpt je de vitamines uit de groente op te nemen."
+		},
+		{
+			"title": "Met TrainUp",
+			"text": "De Voedingspagina toont een vetdoel naast eiwit en koolhydraten. Als je maaltijden logt, let dan op of je vet vooral uit oliën, noten en vis komt of uit gefrituurde en verpakte producten."
+		}
+	],
+	"sources": [
+		{
+			"label": "WHO: gezond voedingspatroon",
+			"url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+		},
+		{
+			"label": "Harvard T.H. Chan School: vetten en cholesterol",
+			"url": "https://nutritionsource.hsph.harvard.edu/what-should-you-eat/fats-and-cholesterol/"
+		}
+	]
+}

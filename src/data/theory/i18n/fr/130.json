@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Ampleur du déficit",
+			"text": "La position de l’ISSN sur les régimes et la composition corporelle indique que plus vous avez de masse grasse, plus vous pouvez réduire les calories de façon marquée, et qu’une perte plus lente aide à préserver la masse maigre chez les personnes plus minces. Une réduction modérée, avec une baisse progressive du poids sur plusieurs semaines, est un bon point de départ. Des apports très bas rendent l’entraînement plus difficile et la récupération plus lente."
+		},
+		{
+			"title": "Protéines et entraînement de force",
+			"text": "Des protéines plus élevées aident à garder du muscle quand vous mangez moins. La position de l’ISSN sur les régimes indique que les personnes minces, pratiquant l’entraînement en résistance et en déficit, peuvent avoir besoin de plus de protéines que d’habitude, jusqu’à 2.3–3.1 g par kilogramme de masse maigre. La plupart des gens s’en sortent bien avec la fourchette de 1.4–2.0 g/kg présentée dans les théories sur les protéines. Continuez à soulever des charges, car le signal d’entraînement indique à votre corps de conserver le muscle."
+		},
+		{
+			"title": "Le schéma que vous choisissez",
+			"text": "La Nutrition Source de Harvard indique que les études à long terme n’ont pas montré systématiquement qu’un régime l’emporte sur les autres pour perdre du poids. Choisissez une approche riche en légumes, en protéines et en aliments que vous aimez, car le régime que vous pouvez tenir est celui qui fonctionne."
+		},
+		{
+			"title": "Exemple",
+			"text": "Une personne qui s’entraîne trois fois par semaine réduit ses collations et ses grosses portions du soir, garde des protéines à chaque repas et continue à soulever des charges. Au cours des 8 semaines suivantes, la tendance de la balance baisse lentement tandis que ses charges restent stables."
+		},
+		{
+			"title": "Utiliser TrainUp",
+			"text": "La page Nutrition donne un objectif quotidien basé sur votre profil, et le suivi du poids sur votre tableau de bord montre la tendance. Si votre énergie, votre sommeil ou votre humeur baissent, mangez davantage. Évitez les régimes et demandez l’avis d’un médecin ou d’un diététicien si vous êtes enceinte, âgée de moins de 18 ans, si vous avez une pathologie ou si vous avez souffert de troubles du comportement alimentaire."
+		}
+	],
+	"sources": [
+		{
+			"label": "Position de l’ISSN : régimes et composition corporelle",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5470183/"
+		},
+		{
+			"label": "Position de l’ISSN : protéines et exercice",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Harvard T.H. Chan School : poids santé",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/"
+		}
+	]
+}

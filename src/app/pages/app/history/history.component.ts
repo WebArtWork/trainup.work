@@ -136,6 +136,9 @@ import { StateMessageComponent } from '../../../ui/state-message/state-message.c
 													<li class="flex justify-between gap-3 py-2.5 text-sm">
 														<span class="text-[var(--c-text-strong)]">{{ exercise.name }}</span>
 														<span class="tabular-nums text-[var(--c-text-muted)]">
+															@if (topWeight(exercise); as kg) {
+																{{ kg }} <span translate>кг</span> ·
+															}
 															{{ exerciseDone(exercise) }} / {{ exercise.sets.length }}
 														</span>
 													</li>
@@ -202,6 +205,15 @@ export class HistoryComponent {
 
 	protected exerciseDone(exercise: SessionExercise): number {
 		return exercise.sets.filter((set) => set.status === 'done').length;
+	}
+
+	/** Heaviest weight of the exercise's done sets, if it was logged. */
+	protected topWeight(exercise: SessionExercise): number | null {
+		const weights = exercise.sets.flatMap((set) =>
+			set.status === 'done' && typeof set.weightKg === 'number' && set.weightKg > 0 ? [set.weightKg] : [],
+		);
+
+		return weights.length ? Math.max(...weights) : null;
 	}
 
 	protected doneSets(session: WorkoutSession): number {

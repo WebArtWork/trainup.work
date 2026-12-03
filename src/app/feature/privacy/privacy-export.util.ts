@@ -3,6 +3,7 @@ export const USER_DATA_COLLECTIONS = [
 	'trainingSetups',
 	'limitations',
 	'weights',
+	'nutrition',
 	'plans',
 	'sessions',
 	'exerciseFlags',

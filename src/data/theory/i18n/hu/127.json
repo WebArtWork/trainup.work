@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Vas",
+			"text": "A vas oxigént szállít a véredben. Az Egyesült Királyság Nemzeti Egészségügyi Szolgálata (NHS) szerint a 19 éves kortól felnőtt férfiaknak napi 8,7 mg vasra van szükségük, a 19 és 49 év közötti nőknek pedig 14,8 mg-ra, ezt főleg vörös húsból, babból, diófélékből, aszalt gyümölcsökből és dúsított gabonapelyhekből kell fedezni. Az erős menstruáció növeli a vashiány kockázatát. A 20 mg feletti adagok székrekedést, hányingert és gyomorfájdalmat okozhatnak, ezért vaskészítményt csak akkor szedj, ha az orvos megerősíti, hogy szükséged van rá."
+		},
+		{
+			"title": "D-vitamin",
+			"text": "A D-vitamin a csontokat és az izmokat támogatja. Az NHS napi 10 mikrogrammot javasol, és októbertől március elejéig étrend-kiegészítőt ajánl, amikor a napfény az Egyesült Királyságban túl gyenge ahhoz, hogy a szervezet elegendőt termeljen. Az olajos halak, a tojássárgája és a dúsított élelmiszerek adnak valamennyit. Az NHS óva int attól, hogy napi 100 mikrogrammnál (4000 NE) többet vegyél be. A saját igényed attól függ, hol élsz és mennyit tartózkodsz a napon."
+		},
+		{
+			"title": "Kalcium",
+			"text": "A kalcium építi a csontokat, és segíti az izmok összehúzódását. Az NHS szerint a 19 és 64 év közötti felnőtteknek napi 700 mg-ra van szükségük, amit a változatos étrend általában tejtermékekből, dúsított növényi italokból, leveles zöldségekből és csontostul elfogyasztott halból biztosít. Napi 1500 mg feletti bevitel gyomorfájdalmat és hasmenést okozhat."
+		},
+		{
+			"title": "Példa",
+			"text": "Ha egy vegetáriánus futó hetekig szokatlanul fáradtnak érzi magát, kérhet orvostól olyan vérvizsgálatot, amely a vasraktárakat is méri. Ez biztonságosabb, mint nagy dózisú készítményt kezdeni anélkül, hogy tudnád, szükséged van-e rá."
+		},
+		{
+			"title": "A TrainUp használata",
+			"text": "A Táplálkozás oldal a kalóriákat és a makrotápanyagokat követi, a vitaminokat és az ásványi anyagokat nem. Ha korlátozott étrendet követsz, erős menstruációd van, vagy hetekig fáradtnak érzed magad, kérdezd meg orvosodat vagy dietetikusodat."
+		}
+	],
+	"sources": [
+		{
+			"label": "NHS: vas",
+			"url": "https://www.nhs.uk/conditions/vitamins-and-minerals/iron/"
+		},
+		{
+			"label": "NHS: D-vitamin",
+			"url": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/"
+		},
+		{
+			"label": "NHS: kalcium",
+			"url": "https://www.nhs.uk/conditions/vitamins-and-minerals/calcium/"
+		}
+	]
+}

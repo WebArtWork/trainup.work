@@ -511,6 +511,47 @@ describe('users/{uid}/weights', () => {
 	});
 });
 
+describe('users/{uid}/nutrition', () => {
+	const day = (date = '2026-12-03') => ({
+		schemaVersion: 1,
+		date,
+		foods: [
+			{ id: 'f1', meal: 'breakfast', name: 'Oats', kcal: 185, protein: 6, carbs: 30, fat: 3.5, eaten: true },
+		],
+		waterMl: 750,
+		updatedAt: serverTimestamp(),
+	});
+	const settings = (goal = 'lose') => ({
+		schemaVersion: 1,
+		goal,
+		activePlanId: 'female-lose',
+		planStartDate: '2026-12-03',
+		updatedAt: serverTimestamp(),
+	});
+	const ref = (uid: string, id = '2026-12-03') => doc(db(uid), `users/alice/nutrition/${id}`);
+
+	it('lets the owner save a day and the diet goal', async () => {
+		await assertSucceeds(setDoc(ref('alice'), day()));
+		await assertSucceeds(setDoc(ref('alice', 'settings'), settings()));
+		await assertSucceeds(getDoc(ref('alice')));
+	});
+
+	it('keeps other people out', async () => {
+		await assertFails(setDoc(ref('bob'), day()));
+		await assertFails(getDoc(ref('bob', 'settings')));
+	});
+
+	it('rejects bad ids, goals, water and extra fields', async () => {
+		await assertFails(setDoc(ref('alice', 'today'), day('today')));
+		await assertFails(setDoc(ref('alice'), day('2026-12-02')));
+		await assertFails(setDoc(ref('alice'), { ...day(), waterMl: 20000 }));
+		await assertFails(setDoc(ref('alice'), { ...day(), extra: true }));
+		await assertFails(setDoc(ref('alice', 'settings'), settings('bulk')));
+		await assertFails(setDoc(ref('alice', 'settings'), { ...settings(), planStartDate: 'soon' }));
+		await assertSucceeds(setDoc(ref('alice', 'settings'), { ...settings(), activePlanId: null, planStartDate: null }));
+	});
+});
+
 describe('account deletion', () => {
 	const planRef = (uid: string) => doc(db(uid), 'users/alice/plans/plan1');
 	const savePlan = () =>

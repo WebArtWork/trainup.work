@@ -34,7 +34,8 @@
 		"safety": "Biztonság és korlátok",
 		"groups": "Különleges csoportok",
 		"progress": "Haladás követése",
-		"myths": "Tévhitek"
+		"myths": "Tévhitek",
+		"nutrition": "Táplálkozás"
 	},
 	"theories": {
 		"1": {
@@ -516,6 +517,98 @@
 		"120": {
 			"title": "Tévhit: fájdalom nélkül nincs fejlődés",
 			"short": "Az erőfeszítés és a fokozatosan nehezebb edzés erőnlétet épít, de a fejlődéshez nincs szükséged fájdalomra vagy súlyos izomlázra. Olyan kihívásra törekedj, amelyet kontrollálni tudsz, jó technikára és regenerációra, és ne azzal mérd a sikert, mennyit szenvedsz."
+		},
+		"121": {
+			"title": "Energiamérleg és kalóriák",
+			"short": "A kalória az ételben lévő energia mértékegysége. A testsúlyod hosszú távú alakulása azt mutatja, hogyan viszonyul a bevitt energia ahhoz, amennyit a tested felhasznál. Ha többet eszel, mint amennyit elhasználsz, hajlamos vagy hízni, ha kevesebbet, akkor fogyni. Az étel minősége, az alvás és a stressz azonban szintén alakítja az étvágyat és az eredményt."
+		},
+		"122": {
+			"title": "Mennyi fehérjére van szükséged aktív emberként",
+			"short": "A legtöbb rendszeresen edző, egészséges embernek testtömeg-kilogrammonként nagyjából 1,4–2,0 gramm fehérje naponta elegendő. Az kb. 1,6 g/kg fölé menve a legtöbb embernél már alig nő az izomtömeg, így a több nem automatikusan jobb."
+		},
+		"123": {
+			"title": "A fehérje elosztása a nap során",
+			"short": "A napi fehérjemennyiség a legfontosabb. Ha lehet, oszd el három-négy étkezésre, körülbelül 20–40 grammonként, így az izmok rendszeresen kapnak építőanyagot. Ez inkább hasznos szokás, mint szigorú szabály."
+		},
+		"124": {
+			"title": "A szénhidrátok mint edzésüzemanyag",
+			"short": "A szénhidrát az izmokban és a májban glikogén formájában raktározódik, és ez a fő üzemanyag a kemény és hosszú erőfeszítésekhez. A heti néhány alkalommal edzők többsége mérsékelt mennyiséget igényel, az igény pedig az edzésmennyiséggel nő."
+		},
+		"125": {
+			"title": "Étkezési zsírok",
+			"short": "A zsírra szükséged van a sejtmembránokhoz, a hormonokhoz és az A-, D-, E- és K-vitamin felszívódásához. A zsír típusa többet számít, mint az alacsony zsírtartalom címkéje, a WHO pedig azt javasolja, hogy az energiád nagyjából 15–30%-a zsírból származzon."
+		},
+		"126": {
+			"title": "Rost, zöldség és gyümölcs",
+			"short": "A zöldségek, a gyümölcsök és más növényi élelmiszerek rostot, vitaminokat és ásványi anyagokat adnak, amelyek támogatják az egészséget és a regenerációt. A WHO napi legalább 400 gramm gyümölcsöt és zöldséget, valamint legalább 25 gramm rostot javasol."
+		},
+		"127": {
+			"title": "Kulcsfontosságú mikrotápanyagok aktív embereknek",
+			"short": "A vas, a D-vitamin és a kalcium azok a mikrotápanyagok, amelyekről az aktív emberek a legtöbbször kérdeznek. A változatos étrend a legtöbb igényt fedezi, és a vérvizsgálat mutatja meg, hogy valóban alacsony-e a szinted."
+		},
+		"128": {
+			"title": "Étkezés edzés előtt",
+			"short": "Egy szénhidrátot és némi fehérjét tartalmazó étkezés vagy snack edzés előtt feltölt, így üzemanyaggal kezded az edzést. Olyan ételeket válassz, amelyek jól esnek a gyomrodnak, és hétköznapi edzéseken teszteld őket, sose először egy nehéz napon."
+		},
+		"129": {
+			"title": "Étkezés edzés után",
+			"short": "Edzés után a fehérjét és szénhidrátot tartalmazó étkezés segíti az izmok helyreállítását és a glikogénraktárak feltöltését. Az a sietség, hogy perceken belül megigyunk egy turmixot, kevésbé számít, mint az, hogy a következő néhány órában jól étkezz."
+		},
+		"130": {
+			"title": "Zsírvesztés edzés mellett",
+			"short": "A zsír leadásához kevesebbet kell enned, mint amennyit elhasználsz. A fehérje magas szinten tartása és az erőedzés folytatása segít megtartani az izmokat. Egy kis, állandó hiány könnyebben tartható, és kevésbé rontja az edzésed, mint egy drasztikus diéta."
+		},
+		"131": {
+			"title": "Étkezés izomépítéshez",
+			"short": "Az izom akkor nő, ha keményen edzel, elég fehérjét eszel, és elég összes energiát veszel be ahhoz, hogy fedezze az új szövetet. Törekedj napi 1,4–2,0 g/kg fehérjére, rendszeres étkezésekre és kis kalóriatöbbletre, és légy türelmes."
+		},
+		"132": {
+			"title": "Heti étkezéstervezés és előkészítés",
+			"short": "Egy kis tervezéssel könnyebb elég fehérjét és zöldséget enni a zsúfolt napokon. Főzz néhány alapot nagyobb adagban, tárold biztonságosan, és keverd őket a hét folyamán."
+		},
+		"133": {
+			"title": "Élelmiszer-címkék olvasása",
+			"short": "A tápanyagtáblázat azt mutatja, mi van egy adagban, és az adag gyakran kisebb, mint amennyit valójában eszel. Először az adagméretet nézd meg, aztán a kalóriát, a fehérjét, a rostot és a hozzáadott cukrot."
+		},
+		"134": {
+			"title": "Adagok becslése mérleg nélkül",
+			"short": "A kezed mindig veled van, és a tested méretéhez igazodik, ezért jó durva mérőeszköz az adagokhoz. Egy tenyérnyi fehérje, egy marok szénhidrát és egy hüvelykujjnyi zsír gyors becslést ad, ha nincs mérleged."
+		},
+		"135": {
+			"title": "Kreatin",
+			"short": "A kreatin-monohidrát az egyik legtöbbet vizsgált sportkiegészítő, és egészséges felnőtteknél javíthatja a nagy intenzitású terhelés kapacitását és a sovány tömeg gyarapodását. A szokásos adag napi 3–5 gramm, a veseproblémával küzdőknek pedig előbb orvost kell kérdezniük."
+		},
+		"136": {
+			"title": "Koffein és teljesítmény",
+			"short": "A koffein testtömeg-kilogrammonként nagyjából 3–6 mg-os adagban, edzés előtt körülbelül egy órával javíthatja az állóképességet, az erőt és az éberséget. A nagyobb adagok inkább mellékhatásokat okoznak, mint előnyt, a késő délutáni koffein pedig az alvásodat ronthatja."
+		},
+		"137": {
+			"title": "Étrend-kiegészítők: mi éri meg és mi nem",
+			"short": "Az étel áll az első helyen, és csak néhány kiegészítőnek van jó bizonyítéka: a fehérjeport kényelmi okból, a kreatint és a koffeint a teljesítményért. A legtöbb más termék bizonyítatlan, és a minőség márkánként változik."
+		},
+		"138": {
+			"title": "Sportitalok és elektrolitok",
+			"short": "A sportitalok folyadékot, szénhidrátot és nátriumot adnak, ami segíthet hosszú vagy forró edzések alatt. Egy normál, egy óránál rövidebb edzéshez általában a víz is elég."
+		},
+		"139": {
+			"title": "Alkohol és edzés",
+			"short": "Az alkohol lassíthatja az izmok regenerációját edzés után, a CDC szerint pedig még a mérsékelt ivás is kockázattal jár a nem ivással szemben. Ha iszol, tartsd kicsinek, és az edzés utáni órákat hagyd ki."
+		},
+		"140": {
+			"title": "Növényi alapú étkezés aktív embereknek",
+			"short": "Egy jól megtervezett növényi alapú étrend támogathatja az edzést és az izomépítést. Egyél változatos fehérjeforrásokat, elegendő ételt összesen, és biztos B12-forrást."
+		},
+		"141": {
+			"title": "Népszerű étrendi minták",
+			"short": "A mediterrán, az időszakos böjt és az alacsony szénhidráttartalmú étrend egyesek számára működhet, és nincs mindenkinek egyformán legjobb minta. Az a lényeg, hogy elég fehérjét és energiát adjon az edzéshez, és hosszú távon tartható legyen."
+		},
+		"142": {
+			"title": "Tévhit: a késő esti evés híztat",
+			"short": "Maga az óra nem változtatja zsírrá az ételt. Az egész napi bevitel számít a legtöbbet, bár a nagy késői étkezések egyeseknél extra kalóriát adhatnak, és zavarhatják az alvást."
+		},
+		"143": {
+			"title": "Túl kevés evés és alacsony energiaellátottság",
+			"short": "Ha túl keveset eszel ahhoz képest, amennyit edzel, a tested energiahiányba kerülhet az alapvető működésekhez. Ezt alacsony energiaellátottságnak hívják, és a sportban jelentkező relatív energiahiány (REDs) állapotához vezethet. A tartós figyelmeztető jelek orvosi vizsgálatot érdemelnek."
 		}
 	}
 }

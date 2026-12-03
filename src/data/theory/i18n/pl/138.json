@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Co zawierają",
+			"text": "Napoje sportowe łączą wodę, cukry i sód. Węglowodany dostarczają paliwa, a sód pomaga zatrzymać płyny. Wspólne stanowisko Akademii Żywienia i Dietetyki, Dietitians of Canada i ACSM obejmuje strategie płynów i węglowodanów dla sportowców i wiąże potrzebę z długością i intensywnością wysiłku."
+		},
+		{
+			"title": "Kiedy pomagają",
+			"text": "Najbardziej przydają się przy długich sesjach, mocnym wysiłku w upale lub bardzo obfitym poceniu się. Stanowisko NATA o uzupełnianiu płynów mówi, że plan picia powinien odzwierciedlać utratę potu, warunki otoczenia i długość ćwiczeń. Przy treningu na siłowni trwającym godzinę lub mniej większości osób wystarczy woda i normalny posiłek po nim."
+		},
+		{
+			"title": "Na co uważać",
+			"text": "Napoje sportowe zawierają cukier, a WHO sugeruje utrzymanie wolnych cukrów poniżej 10% dziennej energii. Picie dużych ilości jakiegokolwiek płynu ponad pragnienie może rozcieńczyć sód we krwi, jak wyjaśnia teoria o nawodnieniu. Jeśli masz nadciśnienie lub chorobę serca albo nerek, zapytaj lekarza przed używaniem produktów elektrolitowych."
+		},
+		{
+			"title": "Przykład",
+			"text": "Podczas gorącej dwugodzinnej wędrówki lub długiego biegu możesz wziąć napój sportowy albo dodać słoną przekąskę. Na 45-minutowym treningu siłowym pijesz wodę, gdy czujesz pragnienie."
+		},
+		{
+			"title": "Jak korzystać z TrainUp",
+			"text": "Strona Odżywianie ma licznik wody, a sekcja Żywność w Sklepie zawiera napoje. Przed zakupem sprawdź na etykiecie cukier i sód."
+		}
+	],
+	"sources": [
+		{
+			"label": "Stanowisko NATA: uzupełnianie płynów u osób aktywnych fizycznie",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5634236/"
+		},
+		{
+			"label": "Wspólne stanowisko o żywieniu a wydolności sportowej",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		},
+		{
+			"label": "WHO: zdrowa dieta",
+			"url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+		}
+	]
+}

@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Mai întâi porțiile",
+			"text": "FDA recomandă să verifici câte porții conține ambalajul, pentru că fiecare cifră de pe etichetă se aplică unei singure porții. Dacă mănânci două porții, dublezi caloriile și nutrienții. Mărimea porției este o cantitate standard și nu este o recomandare despre cât să mănânci."
+		},
+		{
+			"title": "Procentul din valoarea zilnică",
+			"text": "%DV arată cât contribuie o porție la un obiectiv zilnic. FDA spune că 5% sau mai puțin este scăzut, iar 20% sau mai mult este ridicat. Urmărește un %DV mai mare pentru fibre, calciu, fier și potasiu, și un %DV mai mic pentru grăsimi saturate, sodiu și zaharuri adăugate."
+		},
+		{
+			"title": "Zaharurile și lista de ingrediente",
+			"text": "Zaharurile adăugate sunt trecute separat de zaharurile totale, care includ zaharurile naturale din lapte și fructe. OMS sugerează ca zaharurile libere să rămână sub 10% din energia zilnică. Ingredientele sunt listate de la cel mai mult la cel mai puțin, în funcție de greutate, deci zahărul aproape de începutul listei spune ceva."
+		},
+		{
+			"title": "Exemplu",
+			"text": "O bară de granola scrie 150 de calorii și 8 grame de zaharuri adăugate pe porție, dar pachetul conține două bare. Dacă le mănânci pe amândouă, iei 300 de calorii și 16 grame de zaharuri adăugate. Dacă obiectivul tău sunt proteinele, compară proteinele pe porție între mărci, la aceeași mărime a porției."
+		},
+		{
+			"title": "Folosirea TrainUp",
+			"text": "Când înregistrezi un aliment ambalat pe pagina Nutrition, introdu cantitatea pe care ai mâncat-o efectiv, nu porția de pe etichetă. Secțiunea Alimente din Store listează proteine, gustări și băuturi, iar tu le poți compara în același fel."
+		}
+	],
+	"sources": [
+		{
+			"label": "FDA: cum să înțelegi și să folosești eticheta Nutrition Facts",
+			"url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label"
+		},
+		{
+			"label": "OMS: dietă sănătoasă",
+			"url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+		}
+	]
+}

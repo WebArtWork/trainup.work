@@ -34,7 +34,8 @@
 		"safety": "Seguridad y limitaciones",
 		"groups": "Grupos específicos",
 		"progress": "Seguimiento del progreso",
-		"myths": "Mitos"
+		"myths": "Mitos",
+		"nutrition": "Nutrición"
 	},
 	"theories": {
 		"1": {
@@ -516,6 +517,98 @@
 		"120": {
 			"title": "Mito: sin dolor no hay ganancia",
 			"short": "El esfuerzo y un entrenamiento cada vez más exigente desarrollan la forma física, pero no necesitas dolor ni agujetas intensas para mejorar. Busca un desafío que puedas controlar, buena técnica y recuperación, y no midas el éxito por cuánto sufres."
+		},
+		"121": {
+			"title": "Balance energético y calorías",
+			"short": "Las calorías son la energía de los alimentos, y la tendencia de tu peso con el tiempo refleja cómo se compara esa ingesta con lo que tu cuerpo usa. Comer más de lo que usas suele aumentar el peso, y comer menos suele reducirlo, pero la calidad de la comida, el sueño y el estrés también influyen en el apetito y en los resultados."
+		},
+		"122": {
+			"title": "Cuánta proteína necesitan las personas activas",
+			"short": "La mayoría de las personas sanas que entrenan con regularidad obtienen buenos resultados con unos 1.4–2.0 gramos de proteína por kilogramo de peso corporal al día. Pasar de unos 1.6 g/kg aporta poco músculo extra para la mayoría de las personas, así que más no siempre es mejor."
+		},
+		"123": {
+			"title": "Repartir la proteína a lo largo del día",
+			"short": "Lo que más importa es la proteína total del día. Si puedes, repartirla en tres o cuatro comidas de unos 20–40 gramos cada una da a tus músculos un material de construcción regular, y es un hábito sensato más que una regla estricta."
+		},
+		"124": {
+			"title": "Los carbohidratos como combustible para el entrenamiento",
+			"short": "Los carbohidratos se almacenan en los músculos y el hígado como glucógeno, y son el principal combustible para esfuerzos intensos y largos. La mayoría de las personas que entrenan unas pocas veces por semana necesitan una cantidad moderada, y las necesidades aumentan con el volumen de entrenamiento."
+		},
+		"125": {
+			"title": "Grasas en la alimentación",
+			"short": "La grasa aporta ácidos grasos esenciales, ayuda a absorber algunas vitaminas y hace que las comidas sean saciantes. El tipo de grasa importa más que una etiqueta de bajo contenido en grasa, y la OMS sugiere obtener alrededor del 15–30% de la energía a partir de la grasa."
+		},
+		"126": {
+			"title": "Fibra, verduras y fruta",
+			"short": "Las verduras, la fruta y otros alimentos vegetales aportan fibra, vitaminas y minerales que favorecen la salud y la recuperación. La OMS recomienda al menos 400 gramos de fruta y verdura y al menos 25 gramos de fibra al día."
+		},
+		"127": {
+			"title": "Micronutrientes clave para personas activas",
+			"short": "El hierro, la vitamina D y el calcio son los micronutrientes que más preguntan las personas activas. Una dieta variada cubre la mayoría de las necesidades, y un análisis de sangre es la forma de saber si de verdad estás bajo."
+		},
+		"128": {
+			"title": "Comer antes de entrenar",
+			"short": "Una comida o un tentempié con carbohidratos y algo de proteína antes de entrenar te ayuda a empezar con energía. Elige alimentos que te sienten bien en el estómago y pruébalos primero en sesiones normales, nunca por primera vez en un día intenso."
+		},
+		"129": {
+			"title": "Comer después de entrenar",
+			"short": "Después de entrenar, una comida con proteína y carbohidratos ayuda a tus músculos a recuperarse y a reponer sus reservas de combustible. La prisa por tomar un batido en pocos minutos importa menos que comer bien durante las siguientes horas."
+		},
+		"130": {
+			"title": "Comer para perder grasa mientras entrenas",
+			"short": "Para perder grasa necesitas comer un poco menos de lo que gastas, y mantener alta la proteína y el entrenamiento de fuerza ayuda a conservar el músculo. Un déficit pequeño y constante es más fácil de sostener y menos probable que perjudique tu entrenamiento que una dieta drástica."
+		},
+		"131": {
+			"title": "Comer para ganar músculo",
+			"short": "El músculo crece cuando lo entrenas con intensidad, comes suficiente proteína y tomas suficiente energía total para sostener el nuevo tejido. Apunta a unos 1.4–2.0 g/kg de proteína, comidas regulares y un pequeño superávit calórico, y ten paciencia."
+		},
+		"132": {
+			"title": "Planificar y preparar comidas para la semana",
+			"short": "Un poco de planificación facilita mucho comer suficientes proteínas y verduras en días ocupados. Cocina en cantidad algunos básicos, guárdalos bien y combínalos a lo largo de la semana."
+		},
+		"133": {
+			"title": "Leer las etiquetas nutricionales",
+			"short": "La etiqueta nutricional indica qué contiene una porción, y la porción suele ser más pequeña de lo que realmente comes. Comprueba primero el tamaño de la porción y luego las calorías, las proteínas, la fibra y los azúcares añadidos."
+		},
+		"134": {
+			"title": "Estimar porciones sin báscula",
+			"short": "Tu mano siempre está contigo y es proporcional a tu cuerpo, así que sirve como medida aproximada de las porciones. Una palma de proteína, un puño de carbohidratos y un pulgar de grasa dan una estimación rápida cuando no puedes pesar la comida."
+		},
+		"135": {
+			"title": "Creatina",
+			"short": "El monohidrato de creatina es uno de los suplementos deportivos más estudiados, y puede mejorar la capacidad de ejercicio de alta intensidad y las ganancias de masa magra en adultos sanos. La dosis habitual es de 3–5 gramos al día, y las personas con problemas renales deben consultar primero a un médico."
+		},
+		"136": {
+			"title": "Cafeína y rendimiento",
+			"short": "La cafeína puede mejorar la resistencia, la fuerza y el estado de alerta con dosis de unos 3–6 mg por kilogramo de peso corporal, tomada aproximadamente una hora antes del ejercicio. Las dosis más altas añaden más efectos secundarios que beneficios, y la cafeína a última hora del día puede costarte sueño."
+		},
+		"137": {
+			"title": "Suplementos: qué merece la pena y qué no",
+			"short": "La comida va primero, y solo unos pocos suplementos tienen buena evidencia: el polvo de proteína por comodidad, y la creatina y la cafeína para el rendimiento. La mayoría de los demás productos no están demostrados, y la calidad varía según la marca."
+		},
+		"138": {
+			"title": "Bebidas deportivas y electrolitos",
+			"short": "Las bebidas deportivas aportan líquido, carbohidratos y sodio, lo que puede ayudar en sesiones largas o con calor. Para un entrenamiento normal de una hora o menos, el agua suele bastar."
+		},
+		"139": {
+			"title": "Alcohol y entrenamiento",
+			"short": "El alcohol puede frenar la recuperación muscular después del ejercicio, y el CDC señala que incluso un consumo moderado conlleva riesgos para la salud en comparación con no beber. Si bebes, hazlo con moderación y lejos de las horas inmediatamente posteriores al entrenamiento."
+		},
+		"140": {
+			"title": "Alimentación basada en plantas para personas activas",
+			"short": "Una alimentación vegetal bien planificada puede favorecer el entrenamiento y la ganancia muscular. Come variedad de fuentes de proteína, suficiente comida en total y una fuente fiable de vitamina B12."
+		},
+		"141": {
+			"title": "Patrones de dieta populares",
+			"short": "La dieta mediterránea, el ayuno intermitente y las dietas bajas en carbohidratos pueden funcionar para algunas personas, y ningún patrón es el mejor para todos. Lo que más cuenta es que te aporte suficientes proteínas y energía para entrenar y que puedas mantenerla en el tiempo."
+		},
+		"142": {
+			"title": "Mito: comer tarde de noche hace engordar",
+			"short": "El reloj en sí no convierte la comida en grasa. Lo que más importa es lo que comes a lo largo de todo el día, aunque las comidas grandes y tardías pueden añadir calorías extra y alterar el sueño de algunas personas."
+		},
+		"143": {
+			"title": "Comer de menos y disponibilidad energética baja",
+			"short": "Si comes muy poco para la cantidad que entrenas, tu cuerpo puede quedarse sin energía para sus funciones básicas. Esto se llama disponibilidad energética baja y puede derivar en el Déficit Energético Relativo en el Deporte (REDs). Las señales de alerta persistentes merecen una visita a tu médico."
 		}
 	}
 }

@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Was sie enthalten",
+			"text": "Sportgetränke kombinieren Wasser, Zucker und Natrium. Die Kohlenhydrate liefern Energie, und das Natrium hilft, Flüssigkeit im Körper zu halten. Die gemeinsame Position der Academy of Nutrition and Dietetics, der Dietitians of Canada und des ACSM behandelt Strategien für Flüssigkeit und Kohlenhydrate bei Sportlerinnen und Sportlern und bindet den Bedarf an Dauer und Intensität der Belastung."
+		},
+		{
+			"title": "Wann sie helfen",
+			"text": "Am nützlichsten sind sie bei langen Einheiten, harten Belastungen bei Hitze oder sehr starkem Schwitzen. Die Stellungnahme der NATA zum Flüssigkeitsersatz besagt, dass Trinkpläne den Schweißverlust, die Umgebung und die Dauer der Belastung berücksichtigen sollten. Bei einer Trainingseinheit im Fitnessstudio von einer Stunde oder weniger reichen für die meisten Menschen Wasser und eine normale Mahlzeit danach."
+		},
+		{
+			"title": "Worauf du achten solltest",
+			"text": "Sportgetränke enthalten Zucker, und die WHO empfiehlt, freie Zucker unter 10% der täglichen Energie zu halten. Größere Mengen einer beliebigen Flüssigkeit über den Durst hinaus können das Natrium im Blut verdünnen, wie die Theorie zur Flüssigkeitszufuhr erklärt. Frag deine Ärztin oder deinen Arzt, bevor du Elektrolytprodukte nimmst, wenn du Bluthochdruck oder eine Herz- oder Nierenerkrankung hast."
+		},
+		{
+			"title": "Beispiel",
+			"text": "Bei einer heißen 2-stündigen Wanderung oder einem langen Lauf nimmst du vielleicht ein Sportgetränk mit oder isst einen salzigen Snack. Bei einem 45-minütigen Krafttraining trinkst du Wasser, wenn du Durst hast."
+		},
+		{
+			"title": "Mit TrainUp",
+			"text": "Die Seite Ernährung hat einen Wassertracker, und der Bereich Lebensmittel im Store listet Getränke auf. Prüfe vor dem Kauf Zucker und Natrium auf dem Etikett."
+		}
+	],
+	"sources": [
+		{
+			"label": "NATA-Positionspapier: Flüssigkeitsersatz für körperlich Aktive",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5634236/"
+		},
+		{
+			"label": "Gemeinsame Position zu Ernährung und sportlicher Leistung",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		},
+		{
+			"label": "WHO: gesunde Ernährung",
+			"url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+		}
+	]
+}

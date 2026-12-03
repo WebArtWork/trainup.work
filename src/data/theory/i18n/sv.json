@@ -34,7 +34,8 @@
 		"safety": "Säkerhet och begränsningar",
 		"groups": "Särskilda grupper",
 		"progress": "Uppföljning av framsteg",
-		"myths": "Myter"
+		"myths": "Myter",
+		"nutrition": "Kost"
 	},
 	"theories": {
 		"1": {
@@ -516,6 +517,98 @@
 		"120": {
 			"title": "Myt: Ingen smärta, ingen vinst",
 			"short": "Ansträngning och gradvis tyngre träning bygger kondition, men du behöver inte smärta eller svår träningsvärk för att förbättras. Sikta på en utmaning du kan kontrollera, god teknik och återhämtning, och mät inte framgång efter hur mycket du lider."
+		},
+		"121": {
+			"title": "Energibalans och kalorier",
+			"short": "En kalori är en energienhet i maten. Hur din vikt utvecklas över tid visar hur ditt intag står sig mot det din kropp använder. Äter du mer än du förbrukar tenderar vikten att öka, och äter du mindre tenderar den att minska. Matens kvalitet, sömnen och stressen påverkar dock också aptiten och resultatet."
+		},
+		"122": {
+			"title": "Hur mycket protein aktiva behöver",
+			"short": "De flesta friska personer som tränar regelbundet klarar sig bra på ungefär 1,4–2,0 gram protein per kilo kroppsvikt och dag. Om man går över cirka 1,6 g/kg ger det för de flesta litet extra muskelmassa, så mer är inte automatiskt bättre."
+		},
+		"123": {
+			"title": "Att fördela protein över dagen",
+			"short": "Ditt totala proteinintag under dagen är viktigast. Om du kan, dela upp det på tre eller fyra måltider med cirka 20–40 gram vardera, så får musklerna regelbundet byggmaterial. Det är en förnuftig vana snarare än en strikt regel."
+		},
+		"124": {
+			"title": "Kolhydrater som träningsbränsle",
+			"short": "Kolhydrater lagras i musklerna och levern som glykogen och är det främsta bränslet för hårda och långa ansträngningar. De flesta som tränar några gånger i veckan behöver en måttlig mängd, och behovet ökar med träningsvolymen."
+		},
+		"125": {
+			"title": "Matfetter",
+			"short": "Kroppen behöver fett för cellmembran, hormoner och upptaget av vitaminerna A, D, E och K. Typen av fett spelar större roll än en etikett med lågt fettinnehåll, och WHO föreslår att cirka 15–30 % av din energi kommer från fett."
+		},
+		"126": {
+			"title": "Fibrer, grönsaker och frukt",
+			"short": "Grönsaker, frukt och andra växtbaserade livsmedel ger fibrer, vitaminer och mineraler som stöder hälsa och återhämtning. WHO rekommenderar minst 400 gram frukt och grönsaker samt minst 25 gram fiber per dag."
+		},
+		"127": {
+			"title": "Viktiga mikronutrienter för aktiva",
+			"short": "Järn, D-vitamin och kalcium är de mikronutrienter som aktiva oftast frågar om. En varierad kost täcker de flesta behov, och ett blodprov är det sätt man får veta om man faktiskt har brist."
+		},
+		"128": {
+			"title": "Att äta före träning",
+			"short": "En måltid eller ett mellanmål med kolhydrater och lite protein före träning fyller på energin, så att du startar med bränsle i tanken. Välj mat som ligger bra i magen och testa den på vanliga pass, aldrig första gången på en tung dag."
+		},
+		"129": {
+			"title": "Att äta efter träning",
+			"short": "Efter ett träningspass hjälper en måltid med protein och kolhydrater musklerna att återuppbyggas och fyllas på med bränsle. Jakten på att dricka en shake inom några minuter är mindre viktig än att äta bra under de närmaste timmarna."
+		},
+		"130": {
+			"title": "Att gå ner i fett medan du tränar",
+			"short": "För att förlora fett behöver du äta lite mindre än du förbrukar, och att hålla proteinet högt och fortsätta med styrketräningen hjälper dig att behålla musklerna. Ett litet, jämnt underskott är lättare att leva med och mindre skadligt för träningen än en krasch-diet."
+		},
+		"131": {
+			"title": "Att äta för att bygga muskler",
+			"short": "Muskler växer när du tränar dem hårt, äter tillräckligt med protein och får i dig tillräckligt med total energi för att stödja den nya vävnaden. Sikta på cirka 1,4–2,0 g/kg protein, regelbundna måltider och ett litet kaloriöverskott, och var tålmodig."
+		},
+		"132": {
+			"title": "Planera och förbereda måltider för veckan",
+			"short": "Lite planering gör det mycket lättare att äta tillräckligt med protein och grönsaker på stressiga dagar. Laga några basvaror i större mängd, förvara dem säkert och variera dem under veckan."
+		},
+		"133": {
+			"title": "Att läsa näringsdeklarationer",
+			"short": "En näringsdeklaration visar vad som finns i en portion, och portionen är ofta mindre än vad du faktiskt äter. Kontrollera portionsstorleken först, sedan kalorier, protein, fiber och tillsatt socker."
+		},
+		"134": {
+			"title": "Att uppskatta portioner utan våg",
+			"short": "Din hand är alltid med dig och skalar med din kropp, så den är ett bra grovt mått för portioner. En handflata med protein, en näve kolhydrater och en tumme fett ger en snabb uppskattning när du inte kan väga maten."
+		},
+		"135": {
+			"title": "Kreatin",
+			"short": "Kreatinmonohydrat är ett av de mest studerade sporttillskotten och kan förbättra förmågan vid högintensiv träning och ökningen av kroppsfri massa hos friska vuxna. Den vanliga dosen är 3–5 gram per dag, och personer med njurproblem bör först fråga läkare."
+		},
+		"136": {
+			"title": "Koffein och prestation",
+			"short": "Koffein kan förbättra uthållighet, styrka och vakenhet i doser på cirka 3–6 mg per kilo kroppsvikt, taget cirka en timme före träning. Högre doser ger mer biverkningar än nytta, och koffein sent på dagen kan kosta dig sömn."
+		},
+		"137": {
+			"title": "Kosttillskott: vad som är värt det och vad som inte är det",
+			"short": "Maten kommer först, och bara några få kosttillskott har bra belägg: proteinpulver av bekvämlighetsskäl, kreatin och koffein för prestation. De flesta andra produkter är obeprövade, och kvaliteten varierar mellan märken."
+		},
+		"138": {
+			"title": "Sportdrycker och elektrolyter",
+			"short": "Sportdrycker tillför vätska, kolhydrater och natrium, vilket kan hjälpa under långa eller varma pass. För ett vanligt pass på en timme eller kortare räcker vanligtvis vatten."
+		},
+		"139": {
+			"title": "Alkohol och träning",
+			"short": "Alkohol kan bromsa muskelns återhämtning efter träning, och CDC säger att även måttlig alkoholkonsumtion innebär hälsorisker jämfört med att inte dricka. Om du dricker, håll det litet och undvik timmarna direkt efter träning."
+		},
+		"140": {
+			"title": "Växtbaserad kost för aktiva",
+			"short": "En välplanerad växtbaserad kost kan stödja träning och muskelökning. Ät en variation av proteinkällor, tillräckligt med mat totalt och en pålitlig källa till vitamin B12."
+		},
+		"141": {
+			"title": "Populära dietmönster",
+			"short": "Medelhavskost, intermittent fasta och lågkolhydratkost kan alla fungera för vissa personer, och inget mönster är bäst för alla. Viktigast är att det ger tillräckligt med protein och energi för träningen och att du kan hålla i det."
+		},
+		"142": {
+			"title": "Myt: att äta sent på kvällen gör dig tjock",
+			"short": "Klockan i sig gör inte maten till fett. Vad du äter under hela dagen är viktigast, även om stora sena måltider kan lägga på extra kalorier och störa sömnen för vissa."
+		},
+		"143": {
+			"title": "Att äta för lite och låg energitillgänglighet",
+			"short": "Om du äter för lite i förhållande till hur mycket du tränar kan kroppen få ont om energi för grundläggande funktioner. Detta kallas låg energitillgänglighet och kan leda till Relative Energy Deficiency in Sport (REDs). Ihållande varningstecken bör tas upp med läkare."
 		}
 	}
 }

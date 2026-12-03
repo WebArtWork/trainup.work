@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Cosa fanno i grassi",
+			"text": "Il corpo ha bisogno di grassi per le membrane cellulari, per gli ormoni e per l’assorbimento delle vitamine A, D, E e K. I grassi sono anche molto energetici, con più calorie per grammo di proteine o carboidrati. Un’alimentazione con pochissimi grassi può lasciarti affamato e carente di alcuni nutrienti."
+		},
+		{
+			"title": "Quanti e quali",
+			"text": "L’OMS raccomanda che i grassi forniscano almeno il 15% e non più del 30% dell’energia giornaliera, con meno del 10% di grassi saturi e meno dell’1% di grassi trans. La Nutrition Source di Harvard associa i grassi insaturi di olio d’oliva, noci, semi e pesce a un rischio minore di malattie. Afferma che i grassi saturi di carne rossa, burro e formaggi sono meno sani dei grassi insaturi."
+		},
+		{
+			"title": "Scelte pratiche",
+			"text": "Cucina con olio d’oliva o di colza, aggiungi noci o semi ai pasti e mangia pesce con regolarità. Controlla le etichette di cibi fritti e confezionati per individuare oli parzialmente idrogenati, che sono una fonte di grassi trans. Un pasto grasso e abbondante subito prima dell’allenamento può appesantire lo stomaco, quindi tieni il cibo pre-allenamento più leggero."
+		},
+		{
+			"title": "Esempio",
+			"text": "Condire un’insalata di fagioli con olio d’oliva e aggiungere una manciata di noci ti fornisce grassi da fonti sane e aiuta ad assorbire le vitamine della verdura."
+		},
+		{
+			"title": "Usare TrainUp",
+			"text": "La pagina Nutrizione mostra un obiettivo di grassi accanto a proteine e carboidrati. Se registri i pasti, verifica se i tuoi grassi arrivano soprattutto da oli, noci e pesce oppure da cibi fritti e confezionati."
+		}
+	],
+	"sources": [
+		{
+			"label": "OMS: dieta sana",
+			"url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+		},
+		{
+			"label": "Harvard T.H. Chan School: grassi e colesterolo",
+			"url": "https://nutritionsource.hsph.harvard.edu/what-should-you-eat/fats-and-cholesterol/"
+		}
+	]
+}

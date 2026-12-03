@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Ce arată cercetarea",
+			"text": "Poziția ISSN privind proteinele oferă aproximativ 0,25 grame de proteine de calitate superioară pe kilogram de greutate corporală, sau un absolut 20–40 de grame, la fiecare masă. Sugerează să se împartă aceste doze aproximativ la fiecare 3–4 ore pe parcursul zilei. O analiză a cercetărilor despre proteinele dintr-o singură masă ajunge la o concluzie practică asemănătoare despre distribuția zilnică, deși totalul zilnic rămâne factorul mai important."
+		},
+		{
+			"title": "De ce poate ajuta",
+			"text": "Fiecare masă bogată în proteine stimulează construcția proteinelor musculare câteva ore. Mai multe doze moderate oferă mai multe astfel de perioade decât o cină mare. Mulți oameni mănâncă cea mai mare parte a proteinelor seara, așa că adăugarea unei cantități la micul dejun este adesea cea mai ușoară schimbare."
+		},
+		{
+			"title": "Înainte de somn",
+			"text": "Poziția ISSN privind momentele de administrare a nutrienților notează că 30–40 de grame de cazeină înainte de culcare pot crește construcția proteinelor musculare peste noapte. Acest lucru este opțional. Un pahar de lapte sau un bol de iaurt este un mod simplu de a o face."
+		},
+		{
+			"title": "Exemplu",
+			"text": "O persoană care cântărește 80 kg ar putea urmări 20–30 de grame la micul dejun, prânz și cină, plus o gustare. Trei ouă și o felie de pâine prăjită, un bol cu pui și orez și o cină cu pește și fasole acoperă cea mai mare parte."
+		},
+		{
+			"title": "Folosirea TrainUp",
+			"text": "Jurnalul de mese de pe pagina Nutrition arată proteinele pentru fiecare masă, așa că poți vedea dacă micul dejun este aproape gol. Dacă este, mută puțină proteină acolo înainte să adaugi ceva nou."
+		}
+	],
+	"sources": [
+		{
+			"label": "Poziția ISSN: proteine și exercițiu",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Câte proteine poate folosi corpul într-o singură masă?",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5828430/"
+		},
+		{
+			"label": "Poziția ISSN: momentele de administrare a nutrienților",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/"
+		}
+	]
+}

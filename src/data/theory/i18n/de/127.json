@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Eisen",
+			"text": "Eisen transportiert Sauerstoff im Blut. Der britische National Health Service (NHS) nennt 8.7 mg pro Tag für Männer und 14.8 mg für Frauen im Alter von 19 bis 49 Jahren, vor allem aus rotem Fleisch, Bohnen, Nüssen, Trockenobst und angereicherten Getreideprodukten. Starke Regelblutungen erhöhen das Risiko für einen Eisenmangel. Dosen über 20 mg können Verstopfung, Übelkeit und Magenschmerzen verursachen, nimm Eisenpräparate deshalb nur ein, wenn eine Ärztin oder ein Arzt bestätigt, dass du sie brauchst."
+		},
+		{
+			"title": "Vitamin D",
+			"text": "Vitamin D unterstützt Knochen und Muskeln. Der NHS empfiehlt 10 Mikrogramm pro Tag und rät zu einem Präparat von etwa Oktober bis Anfang März, weil das Sonnenlicht in Großbritannien dann zu schwach ist, um Vitamin D zu bilden. Fettreicher Fisch, Eigelb und angereicherte Lebensmittel tragen etwas bei. Der NHS warnt davor, mehr als 100 Mikrogramm (4,000 IE) pro Tag einzunehmen. Dein eigener Bedarf hängt davon ab, wo du lebst und wie viel Sonne du bekommst."
+		},
+		{
+			"title": "Calcium",
+			"text": "Calcium baut Knochen auf und hilft den Muskeln, sich zusammenzuziehen. Der NHS sagt, Erwachsene im Alter von 19 bis 64 Jahren brauchen 700 mg pro Tag. Eine abwechslungsreiche Ernährung liefert das meist aus Milchprodukten, angereicherten pflanzlichen Getränken, grünem Blattgemüse und Fisch, den man mit Gräten isst. Mehr als 1,500 mg pro Tag können Magenschmerzen und Durchfall verursachen."
+		},
+		{
+			"title": "Beispiel",
+			"text": "Eine vegetarische Läuferin, die wochenlang ungewöhnlich müde ist, könnte ihre Ärztin um einen Bluttest bitten, der auch die Eisenspeicher prüft. Das ist sicherer, als ohne Wissen mit einem hochdosierten Präparat zu beginnen."
+		},
+		{
+			"title": "Mit TrainUp",
+			"text": "Die Seite Ernährung erfasst Kalorien und Makronährstoffe, Vitamine und Mineralstoffe dagegen nicht. Wenn du dich eingeschränkt ernährst, starke Regelblutungen hast oder dich wochenlang müde fühlst, frag deine Ärztin, deinen Arzt oder eine Ernährungsfachkraft."
+		}
+	],
+	"sources": [
+		{
+			"label": "NHS: Eisen",
+			"url": "https://www.nhs.uk/conditions/vitamins-and-minerals/iron/"
+		},
+		{
+			"label": "NHS: Vitamin D",
+			"url": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/"
+		},
+		{
+			"label": "NHS: Calcium",
+			"url": "https://www.nhs.uk/conditions/vitamins-and-minerals/calcium/"
+		}
+	]
+}

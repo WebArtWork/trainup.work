@@ -8,7 +8,8 @@
 //   src/data/theory/i18n/<lang>.json     + <lang>/NNN.json for every other app language
 //
 // Other languages start as copies of English, for translators to replace. Existing translated files
-// are never overwritten unless --force is passed. English is always regenerated from the Markdown.
+// are never overwritten unless --force is passed; an existing <lang>.json only gains the labels,
+// topics and theories it is missing (in English). English is always regenerated from the Markdown.
 import { mkdir, readdir, readFile, writeFile, access } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -35,6 +36,7 @@ const TOPICS = [
 	{ id: 'groups', to: 110, title: 'Specific groups' },
 	{ id: 'progress', to: 116, title: 'Progress tracking' },
 	{ id: 'myths', to: 120, title: 'Myths' },
+	{ id: 'nutrition', to: 143, title: 'Nutrition' },
 ];
 
 /** Page labels. `{n}`, `{title}` and `{shown}` are filled in by the app. */
@@ -103,7 +105,8 @@ let copied = 0;
 for (const lang of ['en', ...languages.filter((l) => l !== 'en')]) {
 	const overwrite = lang === 'en' || force;
 	await mkdir(path.join(i18nDir, lang), { recursive: true });
-	copied += await writeOnce(path.join(i18nDir, `${lang}.json`), en, overwrite);
+	const listFile = path.join(i18nDir, `${lang}.json`);
+	copied += overwrite ? await writeOnce(listFile, en, true) : await mergeMissing(listFile, en);
 	for (const [id, body] of Object.entries(bodies)) {
 		copied += await writeOnce(path.join(i18nDir, lang, `${id}.json`), body, overwrite);
 	}
@@ -192,6 +195,32 @@ async function writeOnce(file, value, overwrite) {
 		}
 	}
 	await writeJson(file, value);
+	return 1;
+}
+
+/** Adds the English entries a translated list file is missing, keeping its translations. */
+async function mergeMissing(file, english) {
+	let raw;
+	try {
+		raw = await readFile(file, 'utf8');
+	} catch {
+		await writeJson(file, english);
+		return 1;
+	}
+	const current = JSON.parse(raw);
+	let added = 0;
+	for (const key of ['ui', 'topics', 'theories']) {
+		current[key] ??= {};
+		for (const [id, value] of Object.entries(english[key])) {
+			if (!(id in current[key])) {
+				current[key][id] = value;
+				added++;
+			}
+		}
+	}
+	if (!added) return 0;
+	const text = JSON.stringify(current, null, '\t') + '\n';
+	await writeFile(file, raw.includes('\r\n') ? text.replace(/\n/g, '\r\n') : text);
 	return 1;
 }
 

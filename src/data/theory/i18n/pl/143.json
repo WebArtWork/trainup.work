@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Czym jest",
+			"text": "Dostępność energii to energia, która zostaje z jedzenia po odjęciu kosztu wysiłku. Konsensusowe stanowisko MKOl z 2023 r. opisuje REDs jako zespół szkodliwych skutków zdrowotnych i dla wyników, dotykający sportowców obu płci, których spożycie energii jest za niskie w stosunku do ćwiczeń. Może wynikać z celowego odchudzania albo przypadkowo, gdy trening rośnie, a jedzenie nie."
+		},
+		{
+			"title": "Sygnały ostrzegawcze",
+			"text": "Stanowiska MKOl opisują skutki w wielu układach organizmu. Sygnały, które mogą na to wskazywać, to stałe zmęczenie, słaby sen, częste choroby lub kontuzje, wolna regeneracja, spadek wyników, wahania nastroju, uczucie zimna, a u kobiet brak miesiączki lub jej zanik. Z czasem może dojść do niskiej gęstości kości i złamań zmęczeniowych. Dotyczy to także mężczyzn. Te objawy mogą mieć wiele innych przyczyn, dlatego powinien je ocenić lekarz."
+		},
+		{
+			"title": "Co zrobić",
+			"text": "Nie diagnozuj się sam. Jeśli zauważysz kilka z tych objawów, nie możesz przestać myśleć o jedzeniu lub wadze albo masz w przeszłości zaburzenia odżywiania, zgłoś się do lekarza lub dietetyka sportowego. Leczenie zwykle oznacza jedzenie więcej, trenowanie na jakiś czas mniej i uzyskanie wsparcia. Pomoc jest dostępna, a najlepiej działa wczesna reakcja."
+		},
+		{
+			"title": "Przykład",
+			"text": "Biegaczka, która zwiększyła kilometraż i jednocześnie zmniejszyła porcje, zauważa, że miesiączka ustała, a nogi są ciężkie. Zamiast trenować mocniej, umawia wizytę u lekarza."
+		},
+		{
+			"title": "Jak korzystać z TrainUp",
+			"text": "Jeśli cel kaloryczny na stronie Odżywianie wydaje się zbyt trudny do osiągnięcia albo ciągle jesz poniżej niego, zatrzymaj się i porozmawiaj z profesjonalistą. Lżejsze tygodnie w planie służą regeneracji, a jedzenie za mało ją niweczy."
+		}
+	],
+	"sources": [
+		{
+			"label": "Stanowisko konsensusowe MKOl z 2023 r. o REDs",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/37752011/"
+		},
+		{
+			"label": "Stanowisko konsensusowe MKOl o RED-S: aktualizacja z 2018 r.",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/29773536/"
+		},
+		{
+			"label": "Wspólne stanowisko o żywieniu a wydolności sportowej",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

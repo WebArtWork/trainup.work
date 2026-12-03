@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Por qué importan",
+			"text": "La fibra favorece la digestión, ayuda a regular el hambre y el azúcar en sangre, y puede reducir el riesgo de enfermedades cardíacas y diabetes. La Fuente de Nutrición de Harvard fija 25–35 gramos al día como objetivo para adultos y señala que la mayoría de las personas en Estados Unidos come unos 15. La fruta y la verdura también aportan potasio, vitamina C y otros muchos nutrientes."
+		},
+		{
+			"title": "Cuánta",
+			"text": "La OMS recomienda al menos 400 gramos de fruta y verdura al día. También recomienda al menos 25 gramos de fibra de origen natural. Los cereales integrales, las legumbres, las lentejas, los frutos secos y las semillas aportan fibra además de la fruta y la verdura."
+		},
+		{
+			"title": "Cómo aumentarla",
+			"text": "Añade fibra poco a poco durante varias semanas y bebe suficientes líquidos. Un aumento repentino puede causar hinchazón y calambres. Antes de un entrenamiento intenso, una comida abundante y rica en fibra puede resultar incómoda, así que cómela más tarde en el día si lo notas."
+		},
+		{
+			"title": "Ejemplo",
+			"text": "Añadir un puñado de bayas al desayuno, una ensalada de guarnición a la hora de comer y legumbres en la cena te acerca al objetivo sin cambiar mucho tu rutina."
+		},
+		{
+			"title": "Uso de TrainUp",
+			"text": "El registro de comidas de la página de Nutrición muestra si las verduras y la fruta aparecen en la mayoría de tus comidas. La sección de Alimentos de la Tienda cubre proteínas, tentempiés y bebidas, así que la fruta y la verdura frescas salen de tu compra habitual."
+		}
+	],
+	"sources": [
+		{
+			"label": "OMS: dieta saludable",
+			"url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+		},
+		{
+			"label": "Escuela T.H. Chan de Harvard: fibra",
+			"url": "https://nutritionsource.hsph.harvard.edu/carbohydrates/fiber/"
+		},
+		{
+			"label": "CDC: alimentos ricos en nutrientes",
+			"url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html"
+		}
+	]
+}

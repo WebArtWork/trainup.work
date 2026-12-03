@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Hierro",
+			"text": "El hierro transporta el oxígeno en la sangre. El Servicio Nacional de Salud del Reino Unido (NHS) indica 8.7 mg al día para los hombres y 14.8 mg para las mujeres de 19 a 49 años, sobre todo procedentes de la carne roja, las legumbres, los frutos secos, la fruta seca y los cereales fortificados. Las menstruaciones abundantes aumentan el riesgo de deficiencia de hierro. Las dosis superiores a 20 mg pueden causar estreñimiento, náuseas y dolor de estómago, así que toma suplementos de hierro solo cuando un médico confirme que los necesitas."
+		},
+		{
+			"title": "Vitamina D",
+			"text": "La vitamina D ayuda a los huesos y los músculos. El NHS recomienda 10 microgramos al día y sugiere un suplemento desde aproximadamente octubre hasta principios de marzo, cuando la luz solar en el Reino Unido es demasiado débil para producirla. El pescado azul, las yemas de huevo y los alimentos fortificados aportan algo. El NHS advierte contra tomar más de 100 microgramos (4,000 UI) al día. Tus necesidades dependen de dónde vives y de cuánto sol tomas."
+		},
+		{
+			"title": "Calcio",
+			"text": "El calcio construye el hueso y ayuda a contraer los músculos. El NHS dice que los adultos de 19 a 64 años necesitan 700 mg al día, cantidad que una dieta variada suele aportar gracias a los lácteos, las bebidas vegetales enriquecidas, las verduras de hoja verde y el pescado que se come con espina. Las ingestas superiores a 1,500 mg al día pueden causar dolor de estómago y diarrea."
+		},
+		{
+			"title": "Ejemplo",
+			"text": "Un corredor vegetariano que se siente inusualmente cansado durante semanas podría pedir a su médico un análisis de sangre que incluya las reservas de hierro. Es más seguro que empezar un suplemento de dosis alta sin saber si lo necesita."
+		},
+		{
+			"title": "Uso de TrainUp",
+			"text": "La página de Nutrición registra las calorías y los macronutrientes, pero no las vitaminas ni los minerales. Si sigues una dieta restrictiva, tienes menstruaciones abundantes o te sientes cansado durante semanas, consulta a tu médico o a un dietista."
+		}
+	],
+	"sources": [
+		{
+			"label": "NHS: hierro",
+			"url": "https://www.nhs.uk/conditions/vitamins-and-minerals/iron/"
+		},
+		{
+			"label": "NHS: vitamina D",
+			"url": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/"
+		},
+		{
+			"label": "NHS: calcio",
+			"url": "https://www.nhs.uk/conditions/vitamins-and-minerals/calcium/"
+		}
+	]
+}

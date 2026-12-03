@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Fehérje",
+			"text": "Az ISSN táplálkozási időzítésről szóló állásfoglalása szerint edzés után nagyjából 20–40 gramm (0,25–0,40 g/kg) jó minőségű fehérje javasolt, az első adag pedig közvetlenül az edzés után és körülbelül két órán belül érdemes. Ha edzés előtt fehérjedús étkezést ettél, az időzítés még kevésbé számít. A napi összes mennyiség számít a legtöbbet."
+		},
+		{
+			"title": "Szénhidrát",
+			"text": "Ugyanez az állásfoglalás szerint ha kevesebb mint 4 óra van a következő kemény edzésig, gyors szénhidrát-pótlás hasznos. A legtöbb embernél, akinek napi egy edzése van, a szokásos étkezések 24 óra alatt feltöltik a glikogént. Rizs, burgonya, tészta, gyümölcs és kenyér is megfelel."
+		},
+		{
+			"title": "Folyadék",
+			"text": "A következő órákban pótold az izzadással elveszett folyadékot a hidratálásról szóló elméletben leírtak szerint. A legtöbb edzéshez étkezés mellé fogyasztott víz is elég."
+		},
+		{
+			"title": "Példa",
+			"text": "Egy esti erőedzés után egyhelyen csirke rizzsel és zöldséggel, máshol tojás pirítóssal és gyümölccsel is jó. Ha pár órán át nem tudsz enni, addig egy joghurt és egy banán megteszi."
+		},
+		{
+			"title": "A TrainUp használata",
+			"text": "Rögzítsd az edzés utáni étkezésedet a Táplálkozás oldalon, hogy lásd, a napi fehérjéd a helyes úton van-e. A Bolt Élelmiszer része fehérjés és snack-lehetőségeket kínál, ha gyakran edzel otthonról távol."
+		}
+	],
+	"sources": [
+		{
+			"label": "ISSN állásfoglalás: táplálkozási időzítés",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/"
+		},
+		{
+			"label": "ISSN állásfoglalás: fehérje és mozgás",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Közös állásfoglalás a táplálkozásról és a sportteljesítményről",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

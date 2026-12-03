@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Białko",
+			"text": "Stanowisko ISSN o timingu składników odżywczych sugeruje około 20–40 gramów (0,25–0,40 g/kg) wysokiej jakości białka po wysiłku, przy czym pierwsza dawka między zaraz a około dwoma godzinami po sesji. Jeśli przed treningiem zjadłeś/zjadłaś posiłek bogaty w białko, timing ma jeszcze mniejsze znaczenie. Twoja suma za cały dzień liczy się najbardziej."
+		},
+		{
+			"title": "Węglowodany",
+			"text": "To samo stanowisko mówi, że gdy do następnego ciężkiego treningu zostaje mniej niż 4 godziny, przydatne jest szybsze uzupełnienie węglowodanów. U większości osób z jednym treningiem dziennie zwykłe posiłki wystarczą, by uzupełnić glikogen w ciągu 24 godzin. Dobrze sprawdzają się ryż, ziemniaki, makaron, owoce i pieczywo."
+		},
+		{
+			"title": "Płyny",
+			"text": "Uzupełnij to, co straciłeś/straciłaś z potem w ciągu kolejnych godzin, według wskazówek z teorii o nawodnieniu. Woda do posiłku wystarcza przy większości sesji."
+		},
+		{
+			"title": "Przykład",
+			"text": "Po wieczornym treningu siłowym możesz zjeść kurczaka z ryżem i warzywami albo jajka z tostem i owocami. Jeśli przez kilka godzin nie możesz jeść, w międzyczasie wystarczą jogurt z bananem."
+		},
+		{
+			"title": "Jak korzystać z TrainUp",
+			"text": "Zapisz posiłek po treningu na stronie Odżywianie, by zobaczyć, czy Twoje białko na dzień jest na dobrej drodze. Sekcja Żywność w Sklepie ma białko i przekąski, jeśli często trenujesz poza domem."
+		}
+	],
+	"sources": [
+		{
+			"label": "Stanowisko ISSN: timing składników odżywczych",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/"
+		},
+		{
+			"label": "Stanowisko ISSN: białko a ćwiczenia",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Wspólne stanowisko o żywieniu a wydolności sportowej",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

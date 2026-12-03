@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Regenerace",
+			"text": "V roce 2014 studie na 8 aktivních mužích zjistila, že velké množství alkoholu (asi 1,5 g/kg, zhruba 12 standardních dávek) po náročném tréninku snížilo tvorbu svalových bílkovin zhruba o 24 %, a to i když byly bílkoviny přijaty spolu s ním. Bez bílkovin byl pokles zhruba 37 %. Dávka byla mnohem vyšší než u mírného pití a skupina byla malá, takže studie ukazuje směr, nikoli přesný účinek u běžného pití."
+		},
+		{
+			"title": "Zdravotní rizika",
+			"text": "CDC definuje mírné pití jako nejvýše jeden nápoj denně pro ženy a dva pro muže. Uvádí, že mírné pití má menší riziko než silné pití a že nepití je nejbezpečnější volba. Lidé, kteří nepijí, by s pitím začínat neměli."
+		},
+		{
+			"title": "Praktické tipy",
+			"text": "Alkohol může také zhoršit kvalitu spánku a úsudek a přidané kalorie se rychle sčítají. Pokud pijete, nejdřív si dejte pořádné jídlo s bílkovinami, pijte k tomu vodu a nechte odstup od tréninku. Před tréninkem alkohol nepijte. Někteří lidé by pít vůbec neměli, včetně těhotných žen, lidí mladších 21 let v USA, těch, kteří berou léky s interakcí, a lidí s problémy s alkoholem v minulosti."
+		},
+		{
+			"title": "Příklad",
+			"text": "Po sobotním zápase si nejdřív dáte celé jídlo s bílkovinami a sacharidy, pak si s přáteli dáte jeden drink a mezi ním pijete vodu."
+		},
+		{
+			"title": "Jak používat TrainUp",
+			"text": "Pokud si jídla zapisujete na stránce Výživa, zapisujte i nápoje, protože se počítají do vaší energie. Pokud vám je těžké omezit pití, požádejte o podporu lékaře nebo poradce."
+		}
+	],
+	"sources": [
+		{
+			"label": "Studie z roku 2014: alkohol a syntéza svalových bílkovin po cvičení",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/24533082/"
+		},
+		{
+			"label": "CDC: o mírném pití alkoholu",
+			"url": "https://www.cdc.gov/alcohol/about-alcohol-use/moderate-alcohol-use.html"
+		}
+	]
+}

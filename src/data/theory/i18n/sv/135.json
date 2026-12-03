@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Vad det är",
+			"text": "Kreatin är en förening som kroppen själv tillverkar och som du också får från kött och fisk. Musklerna använder det för att fylla på snabb energi under korta, hårda ansträngningar. ISSN:s ställningstagande kallar kreatinmonohydrat det mest effektiva ergogena kosttillskottet som för närvarande finns för idrottare när det gäller förmågan vid högintensiv träning och kroppsfri massa."
+		},
+		{
+			"title": "Så tar du det",
+			"text": "ISSN:s ställningstagande beskriver en laddningsfas på cirka 0,3 g/kg per dag i 5–7 dagar, följt av 3–5 g per dag. Det noterar också att 3–5 g per dag utan laddning höjer muskellagren långsammare, under 3–4 veckor. Laddning är valfritt. Tidpunkten under dagen är inte kritisk, så ta det när du kommer att tänka på det."
+		},
+		{
+			"title": "Säkerhet",
+			"text": "ISSN:s ställningstagande fann inga övertygande bevis för skada vid kort- eller långvarig användning hos friska personer, med studier på upp till 5 år. Vissa går upp 1–2 kg i början, främst från vatten som hålls kvar i musklerna. Magbesvär kan uppstå vid stora enskilda doser. Om du har njursjukdom eller tar regelbunden medicin, fråga först din läkare. Personer under 18 år bör bara använda det med läkares råd och under vuxen tillsyn."
+		},
+		{
+			"title": "Exempel",
+			"text": "En person som tränar styrka tre gånger i veckan blandar varje morgon 5 gram kreatinmonohydratpulver i vatten eller en smoothie och tränar som vanligt. Efter några veckor kan de märka en eller två extra repetitioner på de hårda seten."
+		},
+		{
+			"title": "Använda TrainUp",
+			"text": "Store-sektionen Mat är där TrainUp listar proteinprodukter, mellanmål och drycker, så kontrollera där vad som erbjuds och jämför etiketter. Kreatin är valfritt, och regelbunden träning och tillräckligt med mat är viktigare."
+		}
+	],
+	"sources": [
+		{
+			"label": "ISSN:s ställningstagande: säkerhet och effekt av kreatintillskott",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5469049/"
+		},
+		{
+			"label": "Gemensamt ställningstagande om kost och idrottsprestation",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

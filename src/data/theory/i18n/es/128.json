@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Para qué sirve",
+			"text": "Comer antes de entrenar repone tu energía y puede aliviar el hambre durante la sesión. El posicionamiento de la ISSN sobre el momento de la ingesta de nutrientes señala que el tamaño y el momento de la comida previa al ejercicio pueden cambiar cuánto necesitas comer después. Entrenar en ayunas es posible en sesiones ligeras y cortas, pero las sesiones intensas o largas suelen salir mejor con comida."
+		},
+		{
+			"title": "Momento",
+			"text": "Una guía práctica habitual es una comida completa unas 2–4 horas antes de entrenar y un pequeño tentempié dentro de la hora anterior. Cada estómago es distinto, así que usa esto como punto de partida. Los alimentos ricos en grasa y en fibra se digieren despacio y pueden causar molestias si se comen justo antes de un esfuerzo intenso."
+		},
+		{
+			"title": "Qué comer",
+			"text": "Elige sobre todo carbohidratos con un poco de proteína, como avena con leche, tostada con huevo, yogur con fruta o un plátano con un puñado de frutos secos. Mantén alimentos que ya conozcas. La posición conjunta de la Academy of Nutrition and Dietetics, de Dietitians of Canada y del ACSM insiste en practicar las estrategias de nutrición durante el entrenamiento para que no den sorpresas en un día más importante."
+		},
+		{
+			"title": "Ejemplo",
+			"text": "Si entrenas después del trabajo a las 18:00, come algo hacia las 13:00 y toma un plátano con yogur hacia las 17:00. Si entrenas a las 7:00 y apenas puedes comer, un plátano y un vaso de leche pueden ser suficientes."
+		},
+		{
+			"title": "Uso de TrainUp",
+			"text": "Los consejos para días de entrenamiento de la página de Nutrición pueden recordarte que comas antes de la sesión. Registra el tentempié y anota después cómo te sentiste, para aprender qué te funciona."
+		}
+	],
+	"sources": [
+		{
+			"label": "Posicionamiento de la ISSN: momento de la ingesta de nutrientes",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/"
+		},
+		{
+			"label": "Posicionamiento conjunto sobre nutrición y rendimiento deportivo",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

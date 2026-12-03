@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Mit tesz a zsír",
+			"text": "A tested zsírt igényel a sejtmembránokhoz, a hormonokhoz és az A-, D-, E- és K-vitamin felszívódásához. A zsír energiasűrű is, grammonként több kalóriát ad, mint a fehérje vagy a szénhidrát. A nagyon alacsony zsírtartalmú étrend éhessé tehet, és néhány tápanyagból hiányt okozhat."
+		},
+		{
+			"title": "Mennyi és milyen",
+			"text": "A WHO azt javasolja, hogy a zsír a napi energia legalább 15%-át, de legfeljebb 30%-át adja, a telített zsír pedig 10% alatt maradjon, a transzzsír pedig 1% alatt. A Harvard Táplálkozási Forrásközpontja az olívaolajból, a diófélékből, a magvakból és a halból származó telítetlen zsírokat alacsonyabb betegségkockázathoz köti. Szerintük a vörös húsból, a vajból és a sajtból származó telített zsírok kevésbé egészségesek, mint a telítetlenek."
+		},
+		{
+			"title": "Gyakorlati választások",
+			"text": "Főzz olíva- vagy repceolajjal, adj az ételekhez diót vagy magvakat, és rendszeresen egyél halat. A sült és csomagolt ételek címkéjén nézd meg, nincs-e bennük részlegesen hidrogénezett olaj, ami transzzsírforrás. Egy nagy, zsíros étkezés közvetlenül edzés előtt nehéznek érződhet a gyomrodban, ezért az edzés előtti étel legyen könnyebb."
+		},
+		{
+			"title": "Példa",
+			"text": "Ha babsalátát olívaolajjal öntesz le, és teszel mellé egy maréknyi dióval, egészséges forrásokból kapsz zsírt, ami segít a zöldségekben lévő vitaminok felszívódásában."
+		},
+		{
+			"title": "A TrainUp használata",
+			"text": "A Táplálkozás oldal a fehérje és a szénhidrát mellett zsírcélt mutat. Ha rögzíted az étkezéseidet, figyeld meg, a zsírod nagyrészt olajokból, diófélékből és halból jön-e, vagy sült és csomagolt ételekből."
+		}
+	],
+	"sources": [
+		{
+			"label": "WHO: egészséges étrend",
+			"url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+		},
+		{
+			"label": "Harvard T.H. Chan Iskola: zsírok és koleszterin",
+			"url": "https://nutritionsource.hsph.harvard.edu/what-should-you-eat/fats-and-cholesterol/"
+		}
+	]
+}

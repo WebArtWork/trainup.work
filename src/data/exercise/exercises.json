@@ -362,7 +362,8 @@
 		"axialSpinalLoad": "none",
 		"highLoadBodyAreas": [
 			"wrists",
-			"shoulders"
+			"shoulders",
+			"elbows"
 		],
 		"contraindicatedAreas": [
 			"wrists",
@@ -431,11 +432,13 @@
 		"axialSpinalLoad": "none",
 		"highLoadBodyAreas": [
 			"wrists",
-			"shoulders"
+			"shoulders",
+			"elbows"
 		],
 		"contraindicatedAreas": [
 			"wrists",
-			"shoulders"
+			"shoulders",
+			"elbows"
 		],
 		"warnings": [
 			"Припиніть вправу, якщо з'явився біль у зап'ястях або плечах."
@@ -565,12 +568,14 @@
 		"axialSpinalLoad": "none",
 		"highLoadBodyAreas": [
 			"shoulders",
-			"wrists"
+			"wrists",
+			"elbows"
 		],
 		"contraindicatedAreas": [
 			"shoulders",
 			"wrists",
-			"neck"
+			"neck",
+			"elbows"
 		],
 		"warnings": [
 			"Опускайтеся повільно й не спирайтеся головою на підлогу.",
@@ -1969,7 +1974,8 @@
 		"noiseLevel": "quiet",
 		"axialSpinalLoad": "none",
 		"highLoadBodyAreas": [
-			"shoulders"
+			"shoulders",
+			"elbows"
 		],
 		"contraindicatedAreas": [
 			"shoulders"
@@ -2045,7 +2051,8 @@
 		"noiseLevel": "quiet",
 		"axialSpinalLoad": "none",
 		"highLoadBodyAreas": [
-			"shoulders"
+			"shoulders",
+			"elbows"
 		],
 		"contraindicatedAreas": [
 			"shoulders"
@@ -2122,7 +2129,8 @@
 		"noiseLevel": "quiet",
 		"axialSpinalLoad": "none",
 		"highLoadBodyAreas": [
-			"shoulders"
+			"shoulders",
+			"elbows"
 		],
 		"contraindicatedAreas": [
 			"shoulders"
@@ -2195,7 +2203,8 @@
 		"noiseLevel": "quiet",
 		"axialSpinalLoad": "moderate",
 		"highLoadBodyAreas": [
-			"shoulders"
+			"shoulders",
+			"elbows"
 		],
 		"contraindicatedAreas": [
 			"shoulders",
@@ -2779,11 +2788,13 @@
 		"axialSpinalLoad": "none",
 		"highLoadBodyAreas": [
 			"shoulders",
-			"wrists"
+			"wrists",
+			"elbows"
 		],
 		"contraindicatedAreas": [
 			"shoulders",
-			"wrists"
+			"wrists",
+			"elbows"
 		],
 		"warnings": [
 			"Користуйтеся лише надійно встановленою перекладиною.",
@@ -3690,11 +3701,13 @@
 		"axialSpinalLoad": "none",
 		"highLoadBodyAreas": [
 			"wrists",
-			"shoulders"
+			"shoulders",
+			"elbows"
 		],
 		"contraindicatedAreas": [
 			"wrists",
-			"shoulders"
+			"shoulders",
+			"elbows"
 		],
 		"warnings": [
 			"Платформа має стояти стабільно, краще на нековзній поверхні.",
@@ -3983,11 +3996,13 @@
 		"noiseLevel": "quiet",
 		"axialSpinalLoad": "none",
 		"highLoadBodyAreas": [
-			"shoulders"
+			"shoulders",
+			"elbows"
 		],
 		"contraindicatedAreas": [
 			"shoulders",
-			"wrists"
+			"wrists",
+			"elbows"
 		],
 		"warnings": [
 			"Не опускайтеся глибоко, якщо відчуваєте дискомфорт у плечах.",
@@ -4350,7 +4365,8 @@
 		"noiseLevel": "quiet",
 		"axialSpinalLoad": "moderate",
 		"highLoadBodyAreas": [
-			"shoulders"
+			"shoulders",
+			"elbows"
 		],
 		"contraindicatedAreas": [
 			"shoulders",
@@ -4939,7 +4955,9 @@
 		"impactLevel": "none",
 		"noiseLevel": "quiet",
 		"axialSpinalLoad": "none",
-		"highLoadBodyAreas": [],
+		"highLoadBodyAreas": [
+			"elbows"
+		],
 		"contraindicatedAreas": [],
 		"warnings": [
 			"Перевірте, що стрічка не пошкоджена."
@@ -5083,11 +5101,13 @@
 		"noiseLevel": "quiet",
 		"axialSpinalLoad": "none",
 		"highLoadBodyAreas": [
-			"shoulders"
+			"shoulders",
+			"elbows"
 		],
 		"contraindicatedAreas": [
 			"shoulders",
-			"wrists"
+			"wrists",
+			"elbows"
 		],
 		"warnings": [
 			"Користуйтеся лише надійно встановленою перекладиною.",
@@ -5159,11 +5179,13 @@
 		"noiseLevel": "quiet",
 		"axialSpinalLoad": "none",
 		"highLoadBodyAreas": [
-			"shoulders"
+			"shoulders",
+			"elbows"
 		],
 		"contraindicatedAreas": [
 			"shoulders",
-			"wrists"
+			"wrists",
+			"elbows"
 		],
 		"warnings": [
 			"Користуйтеся лише надійно встановленою перекладиною.",
@@ -5381,8 +5403,12 @@
 		"impactLevel": "none",
 		"noiseLevel": "quiet",
 		"axialSpinalLoad": "none",
-		"highLoadBodyAreas": [],
-		"contraindicatedAreas": [],
+		"highLoadBodyAreas": [
+			"elbows"
+		],
+		"contraindicatedAreas": [
+			"elbows"
+		],
 		"warnings": [
 			"Обирайте вагу, з якою не доводиться розгойдувати корпус."
 		],
@@ -5449,11 +5475,13 @@
 		"noiseLevel": "quiet",
 		"axialSpinalLoad": "none",
 		"highLoadBodyAreas": [
-			"shoulders"
+			"shoulders",
+			"elbows"
 		],
 		"contraindicatedAreas": [
 			"shoulders",
-			"neck"
+			"neck",
+			"elbows"
 		],
 		"warnings": [
 			"Тримайте гантель обома руками.",
@@ -5669,7 +5697,8 @@
 		"noiseLevel": "quiet",
 		"axialSpinalLoad": "moderate",
 		"highLoadBodyAreas": [
-			"lower-back"
+			"lower-back",
+			"elbows"
 		],
 		"contraindicatedAreas": [
 			"lower-back"
@@ -5737,7 +5766,8 @@
 		"noiseLevel": "quiet",
 		"axialSpinalLoad": "none",
 		"highLoadBodyAreas": [
-			"shoulders"
+			"shoulders",
+			"elbows"
 		],
 		"contraindicatedAreas": [
 			"shoulders",
@@ -5806,7 +5836,8 @@
 		"noiseLevel": "quiet",
 		"axialSpinalLoad": "none",
 		"highLoadBodyAreas": [
-			"shoulders"
+			"shoulders",
+			"elbows"
 		],
 		"contraindicatedAreas": [
 			"shoulders",
@@ -6072,7 +6103,8 @@
 		"noiseLevel": "quiet",
 		"axialSpinalLoad": "none",
 		"highLoadBodyAreas": [
-			"shoulders"
+			"shoulders",
+			"elbows"
 		],
 		"contraindicatedAreas": [],
 		"warnings": [
@@ -6137,7 +6169,8 @@
 		"noiseLevel": "quiet",
 		"axialSpinalLoad": "none",
 		"highLoadBodyAreas": [
-			"shoulders"
+			"shoulders",
+			"elbows"
 		],
 		"contraindicatedAreas": [
 			"shoulders"
@@ -6461,8 +6494,12 @@
 		"impactLevel": "none",
 		"noiseLevel": "quiet",
 		"axialSpinalLoad": "none",
-		"highLoadBodyAreas": [],
-		"contraindicatedAreas": [],
+		"highLoadBodyAreas": [
+			"elbows"
+		],
+		"contraindicatedAreas": [
+			"elbows"
+		],
 		"warnings": [],
 		"intensityMode": "reps",
 		"defaultSets": 3,
@@ -6520,8 +6557,12 @@
 		"impactLevel": "none",
 		"noiseLevel": "quiet",
 		"axialSpinalLoad": "none",
-		"highLoadBodyAreas": [],
-		"contraindicatedAreas": [],
+		"highLoadBodyAreas": [
+			"elbows"
+		],
+		"contraindicatedAreas": [
+			"elbows"
+		],
 		"warnings": [],
 		"intensityMode": "reps",
 		"defaultSets": 3,
@@ -6716,10 +6757,12 @@
 		"axialSpinalLoad": "none",
 		"highLoadBodyAreas": [
 			"shoulders",
-			"wrists"
+			"wrists",
+			"elbows"
 		],
 		"contraindicatedAreas": [
-			"shoulders"
+			"shoulders",
+			"elbows"
 		],
 		"warnings": [
 			"Не жміть штангу без страховки в залі й припиніть вправу, якщо з'явився біль у плечах."
@@ -6785,7 +6828,8 @@
 		"noiseLevel": "moderate",
 		"axialSpinalLoad": "moderate",
 		"highLoadBodyAreas": [
-			"lower-back"
+			"lower-back",
+			"elbows"
 		],
 		"contraindicatedAreas": [
 			"lower-back"
@@ -6854,7 +6898,8 @@
 		"axialSpinalLoad": "moderate",
 		"highLoadBodyAreas": [
 			"shoulders",
-			"lower-back"
+			"lower-back",
+			"elbows"
 		],
 		"contraindicatedAreas": [
 			"shoulders"
@@ -7694,7 +7739,8 @@
 		"axialSpinalLoad": "none",
 		"highLoadBodyAreas": [
 			"wrists",
-			"shoulders"
+			"shoulders",
+			"elbows"
 		],
 		"contraindicatedAreas": [],
 		"warnings": [
@@ -7760,7 +7806,8 @@
 		"noiseLevel": "quiet",
 		"axialSpinalLoad": "none",
 		"highLoadBodyAreas": [
-			"shoulders"
+			"shoulders",
+			"elbows"
 		],
 		"contraindicatedAreas": [],
 		"warnings": [

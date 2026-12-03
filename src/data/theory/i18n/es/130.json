@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Tamaño del déficit",
+			"text": "El posicionamiento de la ISSN sobre dietas y composición corporal indica que cuanta más grasa corporal tienes, más agresivamente puedes reducir calorías, y que una pérdida más lenta ayuda a preservar la masa magra en personas más delgadas. Un recorte moderado, con un peso que baja poco a poco durante semanas, es un buen punto de partida. Las ingestas muy bajas hacen que entrenar sea más difícil y la recuperación más lenta."
+		},
+		{
+			"title": "Proteínas y entrenamiento de fuerza",
+			"text": "Una mayor cantidad de proteínas ayuda a conservar el músculo mientras comes menos. El posicionamiento de la ISSN sobre dietas indica que las personas delgadas que hacen entrenamiento de fuerza y están en déficit pueden necesitar más proteína de lo habitual, hasta 2.3–3.1 g por kilogramo de masa libre de grasa. La mayoría de las personas se encuentran bien con el rango de 1.4–2.0 g/kg de las teorías sobre proteínas. Sigue levantando peso, ya que el estímulo del entrenamiento le indica a tu cuerpo que conserve el músculo."
+		},
+		{
+			"title": "El patrón que eliges",
+			"text": "La Fuente de Nutrición de Harvard señala que los estudios a largo plazo no han demostrado de forma constante que una dieta sea mejor que otra para perder peso. Elige un enfoque con muchas verduras, proteínas y alimentos que te gusten, porque el que puedes mantener es el que funciona."
+		},
+		{
+			"title": "Ejemplo",
+			"text": "Una persona que entrena tres veces por semana reduce los tentempiés y las porciones grandes de la noche, mantiene las proteínas en cada comida y sigue levantando peso. Durante las siguientes 8 semanas, la tendencia de la báscula baja poco a poco mientras sus levantamientos se mantienen estables."
+		},
+		{
+			"title": "Uso de TrainUp",
+			"text": "La página de Nutrición ofrece un objetivo diario según tu perfil, y el registro de peso de tu Panel muestra la tendencia. Si notas que bajan tu energía, tu sueño o tu ánimo, come más. Evita hacer dieta y consulta a un médico o a un dietista si estás embarazada, tienes menos de 18 años, tienes una afección médica o has tenido un trastorno de la conducta alimentaria."
+		}
+	],
+	"sources": [
+		{
+			"label": "Posicionamiento de la ISSN: dietas y composición corporal",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5470183/"
+		},
+		{
+			"label": "Posicionamiento de la ISSN: proteínas y ejercicio",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Escuela T.H. Chan de Harvard: peso saludable",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/"
+		}
+	]
+}

@@ -17,7 +17,7 @@
 			title="Тренування не знайдено"
 			text="Можливо, план оновився. Відкрийте наступне тренування на сторінці «Сьогодні»."
 		>
-			<a class="btn btn-outline" routerLink="/today" translate>До сторінки «Сьогодні»</a>
+			<a class="btn btn-outline" routerLink="/workout" translate>До тренувань</a>
 		</app-state-message>
 	}
 	@case ('done-before') {
@@ -143,6 +143,42 @@
 										<span translate>Старт</span> {{ item.durationSeconds }} <span translate>с</span>
 									</button>
 								}
+								@if (weighted()) {
+									<span class="flex items-center gap-2">
+										<button
+											class="icon-btn"
+											type="button"
+											[translate]="{ ariaLabel: 'Менша вага' }"
+											[disabled]="!set.weightKg"
+											(click)="adjustWeight(i, -1)"
+										>
+											<span class="material-symbols-outlined" aria-hidden="true">remove</span>
+										</button>
+										<label class="flex items-baseline gap-1">
+											<span class="sr-only" translate>Вага, кг</span>
+											<input
+												class="field w-20 text-center text-xl tabular-nums"
+												type="number"
+												inputmode="decimal"
+												min="0"
+												max="500"
+												step="0.5"
+												placeholder="0"
+												[value]="set.weightKg ?? ''"
+												(change)="setWeight(i, $any($event.target).value)"
+											/>
+											<span class="text-sm text-[var(--c-text-muted)]" translate>кг</span>
+										</label>
+										<button
+											class="icon-btn"
+											type="button"
+											[translate]="{ ariaLabel: 'Більша вага' }"
+											(click)="adjustWeight(i, 1)"
+										>
+											<span class="material-symbols-outlined" aria-hidden="true">add</span>
+										</button>
+									</span>
+								}
 								<span class="ml-auto flex items-center gap-2">
 									<button class="btn btn-ghost" type="button" (click)="skipSet(i)" translate>
 										Пропустити
@@ -159,6 +195,9 @@
 									<span translate>Виконано</span>
 									@if (set.reps !== null && item.durationSeconds === null) {
 										· {{ set.reps }} <span translate>повт.</span>
+									}
+									@if (weighted() && set.weightKg) {
+										× {{ set.weightKg }} <span translate>кг</span>
 									}
 								</span>
 								<button class="btn btn-ghost btn-sm ml-auto" type="button" (click)="undoSet(i)" translate>
@@ -437,7 +476,7 @@
 			title="Тренування збережено"
 			text="Чудова робота! Результат уже в історії."
 		>
-			<a class="btn btn-primary btn-lg" routerLink="/today" translate>До сторінки «Сьогодні»</a>
+			<a class="btn btn-primary btn-lg" routerLink="/workout" translate>До тренувань</a>
 		</app-state-message>
 	}
 	@default never;

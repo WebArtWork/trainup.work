@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Erholung",
+			"text": "In einer Studie aus dem Jahr 2014 mit 8 aktiven Männern senkte eine große Menge Alkohol (etwa 1.5 g/kg, ungefähr 12 Standardgläser) nach einer harten Einheit den Muskelaufbau um etwa 24%, selbst wenn Eiweiß dazu aufgenommen wurde. Ohne Eiweiß lag der Rückgang bei etwa 37%. Die Dosis lag weit über moderatem Trinken und die Gruppe war klein, die Studie zeigt also eine Richtung und keinen exakten Effekt für gewöhnliches Trinken."
+		},
+		{
+			"title": "Gesundheitliche Risiken",
+			"text": "Die CDC definiert moderates Trinken als höchstens ein Getränk am Tag für Frauen und zwei für Männer. Sie sagt, dass moderates Trinken ein geringeres Risiko birgt als starkes Trinken und dass Nichttrinken das risikoärmste Verhalten ist. Menschen, die nicht trinken, sollten nicht damit anfangen."
+		},
+		{
+			"title": "Praktische Tipps",
+			"text": "Alkohol kann außerdem die Schlafqualität und das Urteilsvermögen beeinträchtigen, und zusätzliche Kalorien summieren sich schnell. Wenn du trinkst, iss vorher eine richtige Mahlzeit mit Eiweiß, trinke dazu Wasser und lass nach dem Training eine Pause. Vermeide Alkohol vor dem Training. Manche Menschen sollten gar nicht trinken, darunter Schwangere, Menschen unter 21 Jahren in den USA, Menschen, die Medikamente mit Wechselwirkungen einnehmen, und Menschen mit einer Vorgeschichte von Alkoholproblemen."
+		},
+		{
+			"title": "Beispiel",
+			"text": "Nach einem Spiel am Samstag isst du zuerst eine vollständige Mahlzeit mit Eiweiß und Kohlenhydraten, dann trinkst du mit Freunden ein Getränk und zwischendurch Wasser."
+		},
+		{
+			"title": "Mit TrainUp",
+			"text": "Wenn du Mahlzeiten auf der Seite Ernährung erfasst, erfasse auch Getränke, denn sie zählen zu deiner Energiezufuhr. Frag deine Ärztin, deinen Arzt oder eine Beratungsstelle um Unterstützung, wenn es dir schwerfällt, weniger zu trinken."
+		}
+	],
+	"sources": [
+		{
+			"label": "Studie 2014 zu Alkohol und Muskelproteinsynthese nach dem Training",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/24533082/"
+		},
+		{
+			"label": "CDC: moderater Alkoholkonsum",
+			"url": "https://www.cdc.gov/alcohol/about-alcohol-use/moderate-alcohol-use.html"
+		}
+	]
+}

@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Ce este",
+			"text": "Creatina este un compus pe care corpul tău îl produce și pe care îl primești și din carne și din pește. Mușchii o folosesc ca să refacă rapid energia în timpul eforturilor scurte și intense. Poziția ISSN numește creatina monohidrat cel mai eficient supliment nutritiv ergogen disponibil în prezent pentru sportivi, pentru capacitatea de exercițiu de intensitate mare și pentru masa slabă."
+		},
+		{
+			"title": "Cum o iei",
+			"text": "Poziția ISSN descrie o fază de încărcare de aproximativ 0,3 g/kg pe zi timp de 5–7 zile, urmată de 3–5 g pe zi. Notează, de asemenea, că 3–5 g pe zi fără încărcare cresc depozitele musculare mai lent, în decurs de 3–4 săptămâni. Încărcarea este opțională. Momentul din zi nu este critic, așa că ia-o atunci când îți vei aminti."
+		},
+		{
+			"title": "Siguranța",
+			"text": "Poziția ISSN nu a găsit dovezi convingătoare de rău în urma utilizării pe termen scurt sau lung la persoane sănătoase, cu studii de până la 5 ani. Unii oameni câștigă 1–2 kg la început, mai ales din apa reținută în mușchi. Pot apărea tulburări gastrice cu doze mari unice. Dacă ai o boală de rinichi sau iei medicamente în mod regulat, întreabă mai întâi medicul. Cei sub 18 ani trebuie să o folosească doar cu sfatul medicului și supravegherea unui adult."
+		},
+		{
+			"title": "Exemplu",
+			"text": "O persoană care ridică greutăți de trei ori pe săptămână amestecă în fiecare dimineață 5 grame de pudră de creatină monohidrat în apă sau într-un smoothie și continuă antrenamentul ca de obicei. După câteva săptămâni, poate observa una sau două repetări în plus la seriile grele."
+		},
+		{
+			"title": "Folosirea TrainUp",
+			"text": "Secțiunea Alimente din Store este locul unde TrainUp listează proteine, gustări și băuturi, așa că verifică acolo ce este disponibil și compară etichetele. Creatina este opțională, iar antrenamentul constant și mâncarea suficientă contează mai mult."
+		}
+	],
+	"sources": [
+		{
+			"label": "Poziția ISSN: siguranța și eficacitatea suplimentării cu creatină",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5469049/"
+		},
+		{
+			"label": "Poziție comună privind nutriția și performanța sportivă",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

@@ -29,17 +29,19 @@
 			@if (titleHeading()) {
 				<h1
 					class="font-display min-w-0 flex-1 truncate text-xl text-[var(--c-text-strong)]"
+					[class]="crowded() ? 'max-sm:sr-only' : ''"
 					[translate]="pageTitle"
 				></h1>
 			} @else {
 				<p
 					class="font-display min-w-0 flex-1 truncate text-xl text-[var(--c-text-strong)]"
+					[class]="crowded() ? 'max-sm:sr-only' : ''"
 					[translate]="pageTitle"
 				></p>
 			}
 		}
 
-		<div class="flex items-center gap-2 sm:gap-3">
+		<div class="ml-auto flex items-center gap-2 sm:gap-3">
 			@if (cta()) {
 				<a class="btn btn-primary btn-sm max-sm:hidden" routerLink="/dashboard">
 					<span translate>Відкрити застосунок</span>
@@ -88,7 +90,7 @@
 					routerLinkActive="ring-2 ring-[var(--c-primary)]"
 					[translate]="{ ariaLabel: 'Профіль' }"
 				>
-					@if (account.photoUrl) {
+					@if (account.photoUrl && account.photoUrl !== brokenPhoto()) {
 						<img
 							class="h-full w-full object-cover"
 							[src]="account.photoUrl"
@@ -96,6 +98,7 @@
 							width="40"
 							height="40"
 							referrerpolicy="no-referrer"
+							(error)="brokenPhoto.set(account.photoUrl)"
 						/>
 					} @else {
 						<span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>

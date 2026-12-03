@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Mit mutat a kutatás",
+			"text": "Az ISSN fehérjéről szóló állásfoglalása szerint egy étkezésben nagyjából 0,25 gramm jó minőségű fehérje testtömeg-kilogrammonként, vagyis abszolút értékben 20–40 gramm elegendő. Azt javasolja, hogy ezeket az adagokat nagyjából 3–4 óránként osszuk el a nap során. Egy egyszeri étkezés fehérjéjével foglalkozó áttekintés hasonló gyakorlati következtetésre jut az elosztásról, de a napi összeg még mindig a nagyobb tényező."
+		},
+		{
+			"title": "Miért segíthet",
+			"text": "Minden fehérjedús étkezés néhány órán át fokozza az izomfehérje-épülést. Több közepes adag több ilyen időszakot ad, mint egyetlen nagy vacsora. Sokan a fehérjéjük nagy részét este eszik, ezért a reggelihez is adni valamennyit gyakran a legkönnyebb változtatás."
+		},
+		{
+			"title": "Lefekvés előtt",
+			"text": "Az ISSN táplálkozási időzítésről szóló állásfoglalása szerint 30–40 gramm kazein fehérje lefekvés előtt növelheti az éjszakai izomfehérje-épülést. Ez opcionális. Egy pohár tej vagy egy tál joghurt egyszerű módja ennek."
+		},
+		{
+			"title": "Példa",
+			"text": "A 80 kg-os ember reggelire, ebédre és vacsorára 20–30 gramm fehérjét célozhat meg, plusz egy snacket. Három tojás és egy szelet pirítós, egy csirkés-rizses tál, valamint egy halas vacsora babbal nagyjából lefedi ezt."
+		},
+		{
+			"title": "A TrainUp használata",
+			"text": "A Táplálkozás oldal étkezési naplója étkezésenként mutatja a fehérjéd mennyiségét, így látod, ha a reggeli szinte fehérjementes. Ha az, egy kis fehérjét tegyél oda, mielőtt bármi újat hozzáadnál."
+		}
+	],
+	"sources": [
+		{
+			"label": "ISSN állásfoglalás: fehérje és mozgás",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Mennyi fehérjét tud a szervezet felhasználni egy étkezésben?",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5828430/"
+		},
+		{
+			"label": "ISSN állásfoglalás: táplálkozási időzítés",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/"
+		}
+	]
+}

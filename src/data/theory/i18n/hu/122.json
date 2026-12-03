@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "A számok",
+			"text": "A felnőttek általános minimuma napi 0,8 gramm testtömeg-kilogrammonként, ez fedezi az alapvető szükségleteket a legtöbb ülő életmódot folytató embernél. Az ISSN állásfoglalása a fehérjéről és a mozgásról a legtöbb sportoló számára napi 1,4–2,0 g/kg-ot javasol. Egy 2018-as metaanalízis az ellenállásos edzésről azt találta, hogy a zsírmentes tömeg növekedése nagyjából napi 1,6 g/kg fölött már nem gyorsult."
+		},
+		{
+			"title": "A tartomány kiszámítása",
+			"text": "Szorozd meg a testsúlyodat kilogrammban 1,4-gyel és 2,0-val. A két eredmény adja meg a napi tartományodat grammban. Nem kell pontos számot elérned. A legtöbb napon a tartományon belül maradni elég."
+		},
+		{
+			"title": "Példa",
+			"text": "A 70 kg-os ember tartománya nagyjából napi 98–140 gramm. Ez lehet három étkezésenként 25–35 gramm, plusz egy fehérjés snack. A tojás, a tejtermékek, a hal, a baromfi, a tofu, a bab és a lencse mind beleszámít."
+		},
+		{
+			"title": "Kinek érdemes előbb ellenőriznie",
+			"text": "Vesebetegeknek, illetve azoknak, akiknek fehérjebevitelt kell korlátozniuk, előbb az orvosukkal kell egyeztetniük, mielőtt többet esznek. Tizenévesek, terhes nők és idősebb felnőttek is kérjék ki orvos vagy dietetikus véleményét az igényeikről."
+		},
+		{
+			"title": "A TrainUp használata",
+			"text": "A Táplálkozás oldalon fehérjecél szerepel, és minden rögzített étkezés hozzáadódik a napi összeghez. Ha nehéz a tartományt hétköznapi ételekkel elérni, segíthet a Bolt Élelmiszer része. A fehérje szerepét a nagyobb képben a táplálkozás alapjairól szóló elméletben találod meg."
+		}
+	],
+	"sources": [
+		{
+			"label": "ISSN állásfoglalás: fehérje és mozgás",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "2018-as metaanalízis a fehérjepótlásról és az ellenállásos edzésről",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/28698222/"
+		},
+		{
+			"label": "Harvard T.H. Chan Iskola: fehérje",
+			"url": "https://nutritionsource.hsph.harvard.edu/what-should-you-eat/protein/"
+		}
+	]
+}

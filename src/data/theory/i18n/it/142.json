@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "L’idea diffusa",
+			"text": "Molti pensano che tutto ciò che si mangia dopo una certa ora, per esempio le 20, si accumuli come grasso. Il corpo continua a digerire e a consumare energia di notte, e la variazione di peso segue l’apporto totale nell’arco di giorni e settimane. La Harvard T.H. Chan School afferma che l’apporto calorico e la qualità della dieta, tra gli altri fattori, determinano il peso."
+		},
+		{
+			"title": "Cosa dice la ricerca",
+			"text": "Una revisione del 2015 sul mangiare di notte ha rilevato che pasti misti abbondanti consumati tardi sono associati a esiti peggiori, soprattutto nelle persone che mangiano gran parte del cibo di notte. Ha anche rilevato che piccoli spuntini di circa 150 calorie non sembravano dannosi e possono aiutare la sintesi proteica muscolare. La posizione ISSN sul timing dei nutrienti osserva che 30–40 grammi di caseina prima di dormire possono aumentare la sintesi proteica muscolare durante la notte."
+		},
+		{
+			"title": "Quando mangiare tardi può ritorcersi contro",
+			"text": "Sgranocchiare davanti a uno schermo, i pasti pesanti e gli spuntini dolci possono far salire il totale giornaliero senza che te ne accorga. Un pasto abbondante vicino all’ora di andare a letto può anche disturbare il sonno, e un sonno scarso influisce sull’appetito."
+		},
+		{
+			"title": "Esempio",
+			"text": "Se ti alleni alle 20, una vera cena alle 21:30 è ragionevole. Una ciotola di yogurt prima di dormire va bene. Un intero sacchetto di patatine sul divano aggiunge calorie in qualsiasi momento della giornata."
+		},
+		{
+			"title": "Usare TrainUp",
+			"text": "Il registro dei pasti nella pagina Nutrizione conteggia il cibo di qualsiasi ora nel totale giornaliero, quindi usalo per controllare l’intera giornata. Se mangiare tardi ti aiuta a raggiungere le proteine, tienilo."
+		}
+	],
+	"sources": [
+		{
+			"label": "L’impatto sulla salute del mangiare di notte: prospettive vecchie e nuove",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/25859885/"
+		},
+		{
+			"label": "Posizione ISSN: timing dei nutrienti",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/"
+		},
+		{
+			"label": "Harvard T.H. Chan School: peso sano",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/"
+		}
+	]
+}

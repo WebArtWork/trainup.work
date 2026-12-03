@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Comece com um modelo",
+			"text": "O Prato Saudável de Harvard sugere encher metade do prato com legumes e fruta, um quarto com cereais integrais e um quarto com proteína. Use-o como padrão para cada refeição e escolha duas ou três opções para cada parte durante a semana. O prato é um guia aproximado, por isso ajuste as porções à sua fome e ao seu treino."
+		},
+		{
+			"title": "Cozinhe em grande quantidade",
+			"text": "Prepare em lote um cereal, como arroz, uma proteína, como frango, feijão ou tofu, e um tabuleiro de legumes assados. Tenha à mão fruta, iogurte, ovos e conservas de peixe para refeições rápidas. O CDC recomenda escolher uma variedade de alimentos ricos em nutrientes e limitar os açúcares adicionados, o sódio e a gordura saturada."
+		},
+		{
+			"title": "Conserve os alimentos em segurança",
+			"text": "O CDC diz que deve refrigerar os alimentos perecíveis nas 2 horas seguintes à confeção. Mantenha o frigorífico a 40°F (4°C) ou menos e reaqueça as sobras até 165°F (74°C). Congele as porções que não vai comer em poucos dias."
+		},
+		{
+			"title": "Exemplo",
+			"text": "No domingo cozinha arroz, leva ao forno coxas de frango, assa legumes e coze ovos. Divida tudo em 4 recipientes e congele 2. Assim, os almoços dos dias úteis demoram cinco minutos."
+		},
+		{
+			"title": "Como usar o TrainUp",
+			"text": "O registo de refeições da página de Nutrição pode mostrar quais as refeições que ficam aquém em proteína, para saber o que preparar mais. A secção Alimentação da Loja tem lanches e produtos proteicos que se conservam bem."
+		}
+	],
+	"sources": [
+		{
+			"label": "Escola T.H. Chan de Harvard: Prato Saudável",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/"
+		},
+		{
+			"label": "CDC: alimentos ricos em nutrientes",
+			"url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html"
+		},
+		{
+			"label": "CDC: prevenção de intoxicações alimentares",
+			"url": "https://www.cdc.gov/food-safety/prevention/index.html"
+		}
+	]
+}

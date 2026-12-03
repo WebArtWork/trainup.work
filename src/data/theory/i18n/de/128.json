@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Wofür es da ist",
+			"text": "Essen vor dem Training füllt deine Energiereserven auf und kann den Hunger während der Einheit dämpfen. Das ISSN-Positionspapier zum Timing von Nährstoffen weist darauf hin, dass Größe und Zeitpunkt der Mahlzeit vor dem Training verändern können, wie viel du danach essen musst. Nüchtern zu trainieren ist bei leichten, kurzen Einheiten möglich, bei harten oder langen Einheiten klappt es mit Essen meist besser."
+		},
+		{
+			"title": "Timing",
+			"text": "Eine übliche praktische Richtlinie ist eine volle Mahlzeit etwa 2–4 Stunden vor dem Training und ein kleiner Snack innerhalb der letzten Stunde davor. Mägen reagieren unterschiedlich, nutze das also als Ausgangspunkt. Fett- und ballaststoffreiche Lebensmittel werden langsam verdaut und können direkt vor intensiver Belastung Beschwerden verursachen."
+		},
+		{
+			"title": "Was du essen solltest",
+			"text": "Wähle überwiegend Kohlenhydrate mit etwas Eiweiß, zum Beispiel Haferflocken mit Milch, Toast mit Ei, Joghurt mit Obst oder eine Banane mit einer Handvoll Nüsse. Bleib bei vertrauten Lebensmitteln. Die gemeinsame Position der Academy of Nutrition and Dietetics, der Dietitians of Canada und des ACSM betont, Ernährungsstrategien im Training zu üben, damit sie an einem wichtigen Tag keine Überraschung sind."
+		},
+		{
+			"title": "Beispiel",
+			"text": "Wenn du nach der Arbeit um 18 Uhr trainierst, iss gegen 13 Uhr zu Mittag und gegen 17 Uhr eine Banane mit Joghurt. Trainierst du um 7 Uhr morgens und kannst nicht viel essen, reichen vielleicht eine Banane und ein Glas Milch."
+		},
+		{
+			"title": "Mit TrainUp",
+			"text": "Die Trainingstag-Tipps auf der Seite Ernährung können dich daran erinnern, vor dem Training zu essen. Erfasse den Snack und notiere danach, wie du dich gefühlt hast, so lernst du, was bei dir funktioniert."
+		}
+	],
+	"sources": [
+		{
+			"label": "ISSN-Positionspapier: Timing von Nährstoffen",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/"
+		},
+		{
+			"label": "Gemeinsame Position zu Ernährung und sportlicher Leistung",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

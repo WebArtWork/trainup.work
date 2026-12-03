@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "La creencia habitual",
+			"text": "Mucha gente cree que todo lo que se come después de una hora determinada, como las 20:00, se almacena como grasa. Tu cuerpo sigue digiriendo y usando energía por la noche, y el cambio de peso sigue a la ingesta total a lo largo de días y semanas. La Escuela de Salud Pública T.H. Chan de Harvard afirma que la ingesta calórica y la calidad de la dieta, entre otros factores, determinan el peso."
+		},
+		{
+			"title": "Qué dice la investigación",
+			"text": "Una revisión de 2015 sobre comer de noche encontró que las comidas mixtas grandes ingeridas tarde se han relacionado con peores resultados, sobre todo en personas que comen la mayor parte de sus alimentos por la noche. También encontró que los pequeños tentempiés de unas 150 calorías no parecían perjudiciales y podrían ayudar a la síntesis de proteína muscular. El posicionamiento de la ISSN sobre el momento de la ingesta de nutrientes señala que 30–40 gramos de caseína antes de dormir pueden aumentar la síntesis de proteína muscular durante la noche."
+		},
+		{
+			"title": "Cuándo comer tarde puede salir mal",
+			"text": "El picoteo nocturno delante de una pantalla, las comidas grandes y pesadas y los dulces pueden aumentar tu total diario sin que te des cuenta. Una comida abundante cerca de la hora de dormir también puede alterar el sueño, y un mal sueño afecta al apetito."
+		},
+		{
+			"title": "Ejemplo",
+			"text": "Si entrenas a las 20:00, cenar bien a las 21:30 es sensato. Un bol de yogur antes de dormir está bien. Una bolsa entera de patatas fritas en el sofá suma calorías a cualquier hora del día."
+		},
+		{
+			"title": "Uso de TrainUp",
+			"text": "El registro de comidas de la página de Nutrición cuenta los alimentos de cualquier hora para tu total diario, así que úsalo para revisar el día completo. Si comer tarde te ayuda a llegar a tus proteínas, mantenlo."
+		}
+	],
+	"sources": [
+		{
+			"label": "El impacto en la salud de comer de noche: perspectivas antiguas y nuevas",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/25859885/"
+		},
+		{
+			"label": "Posicionamiento de la ISSN: momento de la ingesta de nutrientes",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/"
+		},
+		{
+			"label": "Escuela T.H. Chan de Harvard: peso saludable",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/"
+		}
+	]
+}

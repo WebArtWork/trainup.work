@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Che cos’è",
+			"text": "Una caloria è un’unità di energia. Il corpo usa energia per mantenerti in vita, per muoverti durante la giornata e per allenarti. Quando l’apporto resta sopra il consumo per settimane, il peso tende a salire. Quando l’apporto resta sotto il consumo, il peso tende a scendere."
+		},
+		{
+			"title": "Perché non è tutta la storia",
+			"text": "La Harvard T.H. Chan School of Public Health afferma che ridurre le calorie resta l’approccio più efficace per controllare il peso. Sottolinea inoltre che la qualità della dieta, la genetica, la sedentarietà, lo stress cronico e il sonno scarso influiscono tutti sul peso. Un obiettivo calorico è una stima di partenza, e la risposta del corpo nell’arco di più settimane è il vero test."
+		},
+		{
+			"title": "Come usare questa idea",
+			"text": "Il fabbisogno quotidiano dipende da età, sesso, altezza, peso e livello di attività, quindi qualsiasi numero calcolato è una stima approssimativa. Osserva l’andamento del peso corporeo nell’arco di due o tre settimane invece di reagire a un singolo giorno. Se la tendenza va nella direzione sbagliata, modifica un po’ le porzioni e ricontrolla."
+		},
+		{
+			"title": "Esempio",
+			"text": "Il tuo peso resta stabile per tre settimane mentre ti alleni tre volte a settimana. Questo suggerisce che l’apporto attuale corrisponde più o meno al consumo. Se vuoi perdere peso lentamente, riduci leggermente le porzioni. Se vuoi aumentare la massa muscolare, aggiungi ogni giorno uno spuntino piccolo."
+		},
+		{
+			"title": "Usare TrainUp",
+			"text": "La pagina Nutrizione mostra un obiettivo giornaliero di calorie e macronutrienti basato sul tuo profilo. Consideralo una stima e confrontalo con il registro del peso nella tua dashboard. Chiedi un parere a un medico o a un dietista se hai una condizione medica o una storia di disturbi alimentari."
+		}
+	],
+	"sources": [
+		{
+			"label": "Harvard T.H. Chan School: peso sano",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/"
+		},
+		{
+			"label": "CDC: mangiare alimenti ricchi di nutrienti",
+			"url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html"
+		},
+		{
+			"label": "Posizione ISSN: diete e composizione corporea",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5470183/"
+		}
+	]
+}

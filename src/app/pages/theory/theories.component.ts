@@ -1,71 +1,23 @@
 import { ChangeDetectionStrategy, Component, computed, inject, resource } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
-import { ActivatedRoute, Router, RouterLink } from '@angular/router';
+import { ActivatedRoute, RouterLink } from '@angular/router';
 import { TranslateService } from '@wawjs/ngx-translate';
-import { map } from 'rxjs';
+import { TheoryFilterService } from '../../feature/theory/theory-filter.service';
 import {
 	THEORY_CATALOG,
 	THEORY_TOPICS,
-	fillLabel,
 	loadTheoryTexts,
 } from '../../feature/theory/theory.data';
 
-/** Theory library: every theory grouped by topic, with search and a topic filter kept in the URL. */
+/** Theory library: every theory grouped by topic. Search and topic come from the URL, set by the topbar filters. */
 @Component({
 	imports: [RouterLink],
 	changeDetection: ChangeDetectionStrategy.OnPush,
 	template: `
 		@if (texts(); as t) {
-			<div class="page-wrap max-w-[52rem] py-10 sm:py-14">
-				<h1
-					class="font-display text-4xl leading-tight text-balance text-[var(--c-text-strong)] sm:text-5xl"
-				>
-					{{ t.ui['title'] }}
-				</h1>
-				<p class="mt-4 max-w-[65ch] text-lg leading-8 text-pretty text-[var(--c-text-strong)]">
-					{{ t.ui['intro'] }}
-				</p>
-				<p class="mt-3 max-w-[65ch] text-sm leading-6 text-[var(--c-text-muted)]">
-					{{ t.ui['disclaimer'] }}
-				</p>
-
-				<div class="mt-8 grid gap-4 sm:grid-cols-[minmax(0,1fr)_16rem]" role="search">
-					<label class="block">
-						<span class="mb-2 block text-sm font-semibold text-[var(--c-text-strong)]">
-							{{ t.ui['searchLabel'] }}
-						</span>
-						<input
-							class="field"
-							type="search"
-							autocomplete="off"
-							[placeholder]="t.ui['searchPlaceholder']"
-							[value]="query()"
-							(input)="setQuery($any($event.target).value)"
-						/>
-					</label>
-					<label class="block">
-						<span class="mb-2 block text-sm font-semibold text-[var(--c-text-strong)]">
-							{{ t.ui['topicLabel'] }}
-						</span>
-						<select
-							class="field"
-							[value]="topic()"
-							(change)="setTopic($any($event.target).value)"
-						>
-							<option value="">{{ t.ui['allTopics'] }}</option>
-							@for (id of topics; track id) {
-								<option [value]="id" [selected]="id === topic()">{{ t.topics[id] }}</option>
-							}
-						</select>
-					</label>
-				</div>
-
-				<p class="mt-4 text-sm tabular-nums text-[var(--c-text-muted)]" aria-live="polite">
-					{{ countLabel() }}
-				</p>
-
+			<div class="py-4">
 				@for (group of groups(); track group.id) {
-					<section class="mt-10" [attr.aria-labelledby]="'topic-' + group.id">
+					<section class="mt-10 first:mt-0" [attr.aria-labelledby]="'topic-' + group.id">
 						<h2
 							class="font-display text-2xl text-[var(--c-text-strong)]"
 							[id]="'topic-' + group.id"
@@ -122,7 +74,7 @@ import {
 	`,
 })
 export class TheoriesComponent {
-	private readonly _router = inject(Router);
+	private readonly _filterService = inject(TheoryFilterService);
 	private readonly _route = inject(ActivatedRoute);
 	private readonly _language = inject(TranslateService).language;
 
@@ -136,14 +88,12 @@ export class TheoriesComponent {
 		this._textsResource.hasValue() ? this._textsResource.value() : undefined,
 	);
 
-	private readonly _params = toSignal(this._route.queryParamMap.pipe(map((p) => p)), {
+	private readonly _params = toSignal(this._route.queryParamMap, {
 		initialValue: this._route.snapshot.queryParamMap,
 	});
-	protected readonly query = computed(() => this._params().get('q') ?? '');
-	protected readonly topic = computed(() => {
-		const topic = this._params().get('topic') ?? '';
-		return THEORY_TOPICS.includes(topic) ? topic : '';
-	});
+	private readonly _filters = computed(() => this._filterService.read(this._params()));
+	protected readonly query = computed(() => this._filters().query);
+	protected readonly topic = computed(() => this._filters().topic);
 
 	private readonly _matches = computed(() => {
 		const texts = this.texts();
@@ -172,31 +122,7 @@ export class TheoriesComponent {
 		})).filter((group) => group.items.length);
 	});
 
-	protected readonly countLabel = computed(() =>
-		fillLabel(this.texts()?.ui['count'] ?? '', {
-			shown: this._matches().length,
-			n: THEORY_CATALOG.length,
-		}),
-	);
-
-	protected setQuery(value: string): void {
-		this._updateUrl({ q: value.trim() ? value : null });
-	}
-
-	protected setTopic(value: string): void {
-		this._updateUrl({ topic: value || null });
-	}
-
 	protected reset(): void {
-		this._updateUrl({ q: null, topic: null });
-	}
-
-	private _updateUrl(queryParams: Record<string, string | null>): void {
-		void this._router.navigate([], {
-			relativeTo: this._route,
-			queryParams,
-			queryParamsHandling: 'merge',
-			replaceUrl: true,
-		});
+		this._filterService.apply({ query: '', topic: '' });
 	}
 }

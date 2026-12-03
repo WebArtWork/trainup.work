@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Was Fett bewirkt",
+			"text": "Dein Körper braucht Fett für Zellmembranen, Hormone und die Aufnahme der Vitamine A, D, E und K. Fett ist außerdem sehr energiereich, mit mehr Kalorien pro Gramm als Eiweiß oder Kohlenhydrate. Sehr fettarme Ernährung kann dich hungrig machen und dir einige Nährstoffe fehlen lassen."
+		},
+		{
+			"title": "Wie viel und welche Art",
+			"text": "Die WHO empfiehlt, dass Fett mindestens 15% und höchstens 30% der täglichen Energie liefert, wobei gesättigte Fettsäuren unter 10% und Transfette unter 1% bleiben sollten. Die Nutrition Source der Harvard-Universität verbindet ungesättigte Fette aus Olivenöl, Nüssen, Samen und Fisch mit einem geringeren Krankheitsrisiko. Gesättigte Fette aus rotem Fleisch, Butter und Käse sind laut ihr weniger gesund als ungesättigte Fette."
+		},
+		{
+			"title": "Praktische Entscheidungen",
+			"text": "Brate mit Oliven- oder Rapsöl, gib Nüsse oder Samen an Mahlzeiten und iss regelmäßig Fisch. Prüfe bei frittierten und verpackten Lebensmitteln die Etiketten auf teilweise gehärtete Öle, eine Quelle für Transfette. Eine große fettreiche Mahlzeit direkt vor dem Training kann schwer im Magen liegen, halte das Essen davor deshalb leichter."
+		},
+		{
+			"title": "Beispiel",
+			"text": "Wenn du einen Bohnensalat mit Olivenöl anmachst und eine Handvoll Walnüsse dazugibst, bekommst du Fett aus gesunden Quellen und hilfst deinem Körper, die Vitamine aus dem Gemüse aufzunehmen."
+		},
+		{
+			"title": "Mit TrainUp",
+			"text": "Die Seite Ernährung zeigt ein Fettziel neben Eiweiß und Kohlenhydraten. Wenn du Mahlzeiten erfasst, achte darauf, ob dein Fett hauptsächlich aus Ölen, Nüssen und Fisch oder aus frittierten und verpackten Lebensmitteln stammt."
+		}
+	],
+	"sources": [
+		{
+			"label": "WHO: gesunde Ernährung",
+			"url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+		},
+		{
+			"label": "Harvard T.H. Chan School: Fette und Cholesterin",
+			"url": "https://nutritionsource.hsph.harvard.edu/what-should-you-eat/fats-and-cholesterol/"
+		}
+	]
+}

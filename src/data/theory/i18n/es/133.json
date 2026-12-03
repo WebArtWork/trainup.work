@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Primero, las porciones",
+			"text": "La FDA aconseja comprobar cuántas porciones contiene el envase, porque todos los datos de la etiqueta se refieren a una porción. Comer dos porciones duplica las calorías y los nutrientes. El tamaño de porción es una cantidad estándar y no una recomendación de cuánto comer."
+		},
+		{
+			"title": "Porcentaje del valor diario",
+			"text": "El %VD indica cuánto aporta una porción a un objetivo diario. La FDA dice que 5% o menos es bajo y 20% o más es alto. Busca un %VD más alto en fibra, calcio, hierro y potasio, y un %VD más bajo en grasas saturadas, sodio y azúcares añadidos."
+		},
+		{
+			"title": "Azúcares y lista de ingredientes",
+			"text": "Los azúcares añadidos aparecen por separado de los azúcares totales, que incluyen los azúcares naturales de la leche y la fruta. La OMS sugiere mantener los azúcares libres por debajo del 10% de la energía diaria. Los ingredientes se enumeran de mayor a menor peso, así que un azúcar cerca del principio de la lista dice bastante."
+		},
+		{
+			"title": "Ejemplo",
+			"text": "Una barrita de cereales indica 150 calorías y 8 gramos de azúcar añadido por porción, pero el envase contiene dos barritas. Si te comes las dos, tomas 300 calorías y 16 gramos de azúcar añadido. Si tu objetivo son las proteínas, compara las proteínas por porción entre marcas usando el mismo tamaño de porción."
+		},
+		{
+			"title": "Uso de TrainUp",
+			"text": "Cuando registres un alimento envasado en la página de Nutrición, introduce la cantidad que realmente comiste, no la porción de la etiqueta. La sección de Alimentos de la Tienda incluye proteínas, tentempiés y bebidas, y puedes compararlos de la misma forma."
+		}
+	],
+	"sources": [
+		{
+			"label": "FDA: cómo entender y usar la etiqueta de información nutricional",
+			"url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label"
+		},
+		{
+			"label": "OMS: dieta saludable",
+			"url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+		}
+	]
+}

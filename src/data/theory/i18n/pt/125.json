@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "O que a gordura faz",
+			"text": "O seu corpo precisa de gordura para as membranas celulares, as hormonas e a absorção das vitaminas A, D, E e K. A gordura também é rica em energia, com mais calorias por grama do que a proteína ou os hidratos de carbono. Uma alimentação muito pobre em gordura pode deixá-lo com fome e com falta de alguns nutrientes."
+		},
+		{
+			"title": "Quanto e qual tipo",
+			"text": "A OMS recomenda que a gordura forneça pelo menos 15% e no máximo 30% da energia diária, com menos de 10% de gordura saturada e menos de 1% de gordura trans. A Fonte de Nutrição de Harvard associa as gorduras insaturadas do azeite, dos frutos secos, das sementes e do peixe a um menor risco de doença. Diz que as gorduras saturadas da carne vermelha, da manteiga e do queijo são menos saudáveis do que as insaturadas."
+		},
+		{
+			"title": "Escolhas práticas",
+			"text": "Cozinhe com azeite ou óleo de colza, acrescente frutos secos ou sementes às refeições e coma peixe regularmente. Verifique os rótulos dos alimentos fritos e embalados à procura de óleos parcialmente hidrogenados, que são uma fonte de gordura trans. Uma refeição muito gorda imediatamente antes do treino pode pesar no estômago, por isso mantenha a refeição pré-treino mais leve."
+		},
+		{
+			"title": "Exemplo",
+			"text": "Temperar uma salada de feijão com azeite e juntar um punhado de nozes dá-lhe gordura de fontes saudáveis e ajuda a absorver as vitaminas dos legumes."
+		},
+		{
+			"title": "Como usar o TrainUp",
+			"text": "A página de Nutrição mostra um objetivo de gordura ao lado da proteína e dos hidratos de carbono. Se registar as refeições, repare se a sua gordura vem sobretudo de óleos, frutos secos e peixe ou de alimentos fritos e embalados."
+		}
+	],
+	"sources": [
+		{
+			"label": "OMS: alimentação saudável",
+			"url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+		},
+		{
+			"label": "Escola T.H. Chan de Harvard: gorduras e colesterol",
+			"url": "https://nutritionsource.hsph.harvard.edu/what-should-you-eat/fats-and-cholesterol/"
+		}
+	]
+}

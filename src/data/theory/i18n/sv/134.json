@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Handmetoden",
+			"text": "En handflata (utan fingrar) med tillagat kött, fisk eller tofu är en typisk proteinportion. En näve ris, pasta eller potatis är en kolhydratportion. Två nävar grönsaker blir en grönsaksportion, och en tumme är ungefär en portion olja, nötsmör eller ost. Det här är vanliga tumregler och grova riktlinjer. Större personer har större händer och behöver oftast mer mat."
+		},
+		{
+			"title": "Använd tallriken också",
+			"text": "Harvards tallrik för hälsosam mat föreslår att du fyller halva tallriken med grönsaker och frukt, en fjärdedel med fullkorn och en fjärdedel med protein. Proportionerna beskrivs som ungefärliga. Tillsammans ger handen och tallriken en metod som fungerar på restaurang eller hos en vän."
+		},
+		{
+			"title": "Kontrollera med etiketten",
+			"text": "Förpackad mat anger en portionsstorlek, men FDA påpekar att en portion är en standardmängd och inte en rekommendation. Du kan väga några livsmedel du äter ofta en gång för att se hur de förhåller sig till din hand. Efter några kontroller blir ögat bättre."
+		},
+		{
+			"title": "Exempel",
+			"text": "Till middag lägger du en handflata lax, en näve ris och två nävar broccoli på tallriken och tillsätter sedan en tumme olivolja. Det är en balanserad måltid på ungefär 10 sekunder."
+		},
+		{
+			"title": "Använda TrainUp",
+			"text": "Använd dina handuppskattningar när du loggar måltider på sidan Kost. Om summorna ligger långt från ditt mål i en vecka, justera portionen med en halv handflata eller en halv näve och se vad viktens trend gör."
+		}
+	],
+	"sources": [
+		{
+			"label": "Harvard T.H. Chan School: Healthy Eating Plate",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/"
+		},
+		{
+			"label": "FDA: hur du förstår och använder näringsdeklarationen",
+			"url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label"
+		}
+	]
+}

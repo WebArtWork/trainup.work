@@ -100,7 +100,7 @@ service cloud.firestore {
 			return data.keys().hasOnly(['schemaVersion', 'area', 'note', 'active', 'updatedAt'])
 				&& data.schemaVersion is int
 				&& data.area == area
-				&& oneOf(area, ['neck', 'shoulders', 'wrists', 'lower-back', 'hips', 'knees', 'ankles'])
+				&& oneOf(area, ['neck', 'shoulders', 'elbows', 'wrists', 'lower-back', 'hips', 'knees', 'ankles'])
 				&& stringUpTo(data.note, 300)
 				&& data.active is bool
 				&& data.updatedAt == request.time;
@@ -178,8 +178,8 @@ service cloud.firestore {
 		}
 
 		function painAreas(areas) {
-			return areas is list && areas.size() >= 1 && areas.size() <= 8
-				&& areas.hasOnly(['neck', 'shoulders', 'wrists', 'lower-back', 'hips', 'knees', 'ankles', 'other']);
+			return areas is list && areas.size() >= 1 && areas.size() <= 9
+				&& areas.hasOnly(['neck', 'shoulders', 'elbows', 'wrists', 'lower-back', 'hips', 'knees', 'ankles', 'other']);
 		}
 
 		function validPain(pain) {
@@ -210,6 +210,28 @@ service cloud.firestore {
 				&& data.date == date
 				&& isDate(date)
 				&& data.kg is number && data.kg >= 20 && data.kg <= 400
+				&& data.updatedAt == request.time;
+		}
+
+		// users/{uid}/nutrition/{YYYY-MM-DD}: one day's foods and water (nutrition.interface.ts).
+		// Foods is a list the rules cannot inspect item by item, so its size is capped instead.
+		function validNutritionDay(data, date) {
+			return data.keys().hasOnly(['schemaVersion', 'date', 'foods', 'waterMl', 'updatedAt'])
+				&& data.schemaVersion is int
+				&& data.date == date
+				&& isDate(date)
+				&& data.foods is list && data.foods.size() <= 60
+				&& data.waterMl is number && data.waterMl >= 0 && data.waterMl <= 10000
+				&& data.updatedAt == request.time;
+		}
+
+		// users/{uid}/nutrition/settings: the diet goal and the diet plan being followed.
+		function validNutritionSettings(data) {
+			return data.keys().hasOnly(['schemaVersion', 'goal', 'activePlanId', 'planStartDate', 'updatedAt'])
+				&& data.schemaVersion is int
+				&& oneOf(data.goal, ['lose', 'maintain', 'gain'])
+				&& (data.get('activePlanId', null) == null || stringUpTo(data.activePlanId, 60))
+				&& (data.get('planStartDate', null) == null || isDate(data.planStartDate))
 				&& data.updatedAt == request.time;
 		}
 
@@ -307,6 +329,14 @@ service cloud.firestore {
 			match /weights/{date} {
 				allow read, delete: if isOwner(uid);
 				allow create, update: if isOwner(uid) && validWeight(request.resource.data, date);
+			}
+
+			match /nutrition/{docId} {
+				allow read, delete: if isOwner(uid);
+				allow create, update: if isOwner(uid)
+					&& (docId == 'settings'
+						? validNutritionSettings(request.resource.data)
+						: validNutritionDay(request.resource.data, docId));
 			}
 
 			match /todos/{todoId} {

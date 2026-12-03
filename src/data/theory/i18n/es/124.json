@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Qué hacen los carbohidratos",
+			"text": "El glucógeno muscular alimenta las series intensas repetidas, los intervalos y las sesiones largas. Cuando se agota, el entrenamiento suele sentirse más pesado y puedes ir más lento. El pan, el arroz, la pasta, la avena, las patatas, la fruta y las legumbres son fuentes habituales."
+		},
+		{
+			"title": "Cuánto",
+			"text": "El posicionamiento de la ISSN sobre el momento de la ingesta de nutrientes dice que los depósitos de glucógeno se maximizan con una ingesta muy alta de unos 8–12 gramos por kilogramo al día. Ese nivel está pensado para deportistas que entrenan varias horas al día. Alguien que hace tres o cuatro sesiones normales a la semana necesita mucho menos. La posición conjunta de la Academy of Nutrition and Dietetics, de Dietitians of Canada y del ACSM ajusta la ingesta de carbohidratos a la cantidad de entrenamiento y no da una cifra fija."
+		},
+		{
+			"title": "Calidad",
+			"text": "El Plato Saludable de Harvard sugiere llenar aproximadamente un cuarto del plato con cereales integrales y elegir granos enteros como la avena, el arroz integral y la quinoa. Los alimentos refinados y las bebidas azucaradas pueden encajar alrededor de las sesiones intensas, pero no deberían constituir la mayor parte de tus carbohidratos."
+		},
+		{
+			"title": "Ejemplo",
+			"text": "En un día con carrera por la tarde, podrías tomar avena con fruta de desayuno, una comida de arroz con alubias y un plátano antes de salir. Después de correr, añade una comida con patatas o pasta."
+		},
+		{
+			"title": "Uso de TrainUp",
+			"text": "La página de Nutrición muestra un objetivo de carbohidratos junto a proteínas y grasas. En días de entrenamiento, sus consejos pueden recordarte que comas lo suficiente antes y después de la sesión."
+		}
+	],
+	"sources": [
+		{
+			"label": "Posicionamiento de la ISSN: momento de la ingesta de nutrientes",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/"
+		},
+		{
+			"label": "Posicionamiento conjunto sobre nutrición y rendimiento deportivo",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		},
+		{
+			"label": "Escuela T.H. Chan de Harvard: Plato Saludable",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/"
+		}
+	]
+}

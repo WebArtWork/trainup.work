@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Vad fett gör",
+			"text": "Din kropp behöver fett för cellmembran, hormoner och upptag av vitaminerna A, D, E och K. Fett är också energitätt och innehåller fler kalorier per gram än protein eller kolhydrater. Mycket fettsnål kost kan göra dig hungrig och ge brist på vissa näringsämnen."
+		},
+		{
+			"title": "Hur mycket och vilken sort",
+			"text": "WHO rekommenderar att fett ger minst 15 % och högst 30 % av den dagliga energin, med mättat fett under 10 % och transfett under 1 %. Harvards Nutrition Source kopplar omättade fetter från olivolja, nötter, frön och fisk till lägre risk för sjukdom. Man säger att mättat fett från rött kött, smör och ost är mindre hälsosamt än omättat fett."
+		},
+		{
+			"title": "Praktiska val",
+			"text": "Laga mat med olivolja eller rapsolja, tillsätt nötter eller frön i måltiderna och ät fisk regelbundet. Kontrollera etiketter på friterad och förpackad mat för delvis härdade oljor, som är en källa till transfett. En stor, fet måltid precis före träning kan kännas tung i magen, så håll förträningsmaten lättare."
+		},
+		{
+			"title": "Exempel",
+			"text": "Att dressa en bönsallad med olivolja och lägga till en handfull valnötter ger fett från hälsosamma källor och hjälper dig att ta upp vitaminerna i grönsakerna."
+		},
+		{
+			"title": "Använda TrainUp",
+			"text": "Sidan Kost visar ett fettmål tillsammans med protein och kolhydrater. Om du loggar måltider, lägg märke till om ditt fett främst kommer från oljor, nötter och fisk eller från friterad och förpackad mat."
+		}
+	],
+	"sources": [
+		{
+			"label": "WHO: hälsosam kost",
+			"url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+		},
+		{
+			"label": "Harvard T.H. Chan School: fetter och kolesterol",
+			"url": "https://nutritionsource.hsph.harvard.edu/what-should-you-eat/fats-and-cholesterol/"
+		}
+	]
+}

@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "K čemu slouží",
+			"text": "Jídlo před cvičením doplní energii a může zmírnit hlad během tréninku. Stanovisko ISSN k načasování živin uvádí, že velikost a načasování jídla před cvičením mohou ovlivnit, kolik budete potřebovat jíst potom. Trénink nalačno je možný u lehkých a krátkých jednotek, ale náročné nebo dlouhé tréninky obvykle lépe zvládnete s jídlem."
+		},
+		{
+			"title": "Načasování",
+			"text": "Běžné praktické vodítko je plné jídlo zhruba 2–4 hodiny před tréninkem a malá svačina do hodiny před cvičením. Každý žaludek reaguje jinak, takže to berte jako výchozí bod. Potraviny bohaté na tuky a vlákninu se tráví pomalu a těsně před náročným úsilím mohou působit nepříjemně."
+		},
+		{
+			"title": "Co jíst",
+			"text": "Volte hlavně sacharidy s trochou bílkovin, například ovesnou kaši s mlékem, topinku s vejci, jogurt s ovocem nebo banán s hrstí ořechů. Držte se známého jídla. Společné stanovisko Akademie výživy a dietetiky, kanadských dietologů a ACSM zdůrazňuje, že strategie výživy je třeba trénovat během tréninku, aby vás nepřekvapily při větším závodě."
+		},
+		{
+			"title": "Příklad",
+			"text": "Pokud trénujete po práci v 18 hodin, dejte si oběd kolem 13 hodiny a banán s jogurtem kolem 17 hodiny. Pokud trénujete v 7 ráno a moc jíst nemůžete, může stačit banán a sklenice mléka."
+		},
+		{
+			"title": "Jak používat TrainUp",
+			"text": "Tipy pro tréninkové dny na stránce Výživa vám mohou připomenout, abyste jedli před cvičením. Zapište si svačinu a poznamenejte si, jak jste se cítili potom, abyste zjistili, co vám vyhovuje."
+		}
+	],
+	"sources": [
+		{
+			"label": "Stanovisko ISSN: načasování živin",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/"
+		},
+		{
+			"label": "Společné stanovisko k výživě a sportovnímu výkonu",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

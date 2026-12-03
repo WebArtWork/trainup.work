@@ -1,7 +1,9 @@
-import { Component, DestroyRef, inject } from '@angular/core';
+import { isPlatformBrowser } from '@angular/common';
+import { Component, DestroyRef, inject, PLATFORM_ID } from '@angular/core';
 import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 import { TranslateDirective } from '@wawjs/ngx-translate';
 import { environment } from '../../../environments/environment';
+import { AuthService } from '../../feature/auth/auth.service';
 import { OfflineBannerComponent } from '../../ui/offline-banner/offline-banner.component';
 import { ExerciseCatalogService } from '../../feature/exercise/exercise-catalog.service';
 import { PlanService } from '../../feature/plan/plan.service';
@@ -50,15 +52,22 @@ interface AppTab {
 	`,
 })
 export class AppTabsComponent {
+	// Exercises, the full plan, history and reminders open from the Workouts page.
 	protected readonly tabs: AppTab[] = [
+		{ path: '/theories', label: 'Теорії', icon: 'menu_book' },
 		// The store is for the website only; mobile builds leave it out.
 		...(environment.mobile ? [] : [{ path: '/store', label: 'Магазин', icon: 'storefront' }]),
-		{ path: '/explore', label: 'Вправи', icon: 'search' },
+		{ path: '/nutrition', label: 'Харчування', icon: 'restaurant' },
 		{ path: '/workout', label: 'Тренування', icon: 'exercise' },
-		{ path: '/today', label: 'Сьогодні', icon: 'today' },
 	];
 
 	constructor() {
+		// Theory pages show the tabs to signed-out visitors and are prerendered on the server; the
+		// reminders and plan refresh below are for a signed-in user in the browser only.
+		if (!isPlatformBrowser(inject(PLATFORM_ID)) || !inject(AuthService).user()) {
+			return;
+		}
+
 		// In-browser workout reminders run while the signed-in app is open.
 		const reminders = inject(ReminderService);
 

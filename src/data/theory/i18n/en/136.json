@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "What the research says",
+			"text": "The ISSN position stand reports that caffeine consistently improves exercise performance at 3–6 mg/kg of body mass. Lower doses, perhaps as low as 2 mg/kg, may still help. The most common timing is about 60 minutes before exercise, and caffeinated gum may act faster."
+		},
+		{
+			"title": "Too much",
+			"text": "The ISSN stand says very high doses such as 9 mg/kg bring a high rate of side effects and are not needed to get the benefit. Jitters, a racing heart, stomach upset and anxiety are the usual complaints. Caffeine affects people differently, partly because of genetics, so start low and see how you respond."
+		},
+		{
+			"title": "Sleep",
+			"text": "Caffeine stays in your body for hours, so a late-day dose can disturb sleep, which hurts recovery. If you train in the evening, consider skipping it or using a small amount. Ask your doctor first if you are pregnant, have a heart condition, high blood pressure or anxiety."
+		},
+		{
+			"title": "Example",
+			"text": "A person who weighs 70 kg would get about 210–420 mg in the 3–6 mg/kg range, which is roughly a large coffee or two. Try 2 mg/kg (about 140 mg) first, and keep a note of how the session and your sleep went."
+		},
+		{
+			"title": "Using TrainUp",
+			"text": "The Nutrition page has a water tracker and the Store’s Food section lists drinks. Check the caffeine content on the label, since energy drinks and pre-workout products vary a lot."
+		}
+	],
+	"sources": [
+		{
+			"label": "ISSN position stand: caffeine and exercise performance",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7777221/"
+		},
+		{
+			"label": "Joint position on nutrition and athletic performance",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

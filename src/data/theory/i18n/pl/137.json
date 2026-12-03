@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Gdzie dowody są dobre",
+			"text": "Metaanaliza z 2018 r. wykazała, że suplementacja białkiem poprawiła przyrosty siły i masy mięśniowej podczas treningu oporowego. Odżywka białkowa to po prostu wygodne źródło białka, a jedzenie działa tak samo dobrze. Stanowiska ISSN wspierają monohydrat kreatyny i kofeinę dla wydolności, jak opisano w teoriach o kreatynie i kofeinie."
+		},
+		{
+			"title": "Gdzie dowody są słabe",
+			"text": "Wspólne stanowisko Akademii Żywienia i Dietetyki, Dietitians of Canada i ACSM radzi sportowcom zgłaszać się do zarejestrowanego dietetyka po indywidualne porady, także dotyczące suplementów. Spalacze tłuszczu, boostery testosteronu, większość produktów z aminokwasami i wiele wieloskładnikowych mieszanek witaminowych ma niewiele dobrych dowodów dla zdrowych osób, a niektóre zawierają stymulanty."
+		},
+		{
+			"title": "Jakość i bezpieczeństwo",
+			"text": "Suplementy są kontrolowane mniej rygorystycznie niż leki, a produkty mogą zawierać ilości inne niż na etykiecie lub składniki, których na niej nie ma. Jeśli to możliwe, wybieraj produkty badane przez niezależną stronę trzecią. Zapytaj lekarza przed przyjęciem suplementów, jeśli bierzesz leki, masz schorzenie, jesteś w ciąży lub masz mniej niż 18 lat."
+		},
+		{
+			"title": "Przykład",
+			"text": "Student, który ma trudności z osiągnięciem 100 gramów białka, kupuje zwykłą odżywkę serwatkową i dodaje jedną miarkę do owsianki na śniadanie. Pomija spalacz tłuszczu, który obiecuje szybkie efekty."
+		},
+		{
+			"title": "Jak korzystać z TrainUp",
+			"text": "Sekcja Żywność w Sklepie zawiera produkty białkowe. Użyj ich, by uzupełnić luki, porównaj na etykiecie białko na porcję i dodany cukier, a za podstawę zostaw prawdziwe posiłki."
+		}
+	],
+	"sources": [
+		{
+			"label": "Metaanaliza z 2018 r.: suplementacja białka a trening oporowy",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/28698222/"
+		},
+		{
+			"label": "Stanowisko ISSN: białko a ćwiczenia",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Wspólne stanowisko o żywieniu a wydolności sportowej",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

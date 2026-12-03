@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Zuerst die Portionen",
+			"text": "Die FDA rät, zu prüfen, wie viele Portionen eine Packung enthält, denn jede Zahl auf dem Etikett bezieht sich auf eine Portion. Wer zwei Portionen isst, verdoppelt Kalorien und Nährstoffe. Die Portionsgröße ist eine Standardmenge und keine Empfehlung, wie viel du essen sollst."
+		},
+		{
+			"title": "Prozent des Tagesbedarfs",
+			"text": "Der %DV zeigt, wie viel eine Portion zu einem Tagesziel beiträgt. Laut FDA gelten 5% oder weniger als niedrig und 20% oder mehr als hoch. Achte auf einen höheren %DV bei Ballaststoffen, Calcium, Eisen und Kalium und auf einen niedrigeren %DV bei gesättigten Fettsäuren, Natrium und zugesetztem Zucker."
+		},
+		{
+			"title": "Zucker und Zutatenliste",
+			"text": "Zugesetzter Zucker wird getrennt von den Gesamtzuckern aufgeführt, zu denen auch die natürlichen Zucker in Milch und Obst gehören. Die WHO empfiehlt, freie Zucker unter 10% der täglichen Energie zu halten. Zutaten sind nach Gewicht absteigend sortiert, Zucker weit oben auf der Liste sagt dir also schon etwas."
+		},
+		{
+			"title": "Beispiel",
+			"text": "Ein Müsliriegel gibt 150 Kalorien und 8 Gramm zugesetzten Zucker pro Portion an, die Packung enthält aber zwei Riegel. Isst du beide, nimmst du 300 Kalorien und 16 Gramm zugesetzten Zucker auf. Wenn Eiweiß dein Ziel ist, vergleiche das Eiweiß pro Portion verschiedener Marken bei gleicher Portionsgröße."
+		},
+		{
+			"title": "Mit TrainUp",
+			"text": "Wenn du ein verpacktes Lebensmittel auf der Seite Ernährung erfasst, gib die Menge ein, die du tatsächlich gegessen hast, nicht die Portion auf dem Etikett. Der Bereich Lebensmittel im Store listet Eiweiß, Snacks und Getränke auf, die du genauso vergleichen kannst."
+		}
+	],
+	"sources": [
+		{
+			"label": "FDA: So verstehst und nutzt du die Nährwertangaben",
+			"url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label"
+		},
+		{
+			"label": "WHO: gesunde Ernährung",
+			"url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+		}
+	]
+}

@@ -52,29 +52,59 @@ import { ProductImageComponent } from '../../../ui/product-image/product-image.c
 						{{ product.description }}
 					</p>
 
-					<div class="surface-inset flex items-start gap-3 p-3">
-						<span
-							class="material-symbols-outlined text-[22px] text-[var(--c-primary-text)]"
-							aria-hidden="true"
-						>
-							auto_awesome
-						</span>
-						<p class="text-sm leading-6 text-[var(--c-text)]">
-							<span translate>Після покупки у вашому обладнанні з’явиться:</span>
-							<strong
-								class="text-[var(--c-text-strong)]"
-								[translate]="equipmentLabel()"
+					@if (product.nutrition; as facts) {
+						<section class="surface-inset p-3" aria-labelledby="product-nutrition">
+							<h2
+								id="product-nutrition"
+								class="text-sm font-semibold text-[var(--c-text-strong)]"
 							>
-								{{ equipmentLabel() }}
-							</strong>
-							@if (owned()) {
-								<br />
-								<span class="chip chip-success mt-1" translate
-									>Уже є у вашому списку</span
+								<span translate>Поживна цінність</span> · {{ facts.serving }}
+							</h2>
+							<dl class="mt-2 grid grid-cols-4 gap-2 text-center">
+								@for (fact of nutritionFacts(); track fact.label) {
+									<div>
+										<dt
+											class="text-xs text-[var(--c-text-muted)]"
+											[translate]="fact.label"
+										>
+											{{ fact.label }}
+										</dt>
+										<dd
+											class="font-display text-lg text-[var(--c-text-strong)]"
+										>
+											{{ fact.value }}
+										</dd>
+									</div>
+								}
+							</dl>
+						</section>
+					}
+
+					@if (product.equipment) {
+						<div class="surface-inset flex items-start gap-3 p-3">
+							<span
+								class="material-symbols-outlined text-[22px] text-[var(--c-primary-text)]"
+								aria-hidden="true"
+							>
+								auto_awesome
+							</span>
+							<p class="text-sm leading-6 text-[var(--c-text)]">
+								<span translate>Після покупки у вашому обладнанні з’явиться:</span>
+								<strong
+									class="text-[var(--c-text-strong)]"
+									[translate]="equipmentLabel()"
 								>
-							}
-						</p>
-					</div>
+									{{ equipmentLabel() }}
+								</strong>
+								@if (owned()) {
+									<br />
+									<span class="chip chip-success mt-1" translate
+										>Уже є у вашому списку</span
+									>
+								}
+							</p>
+						</div>
+					}
 
 					@if (product.stock > 0) {
 						<button
@@ -116,6 +146,18 @@ export class StoreProductComponent {
 	private readonly _id = inject(ActivatedRoute).snapshot.paramMap.get('id');
 
 	protected readonly product = computed(() => findProduct(this._id) ?? null);
+	protected readonly nutritionFacts = computed(() => {
+		const facts = this.product()?.nutrition;
+
+		return facts
+			? [
+					{ label: 'ккал', value: facts.kcal },
+					{ label: 'Білки, г', value: facts.protein },
+					{ label: 'Вуглеводи, г', value: facts.carbs },
+					{ label: 'Жири, г', value: facts.fat },
+				]
+			: [];
+	});
 	protected readonly inCart = computed(() => this._cart.cart()[this._id ?? ''] ?? 0);
 	protected readonly equipmentLabel = computed(() => {
 		const type = this.product()?.equipment?.type;

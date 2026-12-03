@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "O que sugere a investigação",
+			"text": "A posição oficial da ISSN sobre proteínas indica cerca de 0.25 gramas de proteína de alta qualidade por quilo de peso corporal, ou um valor absoluto de 20–40 gramas, por refeição. Sugere distribuir estas doses aproximadamente a cada 3–4 horas ao longo do dia. Uma revisão de estudos sobre a proteína numa só refeição chega a uma conclusão prática semelhante sobre a distribuição diária, embora o total diário continue a ser o fator mais importante."
+		},
+		{
+			"title": "Porque pode ajudar",
+			"text": "Cada refeição rica em proteína aumenta a construção de proteína muscular durante algumas horas. Várias doses moderadas dão mais destes períodos do que um jantar grande. Muitas pessoas consomem a maior parte da proteína à noite, por isso acrescentar um pouco ao pequeno-almoço costuma ser a mudança mais fácil."
+		},
+		{
+			"title": "Antes de dormir",
+			"text": "A posição oficial da ISSN sobre o momento da ingestão de nutrientes refere que 30–40 gramas de caseína antes de deitar podem aumentar a construção de proteína muscular durante a noite. É opcional. Um copo de leite ou uma taça de iogurte são uma forma simples de o fazer."
+		},
+		{
+			"title": "Exemplo",
+			"text": "Uma pessoa com 80 kg pode procurar 20–30 gramas ao pequeno-almoço, ao almoço e ao jantar, além de um lanche. Três ovos com uma torrada, uma taça de frango com arroz e um jantar de peixe com feijão cobrem a maior parte."
+		},
+		{
+			"title": "Como usar o TrainUp",
+			"text": "O registo de refeições na página de Nutrição mostra a proteína de cada refeição, para que veja se o pequeno-almoço está praticamente vazio. Se estiver, acrescente um pouco de proteína aí antes de introduzir algo novo."
+		}
+	],
+	"sources": [
+		{
+			"label": "Posição oficial da ISSN: proteínas e exercício",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Quanta proteína o corpo consegue usar numa só refeição?",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5828430/"
+		},
+		{
+			"label": "Posição oficial da ISSN: momento da ingestão de nutrientes",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/"
+		}
+	]
+}

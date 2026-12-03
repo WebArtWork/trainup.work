@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Bílkoviny",
+			"text": "Stanovisko ISSN k načasování živin doporučuje po cvičení přibližně 20–40 gramů (0,25–0,40 g/kg) kvalitních bílkovin, přičemž první dávka by měla přijít ihned až zhruba dvě hodiny po tréninku. Pokud jste před tréninkem jedli jídlo bohaté na bílkoviny, je načasování ještě méně důležité. Celkové množství za celý den je pořád nejdůležitější."
+		},
+		{
+			"title": "Sacharidy",
+			"text": "Stejné stanovisko uvádí, že když máte před dalším náročným tréninkem méně než 4 hodiny, je užitečné rychle doplnit sacharidy. U většiny lidí s jedním tréninkem denně stačí běžná jídla k doplnění glykogenu během 24 hodin. Vhodná jsou rýže, brambory, těstoviny, ovoce i chléb."
+		},
+		{
+			"title": "Tekutiny",
+			"text": "Doplňte to, co jste ztratili potem v následujících hodinách, a řiďte se pokyny v teorii o hydrataci. U většiny tréninků stačí voda k jídlu."
+		},
+		{
+			"title": "Příklad",
+			"text": "Po večerním silovém tréninku můžete mít kuře s rýží a zeleninou, nebo vejce s topinkou a ovocem. Pokud nemůžete pár hodin jíst, mezitím vám postačí jogurt s banánem."
+		},
+		{
+			"title": "Jak používat TrainUp",
+			"text": "Zapište si jídlo po tréninku na stránce Výživa, abyste viděli, zda máte na den dostatek bílkovin. Sekce Potraviny v Obchodu nabízí bílkoviny a svačiny, pokud často trénujete mimo domov."
+		}
+	],
+	"sources": [
+		{
+			"label": "Stanovisko ISSN: načasování živin",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/"
+		},
+		{
+			"label": "Stanovisko ISSN: bílkoviny a cvičení",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Společné stanovisko k výživě a sportovnímu výkonu",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

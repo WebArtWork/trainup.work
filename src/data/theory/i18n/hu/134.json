@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "A kézmódszer",
+			"text": "Egy (ujjak nélküli) tenyérnyi főtt hús, hal vagy tofu egy tipikus fehérjeadag. Egy ökölnyi rizs, tészta vagy burgonya egy szénhidrátadag. Két ökölnyi zöldség egy zöldségadag, egy hüvelykujjnyi olaj, mogyoróvaj vagy sajt pedig egy adag. Ezek általános irányelvek, durva útmutatók. A nagyobb embereknek nagyobb a kezük, és általában több ételre van szükségük."
+		},
+		{
+			"title": "Használd a tányért is",
+			"text": "A Harvard Egészséges Tányér ábrája azt javasolja, hogy a tányér felét töltsd meg zöldséggel és gyümölccsel, negyedét teljes kiőrlésű gabonával, negyedét fehérjével. Az arányokat közelítőnek írja le. A kéz és a tányér együtt olyan módszert ad, amely étteremben vagy barátnál is működik."
+		},
+		{
+			"title": "Ellenőrizd a címkével",
+			"text": "A csomagolt ételeken van adagméret, de az FDA megjegyzi, hogy az adag szabványos mennyiség, és nem ajánlás. Néhány gyakran evett ételt egyszer lemérhetsz, hogy lásd, hogyan viszonyulnak a kezedhez. Néhány ellenőrzés után a szemmértéked is javul."
+		},
+		{
+			"title": "Példa",
+			"text": "Vacsorára egy tenyérnyi lazacot, egy ökölnyi rizst és két ökölnyi brokkolit teszel a tányérra, majd hozzáadsz egy hüvelykujjnyi olívaolajat. Ez nagyjából tíz másodperc alatt kiadós és kiegyensúlyozott étkezés."
+		},
+		{
+			"title": "A TrainUp használata",
+			"text": "A kézzel becsült adagokat használd, amikor étkezéseket rögzítesz a Táplálkozás oldalon. Ha egy hétig a számok messze esnek a céltól, állítsd az adagot fél tenyérnyivel vagy fél ökölnyivel, és nézd meg, mit csinál a testsúly trendje."
+		}
+	],
+	"sources": [
+		{
+			"label": "Harvard T.H. Chan Iskola: Egészséges Tányér",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/"
+		},
+		{
+			"label": "FDA: hogyan értsd és használd a tápértékcímkét",
+			"url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label"
+		}
+	]
+}

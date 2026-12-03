@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Träningen kommer först",
+			"text": "Maten stödjer muskeltillväxten, men progressiv styrketräning sätter igång den. ACSM:s ställningstagande från 2026 om styrketräning beskriver hur träning bygger muskler och styrka hos friska vuxna. Utan en utmanande stimulans blir extra mat till kroppsfett."
+		},
+		{
+			"title": "Protein",
+			"text": "ISSN:s ställningstagande föreslår 1,4–2,0 g/kg per dag för personer som tränar. En metaanalys från 2018 fann ingen ytterligare ökning av fettfri massa över cirka 1,6 g/kg per dag. Fördela det på tre eller fyra måltider."
+		},
+		{
+			"title": "Energi",
+			"text": "Att bygga vävnad kräver energi, så personer som är mycket smala eller förbränner mycket har ofta svårt att gå upp i vikt utan att äta mer. Ett litet överskott räcker, och ett stort överskott ger mest fett. Öka maten i små steg, till exempel ett extra mellanmål eller en större portion ris, och följ viktens trend under flera veckor."
+		},
+		{
+			"title": "Exempel",
+			"text": "En person som väger 65 kg och tränar fyra gånger i veckan håller proteinet kring 100–120 gram per dag, lägger till en daglig yoghurt med banan som mellanmål och kontrollerar att kroppsvikten ökar bara lite under en månad."
+		},
+		{
+			"title": "Använda TrainUp",
+			"text": "Använd sidan Kost för att se ditt protein och dina kalorier per måltid, och viktloggen på din Dashboard för att följa trenden. Store-sektionen Mat har proteinprodukter och mellanmål om det är svårt att få in extra mat."
+		}
+	],
+	"sources": [
+		{
+			"label": "ISSN:s ställningstagande: protein och träning",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Metaanalys 2018 om proteintillskott och styrketräning",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/28698222/"
+		},
+		{
+			"label": "ACSM:s ställningstagande 2026",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/41843416/"
+		}
+	]
+}

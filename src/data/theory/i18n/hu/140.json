@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Izom és fehérje",
+			"text": "Egy 2021-es vizsgálat szerint a magas fehérjetartalmú növényi étrend (nagyjából 1,6 g/kg naponta, szójafehérjével) ugyanannyi izomerő- és izomtömeg-növekedést támogatott edzetlen fiatal férfiaknál, mint a fehérjében azonos mennyiségű vegyes étrend. A Harvard Táplálkozási Forrásközpontja szerint a növényi fehérjékből gyakran hiányzik néhány esszenciális aminosav, és a hüvelyesek, diófélék, magvak és teljes kiőrlésű gabonák változatos fogyasztása pótolja ezt. A növényi fehérjés ételek kevésbé fehérjesűrűek, ezért nagyobb adagokra lehet szükség."
+		},
+		{
+			"title": "Figyelendő tápanyagok",
+			"text": "Az NHS szerint a B12-vitamin nem található természetesen gyümölcsökben, zöldségekben és gabonákban, ezért a vegánok nem biztos, hogy elegendőt kapnak. Használj dúsított élelmiszereket vagy étrend-kiegészítőt, és kérdezd meg orvosodat vagy dietetikusodat egy vérvizsgálatról. A babból, diófélékből és aszalt gyümölcsökből származó vas rosszabbul szívódik fel, mint a húsból származó, a vasról szóló elmélet pedig az alacsony és a magas bevitel kockázatait ismerteti. A kalciumot és a D-vitamint is érdemes ellenőrizni."
+		},
+		{
+			"title": "Elegendő mennyiség",
+			"text": "Építs étkezéseket tofura, tempehre, lencsére, babra, szójatejre és borsóra, kiegészítve gabonákkal és diófélékkel. Egyél elég összenergiát, mert a magas rosttartalmú növényi ételek gyorsan jóllakatnak."
+		},
+		{
+			"title": "Példa",
+			"text": "Egy 70 kg-os vegán sportoló napi nagyjából 110 gramm fehérjére törekszik: reggelire tofurántotta, ebédre lencseleves, vacsorára tempeh rizzsel, snackként szójajoghurt. B12-kiegészítőt szed."
+		},
+		{
+			"title": "A TrainUp használata",
+			"text": "A Táplálkozás oldal étkezési naplója étkezésenként mutatja a fehérjédet, a Bolt Élelmiszer része pedig segíthet a hiányok pótlásában. Ha terhes vagy, 18 év alatti vagy, vagy sokat edzel, kérj segítséget dietetikustól."
+		}
+	],
+	"sources": [
+		{
+			"label": "2021-es vizsgálat a növényi és vegyes étrendről ellenállásos edzés mellett",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/33599941/"
+		},
+		{
+			"label": "NHS: B12-vitamin",
+			"url": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-b/"
+		},
+		{
+			"label": "Harvard T.H. Chan Iskola: fehérje",
+			"url": "https://nutritionsource.hsph.harvard.edu/what-should-you-eat/protein/"
+		}
+	]
+}

@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "O que diz a investigação",
+			"text": "A posição oficial da ISSN refere que a cafeína melhora de forma consistente o desempenho no exercício com doses de 3–6 mg/kg de massa corporal. Doses mais baixas, talvez até 2 mg/kg, também podem ajudar. O momento mais comum é cerca de 60 minutos antes do exercício, e a pastilha elástica com cafeína pode atuar mais depressa."
+		},
+		{
+			"title": "Demasiada",
+			"text": "A posição da ISSN diz que doses muito elevadas, como 9 mg/kg, trazem uma taxa elevada de efeitos secundários e não são necessárias para obter o benefício. Tremores, coração acelerado, desconforto gástrico e ansiedade são as queixas habituais. A cafeína afeta as pessoas de forma diferente, em parte por causa da genética, por isso comece com uma dose baixa e veja como reage."
+		},
+		{
+			"title": "Sono",
+			"text": "A cafeína permanece no corpo durante horas, por isso uma dose ao fim do dia pode perturbar o sono, o que prejudica a recuperação. Se treina ao fim do dia, considere não a tomar ou tomar uma quantidade pequena. Consulte primeiro o médico se estiver grávida, tiver uma doença cardíaca, tensão arterial alta ou ansiedade."
+		},
+		{
+			"title": "Exemplo",
+			"text": "Uma pessoa com 70 kg obteria cerca de 210–420 mg no intervalo de 3–6 mg/kg, o que equivale a uma ou duas chávenas grandes de café. Experimente primeiro 2 mg/kg (cerca de 140 mg) e registe como correram a sessão e o sono."
+		},
+		{
+			"title": "Como usar o TrainUp",
+			"text": "A página de Nutrição tem um registo de água e a secção Alimentação da Loja inclui bebidas. Verifique o teor de cafeína no rótulo, já que as bebidas energéticas e os produtos pré-treino variam muito."
+		}
+	],
+	"sources": [
+		{
+			"label": "Posição oficial da ISSN: cafeína e desempenho no exercício",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7777221/"
+		},
+		{
+			"label": "Posição conjunta sobre nutrição e desempenho desportivo",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

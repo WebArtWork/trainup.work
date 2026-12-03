@@ -14,10 +14,10 @@ import { StateMessageComponent } from '../../../ui/state-message/state-message.c
 		>
 			<a
 				class="btn btn-primary btn-lg"
-				routerLink="/today"
+				routerLink="/workout"
 				translate
 			>
-				Перейти на «Сьогодні»
+				До тренувань
 			</a>
 		</app-state-message>
 	`,

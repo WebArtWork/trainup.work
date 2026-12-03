@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Do czego służy",
+			"text": "Jedzenie przed ćwiczeniami uzupełnia energię i może łagodzić głód w trakcie sesji. Stanowisko ISSN o timingu składników odżywczych zauważa, że wielkość i pora posiłku przed wysiłkiem mogą zmienić, ile jesz potem. Trening na czczo jest możliwy przy lekkich, krótkich sesjach, ale ciężkie lub długie zwykle lepiej wychodzą z jedzeniem."
+		},
+		{
+			"title": "Timing",
+			"text": "Częste praktyczne wskazanie to pełny posiłek około 2–4 godzin przed treningiem i mała przekąska na godzinę przed. Żołądki są różne, więc traktuj to jako punkt wyjścia. Produkty bogate w tłuszcz i błonnik trawią się wolno i mogą przeszkadzać, jeśli zjesz je tuż przed mocnym wysiłkiem."
+		},
+		{
+			"title": "Co jeść",
+			"text": "Wybieraj głównie węglowodany z niewielką ilością białka, na przykład płatki owsiane z mlekiem, tost z jajkiem, jogurt z owocami lub banana z garścią orzechów. Trzymaj się znanych produktów. Wspólne stanowisko Akademii Żywienia i Dietetyki, Dietitians of Canada i ACSM podkreśla, by ćwiczyć strategie żywieniowe na treningach, żeby nie zaskoczyły Cię przy większym wyzwaniu."
+		},
+		{
+			"title": "Przykład",
+			"text": "Jeśli trenujesz po pracy o 18:00, zjedz obiad około 13:00, a banana z jogurtem około 17:00. Jeśli trenujesz o 7:00 rano i nie możesz wiele zjeść, wystarczy banan i szklanka mleka."
+		},
+		{
+			"title": "Jak korzystać z TrainUp",
+			"text": "Wskazówki na dni treningowe na stronie Odżywianie mogą przypominać, byś coś zjadł przed ćwiczeniami. Zapisz przekąskę i potem zanotuj, jak się czułeś/czułaś, żebyś poznał/poznała, co u Ciebie działa."
+		}
+	],
+	"sources": [
+		{
+			"label": "Stanowisko ISSN: timing składników odżywczych",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/"
+		},
+		{
+			"label": "Wspólne stanowisko o żywieniu a wydolności sportowej",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

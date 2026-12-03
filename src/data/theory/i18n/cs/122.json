@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Čísla",
+			"text": "Minimum pro dospělé je obecně 0,8 gramu na kilogram denně, což pokryje základní potřeby většiny lidí vedoucích sedavý život. Stanovisko ISSN k bílkovinám a cvičení doporučuje 1,4–2,0 g/kg denně pro většinu lidí, kteří cvičí. Metaanalýza studií silového tréninku z roku 2018 zjistila, že přírůstek tuk prosté hmoty už dál nerostl nad přibližně 1,6 g/kg denně."
+		},
+		{
+			"title": "Jak spočítat svůj rozsah",
+			"text": "Vynásobte svou hmotnost v kilogramech číslem 1,4 a číslem 2,0. Oba výsledky udávají váš rozsah v gramech denně. Nemusíte trefit přesné číslo. Stačí, když jste v rozsahu většinu dnů."
+		},
+		{
+			"title": "Příklad",
+			"text": "Člověk, který váží 70 kg, má rozsah zhruba 98–140 gramů denně. To může být 25–35 gramů u každého ze tří jídel plus proteinová svačina. Vejce, mléčné výrobky, ryby, drůbež, tofu, fazole a čočka se všechny počítají."
+		},
+		{
+			"title": "Kdo by se měl nejdřív poradit",
+			"text": "Lidé s onemocněním ledvin nebo ti, kterým bylo doporučeno omezit bílkoviny, by se před zvýšením příjmu měli poradit s lékařem. Také dospívající, těhotné ženy a starší lidé by se o svých potřebách měli poradit s lékařem nebo nutričním terapeutem."
+		},
+		{
+			"title": "Jak používat TrainUp",
+			"text": "Stránka Výživa obsahuje cíl pro bílkoviny a každé zaznamenané jídlo přidává k vašemu dennímu součtu. Sekce Potraviny v Obchodu může pomoci, pokud je pro vás těžké dosáhnout svého rozsahu běžnými potravinami. Jak se bílkoviny hodí do většího obrazu, najdete v teorii o základech výživy."
+		}
+	],
+	"sources": [
+		{
+			"label": "Stanovisko ISSN: bílkoviny a cvičení",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Metaanalýza z roku 2018: suplementace bílkovin a silový trénink",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/28698222/"
+		},
+		{
+			"label": "Harvardská škola T. H. Chan: bílkoviny",
+			"url": "https://nutritionsource.hsph.harvard.edu/what-should-you-eat/protein/"
+		}
+	]
+}

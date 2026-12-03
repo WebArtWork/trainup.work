@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Mărimea deficitului",
+			"text": "Poziția ISSN privind dietele și compoziția corporală spune că, cu cât ai mai multă grăsime corporală, cu atât poți reduce caloriile mai agresiv, iar pierderea mai lentă ajută la menținerea masei slabe la persoanele mai slabe. O reducere moderată, cu scădere treptată a greutății pe parcursul săptămânilor, este un punct de plecare rezonabil. Aporturile foarte mici fac antrenamentul mai greu și recuperarea mai lentă."
+		},
+		{
+			"title": "Proteinele și antrenamentul de forță",
+			"text": "Un aport mai mare de proteine ajută la menținerea mușchilor când mănânci mai puțin. Standardul ISSN privind dietele notează că persoanele slabe, antrenate cu rezistență, aflate în deficit caloric, pot avea nevoie de mai multe proteine decât de obicei, până la 2,3–3,1 g pe kilogram de masă fără grăsime. Majoritatea oamenilor se descurcă bine cu intervalul 1,4–2,0 g/kg din teoriile despre proteine. Continuă să ridici greutăți, pentru că stimulul antrenamentului îi spune corpului să păstreze mușchiul."
+		},
+		{
+			"title": "Modelul pe care îl alegi",
+			"text": "Nutrition Source de la Harvard notează că studiile pe termen lung nu au arătat constant că o dietă ar fi mai bună decât altele pentru pierderea în greutate. Alege o abordare cu multe legume, proteine și alimente pe care le placi, pentru că cea pe care o poți păstra este cea care funcționează."
+		},
+		{
+			"title": "Exemplu",
+			"text": "O persoană care se antrenează de trei ori pe săptămână reduce gustările și porțiile mari de seară, păstrează proteinele la fiecare masă și continuă să ridice greutăți. În următoarele 8 săptămâni, tendința cântarului scade încet, în timp ce forța ei rămâne constantă."
+		},
+		{
+			"title": "Folosirea TrainUp",
+			"text": "Pagina Nutrition oferă un obiectiv zilnic din profilul tău, iar jurnalul greutății din Dashboard arată tendința. Dacă energia, somnul sau starea ta scad, mănâncă mai mult. Renunță la diete și cere sfatul unui medic sau dietetician dacă ești gravidă, ai sub 18 ani, ai o afecțiune medicală sau ai avut o tulburare alimentară."
+		}
+	],
+	"sources": [
+		{
+			"label": "Poziția ISSN: dietele și compoziția corporală",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5470183/"
+		},
+		{
+			"label": "Poziția ISSN: proteine și exercițiu",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Școala T.H. Chan de la Harvard: greutate sănătoasă",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/"
+		}
+	]
+}

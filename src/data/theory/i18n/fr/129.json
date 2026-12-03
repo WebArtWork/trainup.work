@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Protéines",
+			"text": "La position de l’ISSN sur le timing des nutriments suggère environ 20–40 grammes (0.25–0.40 g/kg) de protéines de haute qualité après l’effort, la première dose ayant lieu entre tout de suite et environ deux heures après la séance. Si vous avez mangé un repas riche en protéines avant l’entraînement, le timing compte encore moins. Le total de la journée reste le facteur le plus important."
+		},
+		{
+			"title": "Glucides",
+			"text": "La même position indique que, lorsque vous avez moins de 4 heures avant la prochaine séance intense, une recharge rapide en glucides est utile. Pour la plupart des personnes qui font une séance par jour, des repas normaux suffisent pour reconstituer le glycogène sur 24 heures. Le riz, les pommes de terre, les pâtes, les fruits et le pain conviennent tous."
+		},
+		{
+			"title": "Liquides",
+			"text": "Remplacez ce que vous avez perdu en sueur dans les heures qui suivent, en suivant les recommandations de la théorie sur l’hydratation. De l’eau avec un repas suffit pour la plupart des séances."
+		},
+		{
+			"title": "Exemple",
+			"text": "Après une séance de musculation en soirée, vous pouvez manger du poulet, du riz et des légumes, ou des œufs et du pain grillé avec des fruits. Si vous ne pouvez pas manger pendant quelques heures, un yaourt et une banane feront l’affaire en attendant."
+		},
+		{
+			"title": "Utiliser TrainUp",
+			"text": "Notez votre repas après l’entraînement sur la page Nutrition pour voir si vos protéines de la journée sont en bonne voie. La section Alimentation de la boutique propose des protéines et des collations si vous vous entraînez souvent loin de chez vous."
+		}
+	],
+	"sources": [
+		{
+			"label": "Position de l’ISSN : timing des nutriments",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/"
+		},
+		{
+			"label": "Position de l’ISSN : protéines et exercice",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Position commune sur la nutrition et la performance sportive",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

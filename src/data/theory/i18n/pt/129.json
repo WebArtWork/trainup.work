@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Proteína",
+			"text": "A posição oficial da ISSN sobre o momento da ingestão de nutrientes sugere cerca de 20–40 gramas (0.25–0.40 g/kg) de proteína de alta qualidade após o exercício, com a primeira dose entre logo a seguir e cerca de duas horas depois da sessão. Se comeu uma refeição rica em proteína antes do treino, o momento importa ainda menos. O total do dia continua a contar mais."
+		},
+		{
+			"title": "Hidratos de carbono",
+			"text": "A mesma posição refere que, quando tem menos de 4 horas até à sessão exigente seguinte, é útil uma reposição mais rápida de hidratos de carbono. Para a maioria das pessoas com uma sessão por dia, refeições normais chegam para repor o glicogénio em 24 horas. Arroz, batatas, massa, fruta e pão servem."
+		},
+		{
+			"title": "Líquidos",
+			"text": "Reponha o que perdeu em suor nas horas seguintes, seguindo as orientações da teoria sobre hidratação. Água com a refeição basta para a maioria das sessões."
+		},
+		{
+			"title": "Exemplo",
+			"text": "Depois de uma sessão de força ao fim da tarde, pode comer frango, arroz e legumes, ou ovos com torrada e fruta. Se não conseguir comer durante algumas horas, um iogurte e uma banana servem entretanto."
+		},
+		{
+			"title": "Como usar o TrainUp",
+			"text": "Registe a refeição pós-treino na página de Nutrição para ver se a proteína do dia está em dia. A secção Alimentação da Loja tem opções de proteína e lanches se costuma treinar fora de casa."
+		}
+	],
+	"sources": [
+		{
+			"label": "Posição oficial da ISSN: momento da ingestão de nutrientes",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/"
+		},
+		{
+			"label": "Posição oficial da ISSN: proteínas e exercício",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Posição conjunta sobre nutrição e desempenho desportivo",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

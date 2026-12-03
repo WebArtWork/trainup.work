@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Why they matter",
+			"text": "Fiber supports digestion, helps regulate hunger and blood sugar and may lower the risk of heart disease and diabetes. Harvard’s Nutrition Source gives 25–35 grams per day as the target for adults and notes that most Americans eat about 15. Fruit and vegetables also provide potassium, vitamin C and many other nutrients."
+		},
+		{
+			"title": "How much",
+			"text": "The WHO recommends at least 400 grams of fruit and vegetables a day. It also recommends at least 25 grams of naturally occurring fiber. Whole grains, beans, lentils, nuts and seeds add fiber on top of fruit and vegetables."
+		},
+		{
+			"title": "Raising intake",
+			"text": "Add fiber gradually over a few weeks and drink enough fluids. A sudden jump can cause bloating and cramps. Before a hard workout, a large high-fiber meal can feel uncomfortable, so eat it later in the day if you notice that."
+		},
+		{
+			"title": "Example",
+			"text": "Adding a handful of berries to your breakfast, a side salad at lunch and beans at dinner puts you close to your target without a big change in routine."
+		},
+		{
+			"title": "Using TrainUp",
+			"text": "The meal log on the Nutrition page shows whether vegetables and fruit appear in most of your meals. The Store’s Food section covers protein, snacks and drinks, so fresh produce comes from your regular shopping."
+		}
+	],
+	"sources": [
+		{
+			"label": "WHO: healthy diet",
+			"url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+		},
+		{
+			"label": "Harvard T.H. Chan School: fiber",
+			"url": "https://nutritionsource.hsph.harvard.edu/carbohydrates/fiber/"
+		},
+		{
+			"label": "CDC: eat nutrient-dense foods",
+			"url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html"
+		}
+	]
+}

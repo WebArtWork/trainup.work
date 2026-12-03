@@ -34,7 +34,8 @@
 		"safety": "Bezpečnost a omezení",
 		"groups": "Specifické skupiny",
 		"progress": "Sledování pokroku",
-		"myths": "Mýty"
+		"myths": "Mýty",
+		"nutrition": "Výživa"
 	},
 	"theories": {
 		"1": {
@@ -516,6 +517,98 @@
 		"120": {
 			"title": "Mýtus: bez bolesti žádný pokrok",
 			"short": "Úsilí a postupně náročnější trénink budují kondici, ale ke zlepšení nepotřebujete bolest ani silnou svalovou bolest. Usilujte o výzvu, kterou dokážete ovládat, dobrou techniku a regeneraci a neměřte úspěch tím, kolik trpíte."
+		},
+		"121": {
+			"title": "Energetická bilance a kalorie",
+			"short": "Kalorie je energie obsažená v jídle a váš dlouhodobý trend hmotnosti ukazuje, jak se váš příjem porovnává s tím, co tělo spotřebuje. Když jíte víc, než spotřebujete, váha obvykle roste, když jíte méně, obvykle klesá. Na chuť k jídlu a výsledky ale působí také kvalita stravy, spánek a stres."
+		},
+		"122": {
+			"title": "Kolik bílkovin potřebují aktivní lidé",
+			"short": "Většina zdravých lidí, kteří pravidelně cvičí, si dobře vede s přibližně 1,4–2,0 gramy bílkovin na kilogram tělesné hmotnosti denně. Nad zhruba 1,6 g/kg přidává většině lidí jen málo svalové hmoty, takže víc není automaticky lepší."
+		},
+		"123": {
+			"title": "Rozložení bílkovin během dne",
+			"short": "Nejdůležitější je celkové množství bílkovin za den. Pokud můžete, rozdělte je do tří nebo čtyř jídel po přibližně 20–40 gramech a dáte svalům pravidelný stavební materiál. Jde o rozumný zvyk, ne o přísné pravidlo."
+		},
+		"124": {
+			"title": "Sacharidy jako palivo pro trénink",
+			"short": "Sacharidy se ukládají ve svalech a játrech jako glykogen a jsou hlavním palivem pro intenzivní a dlouhé výkony. Většina lidí, kteří trénují několikrát týdně, potřebuje střední množství a potřeby rostou s objemem tréninku."
+		},
+		"125": {
+			"title": "Tuky ve stravě",
+			"short": "Tuky dodávají esenciální mastné kyseliny, pomáhají vstřebávat některé vitaminy a udržují jídlo sytící. Na typu tuku záleží víc než na nálepce s nízkým obsahem tuku."
+		},
+		"126": {
+			"title": "Vláknina, zelenina a ovoce",
+			"short": "Zelenina, ovoce a další rostlinné potraviny dodávají vlákninu, vitaminy a minerály, které podporují zdraví a regeneraci. Světová zdravotnická organizace doporučuje alespoň 400 gramů ovoce a zeleniny a alespoň 25 gramů vlákniny denně."
+		},
+		"127": {
+			"title": "Klíčové mikroživiny pro aktivní lidi",
+			"short": "Železo, vitamin D a vápník jsou mikroživiny, na které se aktivní lidé nejčastěji ptají. Vyvážená strava pokryje většinu potřeb a krevní test ukáže, zda jste na tom opravdu špatně."
+		},
+		"128": {
+			"title": "Jídlo před tréninkem",
+			"short": "Jídlo nebo svačina se sacharidy a trochou bílkovin před tréninkem vám pomůže začít s dostatkem energie. Vybírejte potraviny, které se vám dobře vstřebávají, a vyzkoušejte je na běžných tréninkových dnech, nikdy ne poprvé v náročný den."
+		},
+		"129": {
+			"title": "Jídlo po tréninku",
+			"short": "Po tréninku pomáhá jídlo s bílkovinami a sacharidy svalům se obnovit a doplnit zásoby energie. Spěch vypít šejk během několika minut je méně důležitý než to, abyste se dobře najedli během několika následujících hodin."
+		},
+		"130": {
+			"title": "Jíst na hubnutí při tréninku",
+			"short": "Abyste zhubli, musíte jíst o něco méně, než spotřebujete. Pokud udržíte vysoký příjem bílkovin a budete pokračovat v silovém tréninku, pomůže vám to udržet svalovou hmotu. Malý a stálý deficit se snáze dodržuje a méně ohrožuje trénink než drastická dieta."
+		},
+		"131": {
+			"title": "Jíst na budování svalů",
+			"short": "Svaly rostou, když je tréninkem těžce zatěžujete, jíte dost bílkovin a přijímáte dostatek celkové energie na podporu nové tkáně. Cílem je přibližně 1,4–2,0 g/kg bílkovin, pravidelná jídla a malý kalorický přebytek. Buďte trpěliví."
+		},
+		"132": {
+			"title": "Plánování a příprava jídel na týden",
+			"short": "Trochu plánování výrazně usnadní, abyste v nabitých dnech snědli dost bílkovin a zeleniny. Připravte si pár základních věcí najednou, bezpečně je uskladněte a během týdne je kombinujte."
+		},
+		"133": {
+			"title": "Čtení údajů na etiketě",
+			"short": "Etiketa vám říká, co je v jedné porci, a porce je často menší, než kolik ve skutečnosti sníte. Nejdřív zkontrolujte velikost porce, pak kalorie, bílkoviny, vlákninu a přidané cukry."
+		},
+		"134": {
+			"title": "Odhad porcí bez váhy",
+			"short": "Ruka je vždy s vámi a roste s vaším tělem, takže je praktickým hrubým měřítkem porcí. Dlaň bílkovin, pěst sacharidů a palec tuku dají rychlý odhad, když jídlo nemůžete zvážit."
+		},
+		"135": {
+			"title": "Kreatin",
+			"short": "Kreatin monohydrát patří mezi nejvíce studované sportovní doplňky a může zlepšit schopnost zvládat intenzivní cvičení a přírůstek štíhlé hmoty u zdravých dospělých. Obvyklá denní dávka je 3–5 gramů, a lidé s onemocněním ledvin by se nejdřív měli poradit s lékařem."
+		},
+		"136": {
+			"title": "Kofein a výkon",
+			"short": "Kofein může zlepšit vytrvalost, sílu a bdělost při dávkách přibližně 3–6 mg na kilogram tělesné hmotnosti, užitých zhruba hodinu před cvičením. Vyšší dávky přinášejí spíš vedlejší účinky než užitek, a kofein pozdě odpoledne může stát spánek."
+		},
+		"137": {
+			"title": "Doplňky stravy: co má smysl a co ne",
+			"short": "Nejdřív přijde jídlo a jen několik doplňků má dobré důkazy: proteinový prášek pro pohodlí a kreatin a kofein pro výkon. Většina ostatních produktů není prokázaná a kvalita se mezi značkami liší."
+		},
+		"138": {
+			"title": "Sportovní nápoje a elektrolyty",
+			"short": "Sportovní nápoje dodávají tekutiny, sacharidy a sodík, což může pomoci během dlouhých nebo horkých tréninků. Pro běžný trénink do hodiny obvykle stačí voda."
+		},
+		"139": {
+			"title": "Alkohol a trénink",
+			"short": "Alkohol může zpomalit regeneraci svalů po cvičení a Centra pro kontrolu a prevenci nemocí (CDC) uvádějí, že i středně velké pití nese zdravotní rizika ve srovnání s abstinencí. Pokud pijete, pijte málo a nepijte bezprostředně po tréninku."
+		},
+		"140": {
+			"title": "Rostlinná strava pro aktivní lidi",
+			"short": "Dobře naplánovaná rostlinná strava může podpořit trénink a nárůst svalové hmoty. Jezte různé zdroje bílkovin, dostatek jídla celkem a spolehlivý zdroj vitaminu B12."
+		},
+		"141": {
+			"title": "Oblíbené dietní režimy",
+			"short": "Středomořská, přerušovaná a nízkosacharidová dieta může některým lidem fungovat, a žádný jediný režim není nejlepší pro každého. Nejdůležitější je, že vám dodá dost bílkovin a energie pro trénink a že ho dokážete dlouhodobě dodržovat."
+		},
+		"142": {
+			"title": "Mýtus: jídlo pozdě večer přibírat nutí",
+			"short": "Samotné hodiny neproměňují jídlo v tuk. Na to, co jíte během celého dne, záleží nejvíc, i když velká pozdní jídla mohou u některých lidí přidat kalorie a narušit spánek."
+		},
+		"143": {
+			"title": "Příliš málo jídla a nízká energetická dostupnost",
+			"short": "Pokud jíte příliš málo vzhledem k množství tréninku, může vašemu tělu dojít energie na základní funkce. Tomu se říká nízká energetická dostupnost a může vést k syndromu REDs (relativní energetický deficit ve sportu). Přetrvávající varovné signály si zaslouží návštěvu lékaře."
 		}
 	}
 }

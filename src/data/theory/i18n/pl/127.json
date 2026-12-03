@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Żelazo",
+			"text": "Żelazo przenosi tlen we krwi. Brytyjska służba zdrowia NHS podaje 8,7 mg dziennie dla mężczyzn i 14,8 mg dla kobiet w wieku 19–49 lat, pochodzące głównie z czerwonego mięsa, fasoli, orzechów, suszonych owoców i produktów zbożowych wzbogacanych. Obfite miesiączki zwiększają ryzyko niedoboru żelaza. Dawki powyżej 20 mg mogą powodować zaparcia, nudności i bóle brzucha, więc suplementy żelaza przyjmuj dopiero wtedy, gdy lekarz potwierdzi, że ich potrzebujesz."
+		},
+		{
+			"title": "Witamina D",
+			"text": "Witamina D wspiera kości i mięśnie. NHS zaleca 10 mikrogramów dziennie i sugeruje suplement od około października do początku marca, kiedy słońce w Wielkiej Brytanii jest zbyt słabe, by organizm ją wytworzył. Pewien wkład mają tłuste ryby, żółtka i produkty wzbogacane. NHS ostrzega przed przyjmowaniem więcej niż 100 mikrogramów (4000 IU) dziennie. Twoje własne potrzeby zależą od tego, gdzie mieszkasz i ile słońca dostajesz."
+		},
+		{
+			"title": "Wapń",
+			"text": "Wapń buduje kości i pomaga mięśniom się kurczyć. NHS mówi, że dorośli w wieku 19–64 lat potrzebują 700 mg dziennie, co zróżnicowana dieta zwykle zapewnia z nabiału, wzbogacanych napojów roślinnych, zielonych warzyw liściastych i ryb jedzonych z ościami. Spożycie powyżej 1500 mg dziennie może powodować bóle brzucha i biegunkę."
+		},
+		{
+			"title": "Przykład",
+			"text": "Biegacz wegetarianin, który przez wiele tygodni czuje się wyjątkowo zmęczony, może poprosić lekarza o badanie krwi obejmujące zapasy żelaza. To bezpieczniejsze niż zaczynanie wysokiej dawki suplementu bez wiedzy o własnym stanie."
+		},
+		{
+			"title": "Jak korzystać z TrainUp",
+			"text": "Strona Odżywianie śledzi kalorie i makroskładniki, ale nie śledzi witamin ani minerałów. Jeśli stosujesz ograniczoną dietę, masz obfite miesiączki lub przez tygodnie czujesz zmęczenie, zapytaj lekarza lub dietetyka."
+		}
+	],
+	"sources": [
+		{
+			"label": "NHS: żelazo",
+			"url": "https://www.nhs.uk/conditions/vitamins-and-minerals/iron/"
+		},
+		{
+			"label": "NHS: witamina D",
+			"url": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/"
+		},
+		{
+			"label": "NHS: wapń",
+			"url": "https://www.nhs.uk/conditions/vitamins-and-minerals/calcium/"
+		}
+	]
+}

@@ -20,6 +20,12 @@ import { WorkoutSessionService } from '../../../feature/workout-session/workout-
 import { OptionPillComponent } from '../../../ui/option-pill/option-pill.component';
 import { ExerciseImageComponent } from '../../../ui/exercise-image/exercise-image.component';
 import { StateMessageComponent } from '../../../ui/state-message/state-message.component';
+import {
+	changeWeight,
+	lastWeights,
+	MAX_SET_WEIGHT_KG,
+	usesExternalLoad,
+} from '../../../feature/workout-session/exercise-load.util';
 
 type Phase = 'loading' | 'error' | 'missing' | 'run' | 'summary' | 'saved' | 'done-before';
 
@@ -29,6 +35,8 @@ interface RunSet {
 	status: RunSetStatus;
 	reps: number | null;
 	durationSeconds: number | null;
+	/** Only for exercises with external load; drafts from older versions lack it. */
+	weightKg?: number | null;
 }
 
 interface RunDraft {
@@ -109,6 +117,8 @@ export class WorkoutRunComponent {
 		return planned ? (this._catalog.byId().get(planned.exerciseId) ?? null) : null;
 	});
 	protected readonly currentSets = computed(() => this.sets()[this.current()] ?? []);
+	/** The current exercise is done with dumbbells, a kettlebell, a barbell or a machine. */
+	protected readonly weighted = computed(() => usesExternalLoad(this.exercise()));
 	protected readonly isLast = computed(
 		() => this.current() === (this.day()?.exercises.length ?? 0) - 1,
 	);
@@ -174,6 +184,27 @@ export class WorkoutRunComponent {
 
 	protected adjustReps(setIndex: number, delta: number) {
 		this._patchSet(setIndex, (set) => ({ ...set, reps: Math.max(0, (set.reps ?? 0) + delta) }));
+	}
+
+	/** Changes one set's weight; later sets still to do follow it, as people usually keep the weight. */
+	protected adjustWeight(setIndex: number, direction: 1 | -1) {
+		this.setWeight(setIndex, changeWeight(this.exercise(), this.currentSets()[setIndex]?.weightKg ?? null, direction));
+	}
+
+	protected setWeight(setIndex: number, value: number | string | null) {
+		const kg = value === null || value === '' ? null : Number(value);
+		const weightKg =
+			kg === null || !Number.isFinite(kg) ? null : Math.min(Math.max(Math.round(kg * 10) / 10, 0), MAX_SET_WEIGHT_KG);
+
+		this.sets.update((all) =>
+			all.map((sets, exercise) =>
+				exercise !== this.current()
+					? sets
+					: sets.map((set, i) =>
+							i === setIndex || (i > setIndex && set.status === 'pending') ? { ...set, weightKg } : set,
+						),
+			),
+		);
 	}
 
 	protected completeSet(setIndex: number) {
@@ -282,6 +313,10 @@ export class WorkoutRunComponent {
 		this.saveError.set(false);
 
 		try {
+			const weighted = day.exercises.map((planned) =>
+				usesExternalLoad(this._catalog.byId().get(planned.exerciseId)),
+			);
+
 			await this._sessionService.save({
 				planId: this._planId,
 				dayIndex: day.index,
@@ -297,6 +332,7 @@ export class WorkoutRunComponent {
 							status: set.status === 'done' ? 'done' : 'skipped',
 							reps: set.status === 'done' ? set.reps : null,
 							durationSeconds: set.status === 'done' ? set.durationSeconds : null,
+							...(weighted[i] ? { weightKg: set.status === 'done' ? (set.weightKg ?? null) : null } : {}),
 						}),
 					),
 				})),
@@ -357,14 +393,23 @@ export class WorkoutRunComponent {
 				this.painExerciseIds.set(draft.painExerciseIds ?? []);
 				this.notes.set(draft.notes ?? '');
 			} else {
+				// Weighted exercises start from the weights used last time.
+				await this._sessionService.loadHistory().catch((error: unknown) => console.error(error));
+				const history = this._sessionService.history();
+
 				this.sets.set(
-					day.exercises.map((planned) =>
-						Array.from({ length: planned.sets }, () => ({
+					day.exercises.map((planned) => {
+						const previous = usesExternalLoad(this._catalog.byId().get(planned.exerciseId))
+							? lastWeights(history, planned.exerciseId)
+							: null;
+
+						return Array.from({ length: planned.sets }, (_, set) => ({
 							status: 'pending' as const,
 							reps: planned.repsMax,
 							durationSeconds: null,
-						})),
-					),
+							weightKg: previous ? (previous[set] ?? [...previous].reverse().find((kg) => kg !== null) ?? null) : null,
+						}));
+					}),
 				);
 			}
 

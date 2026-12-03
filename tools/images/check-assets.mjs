@@ -50,6 +50,8 @@ const covers = new Set([
 for (const page of pages) covers.add(`/seo/${page}.jpg`);
 for (const url of covers) checkImage(url, [1200, 630]);
 for (const product of products) {
+	// Products without a photo yet (image: null) show their icon instead.
+	if (product.image === null) continue;
 	assert.equal(product.image, `/products/${product.id}.jpg`);
 	checkImage(product.image, [1200, 900]);
 }

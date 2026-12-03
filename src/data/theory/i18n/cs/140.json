@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Svaly a bílkoviny",
+			"text": "Studie z roku 2021 zjistila, že vysoce proteinová rostlinná strava (asi 1,6 g/kg denně, se sójovými bílkovinami) podporovala přírůstky svalové síly a hmoty stejně dobře jako smíšená strava se stejným množstvím bílkovin u netrénovaných mladých mužů. Zdroj Harvardu o výživě uvádí, že rostlinné bílkoviny často samy o sobě postrádají některé esenciální aminokyseliny, a že pestrá strava z luštěnin, ořechů, semínek a celých obilovin tuto mezeru pokryje. Rostlinné zdroje bílkovin bývají méně bohaté na bílkoviny, takže můžete potřebovat větší porce."
+		},
+		{
+			"title": "Živiny, na které si dát pozor",
+			"text": "NHS uvádí, že vitamin B12 se přirozeně nenachází v ovoci, zelenině ani obilovinách, takže vegani ho nemusí dostat dost. Použijte obohacené potraviny nebo doplněk a zeptejte se lékaře nebo nutričního terapeuta na krevní test. Železo z fazolí, ořechů a sušeného ovoce se vstřebává hůř než železo z masa a teorie o železe popisuje rizika nízkého i vysokého příjmu. Zkontrolujte také vápník a vitamin D."
+		},
+		{
+			"title": "Jak se dostatečně najíst",
+			"text": "Jídla stavte na tofu, tempehu, čočce, fazolích, sójovém mléce a hrášku, doplněných o obiloviny a ořechy. Jezte dostatek jídla celkem, protože rostlinné potraviny bohaté na vlákninu zasytí rychle."
+		},
+		{
+			"title": "Příklad",
+			"text": "Veganský cvičenec, který váží 70 kg, usiluje o zhruba 110 gramů bílkovin denně: k snídani tofu míchaná s vejci, na oběd čočková polévka, na večeři tempeh s rýží a jako svačinu sójový jogurt. Užívá doplněk vitaminu B12."
+		},
+		{
+			"title": "Jak používat TrainUp",
+			"text": "Záznam jídel na stránce Výživa ukazuje vaše bílkoviny podle jídel a sekce Potraviny v Obchodu vám může pomoci doplnit mezery. Pokud jste těhotné, mladší 18 let nebo intenzivně trénujete, požádejte o pomoc nutričního terapeuta."
+		}
+	],
+	"sources": [
+		{
+			"label": "Studie z roku 2021: rostlinná a smíšená strava a silový trénink",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/33599941/"
+		},
+		{
+			"label": "NHS: vitamin B12",
+			"url": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-b/"
+		},
+		{
+			"label": "Harvardská škola T. H. Chan: bílkoviny",
+			"url": "https://nutritionsource.hsph.harvard.edu/what-should-you-eat/protein/"
+		}
+	]
+}

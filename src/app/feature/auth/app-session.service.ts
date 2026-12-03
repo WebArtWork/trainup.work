@@ -4,7 +4,6 @@ import { AccountService } from '../account/account.service';
 import { ExerciseFlagService } from '../exercise-flag/exercise-flag.service';
 import { PlanService } from '../plan/plan.service';
 import { ReminderService } from '../reminder/reminder.service';
-import { TodoService } from '../todo/todo.service';
 import { WorkoutSessionService } from '../workout-session/workout-session.service';
 import { APP_PATHS } from './auth.guard';
 import { AuthService } from './auth.service';
@@ -17,7 +16,6 @@ export class AppSessionService {
 	private readonly _planService = inject(PlanService);
 	private readonly _sessionService = inject(WorkoutSessionService);
 	private readonly _flags = inject(ExerciseFlagService);
-	private readonly _todoService = inject(TodoService);
 	private readonly _reminderService = inject(ReminderService);
 	private readonly _router = inject(Router);
 
@@ -32,7 +30,6 @@ export class AppSessionService {
 		this._planService.reset();
 		this._sessionService.reset();
 		this._flags.reset();
-		this._todoService.reset();
 		this._reminderService.reset();
 		await this._router.navigateByUrl(APP_PATHS.signIn);
 	}

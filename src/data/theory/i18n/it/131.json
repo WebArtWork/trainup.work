@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Prima l’allenamento",
+			"text": "Il cibo sostiene la crescita muscolare, ma è l’allenamento di resistenza progressivo a innescarla. La posizione ACSM del 2026 sull’allenamento di resistenza descrive come l’allenamento costruisce muscolo e forza negli adulti sani. Senza uno stimolo impegnativo, il cibo in più si trasforma in grasso corporeo."
+		},
+		{
+			"title": "Proteine",
+			"text": "La posizione ISSN suggerisce 1.4–2.0 g/kg al giorno per chi fa esercizio. Una meta-analisi del 2018 non ha rilevato ulteriori guadagni di massa magra oltre circa 1.6 g/kg al giorno. Distribuiscile su tre o quattro pasti."
+		},
+		{
+			"title": "Energia",
+			"text": "Costruire tessuto richiede energia, quindi chi è molto magro o consuma molto spesso fatica a mettere su peso senza mangiare di più. Un piccolo surplus basta, e uno grande aggiunge soprattutto grasso. Aggiungi cibo a piccoli passi, per esempio uno spuntino in più o una porzione di riso più grande, e osserva l’andamento del peso nell’arco di più settimane."
+		},
+		{
+			"title": "Esempio",
+			"text": "Una persona che pesa 65 kg e si allena quattro volte a settimana mantiene le proteine intorno a 100–120 grammi al giorno, aggiunge ogni giorno uno spuntino di yogurt e banana e verifica che il peso aumenti solo leggermente nell’arco di un mese."
+		},
+		{
+			"title": "Usare TrainUp",
+			"text": "Usa la pagina Nutrizione per vedere proteine e calorie per pasto, e il registro del peso nella dashboard per seguire l’andamento. La sezione Alimentari dello Store ha opzioni di proteine e spuntini se è difficile inserire cibo in più."
+		}
+	],
+	"sources": [
+		{
+			"label": "Posizione ISSN: proteine ed esercizio",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Meta-analisi del 2018 su integrazione proteica e allenamento di resistenza",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/28698222/"
+		},
+		{
+			"label": "Posizione ACSM 2026",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/41843416/"
+		}
+	]
+}

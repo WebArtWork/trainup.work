@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Cos’è",
+			"text": "La disponibilità energetica è l’energia che resta dal cibo dopo il costo dell’esercizio. La dichiarazione di consenso del CIO del 2023 descrive il RED-S come una sindrome di effetti dannosi per la salute e la prestazione che colpisce atleti e atlete il cui apporto energetico è troppo basso per il loro allenamento. Può accadere di proposito, con una dieta, o per caso, quando l’allenamento aumenta e l’alimentazione non sta al passo."
+		},
+		{
+			"title": "Segnali d’allarme",
+			"text": "Le dichiarazioni del CIO descrivono effetti su molti sistemi del corpo. I segni che possono indicarlo includono stanchezza costante, sonno scarso, malattie o infortuni frequenti, recupero lento, calo della prestazione, cambiamenti d’umore, sensazione di freddo e, nelle donne, mestruazioni assenti o saltate. Nel tempo possono seguire una bassa densità ossea e fratture da stress. Anche gli uomini possono esserne colpiti. Questi segni possono avere molte altre cause, per questo devono essere valutati da un medico."
+		},
+		{
+			"title": "Cosa fare",
+			"text": "Non cercare di fare una diagnosi da solo. Rivolgiti a un medico o a un dietista sportivo se noti diversi di questi segni, se non riesci a smettere di preoccuparti per il cibo o il peso, o se hai una storia di disturbi alimentari. Il trattamento di solito significa mangiare di più, allenarsi meno per un periodo e ricevere sostegno. Esiste un aiuto, e intervenire presto dà i risultati migliori."
+		},
+		{
+			"title": "Esempio",
+			"text": "Una corritrice che ha aumentato i chilometri riducendo però le porzioni nota che le mestruazioni si sono fermate e che le gambe sono pesanti. Prende un appuntamento con il medico invece di allenarsi più duramente."
+		},
+		{
+			"title": "Usare TrainUp",
+			"text": "Se l’obiettivo calorico della pagina Nutrizione ti sembra troppo difficile da raggiungere, o continui a restare al di sotto, fermati e parlane con un professionista. Le settimane più leggere del tuo piano servono a favorire il recupero, e mangiare troppo poco le annulla."
+		}
+	],
+	"sources": [
+		{
+			"label": "Dichiarazione di consenso del CIO del 2023 sul RED-S",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/37752011/"
+		},
+		{
+			"label": "Dichiarazione di consenso del CIO sul RED-S: aggiornamento 2018",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/29773536/"
+		},
+		{
+			"label": "Posizione congiunta su nutrizione e prestazione atletica",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

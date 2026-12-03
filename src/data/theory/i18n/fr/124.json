@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Le rôle des glucides",
+			"text": "Le glycogène musculaire alimente les séries intenses répétées, les intervalles et les longues séances. Quand il est bas, l’entraînement semble souvent plus lourd et vous pouvez ralentir. Le pain, le riz, les pâtes, les flocons d’avoine, les pommes de terre, les fruits et les légumineuses sont des sources courantes."
+		},
+		{
+			"title": "Quelle quantité",
+			"text": "La position de l’ISSN sur le timing des nutriments indique que les réserves de glycogène sont maximisées avec un apport très élevé, d’environ 8–12 grammes par kilogramme et par jour. Ce niveau s’adresse aux sportifs qui s’entraînent plusieurs heures par jour. Une personne qui fait trois ou quatre séances ordinaires par semaine en a besoin bien moins. La position commune de l’Academy of Nutrition and Dietetics, des Diététistes du Canada et de l’ACSM adapte l’apport en glucides au volume d’entraînement et ne donne pas de chiffre fixe."
+		},
+		{
+			"title": "Qualité",
+			"text": "L’assiette de l’alimentation saine de Harvard suggère de remplir environ un quart de votre assiette avec des céréales complètes, en choisissant des grains entiers comme les flocons d’avoine, le riz complet et le quinoa. Les aliments raffinés et les boissons sucrées peuvent trouver leur place autour des séances intenses, mais ils ne devraient pas représenter la majorité de vos glucides."
+		},
+		{
+			"title": "Exemple",
+			"text": "Un jour où vous courez le soir, vous pouvez prendre des flocons d’avoine avec des fruits au petit-déjeuner, un déjeuner au riz et aux haricots, et une banane avant de partir. Après la course, ajoutez un repas avec des pommes de terre ou des pâtes."
+		},
+		{
+			"title": "Utiliser TrainUp",
+			"text": "La page Nutrition affiche un objectif en glucides à côté des protéines et des lipides. Les jours d’entraînement, ses conseils peuvent vous rappeler de manger suffisamment avant et après votre séance."
+		}
+	],
+	"sources": [
+		{
+			"label": "Position de l’ISSN : timing des nutriments",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/"
+		},
+		{
+			"label": "Position commune sur la nutrition et la performance sportive",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		},
+		{
+			"label": "Harvard T.H. Chan School : assiette de l’alimentation saine",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/"
+		}
+	]
+}

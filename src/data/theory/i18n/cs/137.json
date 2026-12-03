@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Kde jsou důkazy dobré",
+			"text": "Metaanalýza z roku 2018 zjistila, že suplementace bílkovin zlepšila přírůstky svalové síly a objemu při silovém tréninku. Proteinový prášek je prostě pohodlný zdroj bílkovin a jídlo funguje stejně dobře. Stanoviska ISSN podporují kreatin monohydrát a kofein pro výkon, jak je popsáno v teoriích o kreatinu a kofeinu."
+		},
+		{
+			"title": "Kde jsou důkazy slabé",
+			"text": "Společné stanovisko Akademie výživy a dietetiky, kanadských dietologů a ACSM radí sportovcům, aby se pro individuální doporučení, včetně těch o doplňcích, obrátili na registrovaného nutričního terapeuta. Spalovače tuků, boostery testosteronu, většina produktů s aminokyselinami a mnoho multivitaminových směsí mají u zdravých lidí jen málo dobrých důkazů a některé obsahují stimulanty."
+		},
+		{
+			"title": "Kvalita a bezpečnost",
+			"text": "Doplňky stravy jsou kontrolovány méně přísně než léky a produkty mohou obsahovat jiná množství, než uvádí etiketa, nebo složky, které na etiketě nejsou. Pokud je to možné, vybírejte produkty testované nezávislou třetí stranou. Pokud berete léky, máte zdravotní potíže, jste těhotné nebo mladší 18 let, poraďte se s lékařem dřív, než doplňky začnete užívat."
+		},
+		{
+			"title": "Příklad",
+			"text": "Student, kterému se nedaří dostat na 100 gramů bílkovin denně, koupí čistý syrovátkový prášek a jednu odměrku přimíchá do ovesné kaše k snídani. Vynechá spalovač tuků, který slibuje rychlé výsledky."
+		},
+		{
+			"title": "Jak používat TrainUp",
+			"text": "Sekce Potraviny v Obchodu obsahuje proteinové produkty. Použijte je k doplnění mezer, na etiketě porovnejte bílkoviny na porci a přidané cukry a jako základ si nechte skutečná jídla."
+		}
+	],
+	"sources": [
+		{
+			"label": "Metaanalýza z roku 2018: suplementace bílkovin a silový trénink",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/28698222/"
+		},
+		{
+			"label": "Stanovisko ISSN: bílkoviny a cvičení",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Společné stanovisko k výživě a sportovnímu výkonu",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

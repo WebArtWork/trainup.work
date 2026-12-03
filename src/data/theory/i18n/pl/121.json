@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Czym to jest",
+			"text": "Kaloria to jednostka energii. Twoje ciało wykorzystuje energię, by utrzymać Cię przy życiu, przejść przez dzień i trenować. Gdy spożycie przez tygodnie przewyższa zużycie, waga zwykle rośnie. Gdy spożycie przez tygodnie jest niższe od zużycia, waga zwykle spada."
+		},
+		{
+			"title": "Dlaczego to nie cała historia",
+			"text": "Harvard T.H. Chan School of Public Health podaje, że ograniczanie kalorii pozostaje najskuteczniejszym sposobem kontrolowania masy ciała. Zwraca też uwagę, że na wagę wpływają jakość diety, genetyka, brak aktywności, przewlekły stres i słaby sen. Cel kaloryczny to punkt wyjścia i szacunek, a prawdziwym testem jest reakcja organizmu w ciągu kilku tygodni."
+		},
+		{
+			"title": "Jak z tego korzystać",
+			"text": "Twoje dzienne potrzeby zależą od wieku, płci, wzrostu, masy ciała i poziomu aktywności, więc każda wyliczona liczba to przybliżenie. Obserwuj trend masy ciała przez dwa do trzech tygodni, zamiast reagować na jeden dzień. Jeśli trend idzie w złą stronę, lekko zmień porcje i sprawdź ponownie."
+		},
+		{
+			"title": "Przykład",
+			"text": "Twoja waga przez trzy tygodnie się nie zmienia, a trenujesz trzy razy w tygodniu. To sugeruje, że obecne spożycie mniej więcej odpowiada zużyciu. Jeśli chcesz chudnąć powoli, lekko zmniejsz porcje. Jeśli chcesz zbudować mięśnie, dodaj codziennie małą przekąskę."
+		},
+		{
+			"title": "Jak korzystać z TrainUp",
+			"text": "Strona Odżywianie pokazuje dzienny cel kaloryczny i makroskładniki dopasowany do Twojego profilu. Traktuj go jako przybliżenie i porównuj z dziennikiem masy ciała na Panelu. Jeśli masz schorzenie lub miałeś/miałaś problemy z jedzeniem, skonsultuj się z lekarzem lub dietetykiem."
+		}
+	],
+	"sources": [
+		{
+			"label": "Harvard T.H. Chan School: zdrowa waga",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/"
+		},
+		{
+			"label": "CDC: jedz produkty bogate w składniki odżywcze",
+			"url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html"
+		},
+		{
+			"label": "Stanowisko ISSN: diety a skład ciała",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5470183/"
+		}
+	]
+}

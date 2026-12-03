@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Järn",
+			"text": "Järn transporterar syre i blodet. Den brittiska hälsomyndigheten NHS anger 8,7 mg per dag för män och 14,8 mg för kvinnor i åldern 19 till 49, mest från rött kött, bönor, nötter, torkad frukt och berikade flingor. Kraftiga menstruationer ökar risken för järnbrist. Doser över 20 mg kan orsaka förstoppning, illamående och magont, så ta järntillskott först när en läkare bekräftat att du behöver dem."
+		},
+		{
+			"title": "D-vitamin",
+			"text": "D-vitamin stöder ben och muskler. NHS rekommenderar 10 mikrogram per dag och föreslår ett tillskott från cirka oktober till början av mars, när solljuset i Storbritannien är för svagt för att kroppen ska kunna producera det. Fet fisk, äggulor och berikade livsmedel bidrar med en del. NHS varnar för att ta mer än 100 mikrogram (4 000 IE) per dag. Ditt eget behov beror på var du bor och hur mycket sol du får."
+		},
+		{
+			"title": "Kalcium",
+			"text": "Kalcium bygger ben och hjälper muskler att dra ihop sig. NHS säger att vuxna i åldern 19 till 64 år behöver 700 mg per dag, vilket en varierad kost oftast ger från mejeriprodukter, berikade växtdrycker, bladgrönsaker och fisk som äts med benen. Intag över 1 500 mg per dag kan orsaka magont och diarré."
+		},
+		{
+			"title": "Exempel",
+			"text": "En vegetarisk löpare som under flera veckor känner sig ovanligt trött kan be en läkare om ett blodprov som inkluderar järnlagren. Det är säkrare än att börja med ett högdostillskott utan att veta behovet."
+		},
+		{
+			"title": "Använda TrainUp",
+			"text": "Sidan Kost följer kalorier och makronutrienter men inte vitaminer och mineraler. Om du äter en begränsad kost, har kraftiga menstruationer eller känner dig trött i flera veckor, fråga din läkare eller dietist."
+		}
+	],
+	"sources": [
+		{
+			"label": "NHS: järn",
+			"url": "https://www.nhs.uk/conditions/vitamins-and-minerals/iron/"
+		},
+		{
+			"label": "NHS: D-vitamin",
+			"url": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/"
+		},
+		{
+			"label": "NHS: kalcium",
+			"url": "https://www.nhs.uk/conditions/vitamins-and-minerals/calcium/"
+		}
+	]
+}

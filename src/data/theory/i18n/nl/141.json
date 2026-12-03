@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Mediterraan",
+			"text": "De Nutrition Source van Harvard beschrijft het als voornamelijk plantaardige voedingsmiddelen, met olijfolie als belangrijkste vet, vis minstens twee keer per week en weinig rood vlees. Het bewijs koppelt het aan een lager cardiovasculair risico. Het stelt geen portiegroottes vast, dus het ondersteunt gewichtsverlies alleen als de calorieën ook omlaag gaan. Het is een goede standaardkeuze voor training, want het levert veel koolhydraten, vezels en gezond vet."
+		},
+		{
+			"title": "Intermitterend vasten",
+			"text": "Dit betekent alleen eten op bepaalde uren of op bepaalde dagen. Het ISSN-positionstandpunt over diëten en lichaamssamenstelling vond dat het geen significant voordeel heeft ten opzichte van dagelijkse calorierestrictie voor de lichaamssamenstelling. Het kan geschikt zijn voor mensen die minder maaltijden prettig vinden, maar het is moeilijker om binnen een kort tijdvenster genoeg eiwit en eten vóór de training te passen."
+		},
+		{
+			"title": "Koolhydraatarm",
+			"text": "Het ISSN-standpunt concludeerde dat een breed scala aan aanpakken, van vetarm tot koolhydraatarm of ketogeen, even effectief kan zijn voor de lichaamssamenstelling. Heel koolhydraatarm eten kan zware, herhaalde inspanningen en lange sessies zwaarder laten aanvoelen. De Nutrition Source van Harvard merkt op dat langetermijnstudies niet consequent hebben aangetoond dat het ene dieet beter werkt dan andere voor gewichtsverlies."
+		},
+		{
+			"title": "Voorbeeld",
+			"text": "Iemand die graag het ontbijt overslaat, zou kunnen proberen binnen een eetvenster van 10 uur te eten en toch 3 eiwitrijke maaltijden te krijgen. Als trainingen vlak aanvoelen of de slaap slechter wordt, keert hij terug naar reguliere maaltijden."
+		},
+		{
+			"title": "Met TrainUp",
+			"text": "De Voedingspagina toont je dagdoelen, welk patroon je ook volgt, dus gebruik hem om eiwit en calorieën te controleren. Vraag eerst een arts of diëtist als je zwanger bent, jonger dan 18 bent, diabetes hebt, medicijnen gebruikt of ooit een eetstoornis had."
+		}
+	],
+	"sources": [
+		{
+			"label": "Harvard T.H. Chan School: mediterraan dieet",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/diet-reviews/mediterranean-diet/"
+		},
+		{
+			"label": "ISSN-positionstandpunt: diëten en lichaamssamenstelling",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5470183/"
+		},
+		{
+			"label": "Harvard T.H. Chan School: gezond gewicht",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/"
+		}
+	]
+}

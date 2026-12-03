@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Powszechne przekonanie",
+			"text": "Wiele osób uważa, że wszystko zjedzone po określonej godzinie, np. po 20:00, odkłada się jako tłuszcz. Twój organizm nocą nadal trawi i zużywa energię, a zmiana masy ciała podąża za całkowitym spożyciem w ciągu dni i tygodni. Harvard T.H. Chan School of Public Health mówi, że na masę ciała wpływają m.in. spożycie kalorii i jakość diety."
+		},
+		{
+			"title": "Co mówią badania",
+			"text": "Przegląd z 2015 r. dotyczący jedzenia w nocy wykazał, że duże, mieszane posiłki spożywane późno wiązały się z gorszymi wynikami, szczególnie u osób, które większość jedzenia zjadają w nocy. Stwierdzono też, że małe przekąski po około 150 kalorii nie wydawały się szkodliwe i mogą wspierać syntezę białek mięśniowych. Stanowisko ISSN o timingu składników odżywczych zauważa, że 30–40 gramów kazeiny przed snem może zwiększyć nocną syntezę białek mięśniowych."
+		},
+		{
+			"title": "Kiedy późne jedzenie może zaszkodzić",
+			"text": "Podjadanie w nocy przed ekranem, duże ciężkie posiłki i słodkie przekąski mogą podnieść Twój dzienny bilans, zanim to zauważysz. Duży posiłek tuż przed snem może też zakłócić sen, a słaby sen wpływa na apetyt."
+		},
+		{
+			"title": "Przykład",
+			"text": "Jeśli trenujesz o 20:00, rozsądnie jest zjeść porządną kolację o 21:30. Miseczka jogurtu przed snem jest w porządku. Cała torba chipsów na kanapie dodaje kalorii o każdej porze dnia."
+		},
+		{
+			"title": "Jak korzystać z TrainUp",
+			"text": "Dziennik posiłków na stronie Odżywianie liczy jedzenie z każdej godziny do Twojej dziennej sumy, więc użyj go do sprawdzenia całego dnia. Jeśli późne jedzenie pomaga Ci osiągnąć białko, zostaw je."
+		}
+	],
+	"sources": [
+		{
+			"label": "Wpływ jedzenia w nocy na zdrowie: dawne i nowe spojrzenia",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/25859885/"
+		},
+		{
+			"label": "Stanowisko ISSN: timing składników odżywczych",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/"
+		},
+		{
+			"label": "Harvard T.H. Chan School: zdrowa waga",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/"
+		}
+	]
+}

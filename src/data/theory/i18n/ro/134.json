@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Metoda mâinii",
+			"text": "O palmă (fără degete) de carne gătită, pește sau tofu este o porție tipică de proteină. Un pumn sau o mână cupată de orez, paste sau cartof este o porție de carbohidrați. Doi pumni de legume fac o porție de legume, iar un deget mare este cam o porție de ulei, unt de arahide sau brânză. Sunt reguli empirice obișnuite. Sunt ghiduri aproximative, iar persoanele mai mari au mâini mai mari și de obicei au nevoie de mai multă mâncare."
+		},
+		{
+			"title": "Folosește și farfuria",
+			"text": "Harvard Healthy Eating Plate sugerează să umpli jumătate din farfurie cu legume și fructe, un sfert cu cereale integrale și un sfert cu proteine. Descrie proporțiile ca fiind aproximative. Împreună, mâna și farfuria îți oferă o metodă care funcționează la restaurant sau în casa unui prieten."
+		},
+		{
+			"title": "Verifică pe etichetă",
+			"text": "Alimentele ambalate arată o mărime a porției, dar FDA notează că o porție este o cantitate standard și nu o recomandare. Poți cântări o dată câteva alimente pe care le mănânci des, ca să vezi cum se compară cu mâna ta. După câteva verificări, ochiul tău se îmbunătățește."
+		},
+		{
+			"title": "Exemplu",
+			"text": "Pentru cină, pui pe farfurie o palmă de somon, un pumn de orez și doi pumni de broccoli, apoi adaugi un deget mare de ulei de măsline. Asta este o masă echilibrată în aproximativ 10 secunde."
+		},
+		{
+			"title": "Folosirea TrainUp",
+			"text": "Folosește estimările cu mâna când înregistrezi mesele pe pagina Nutrition. Dacă totalurile par departe de obiectivul tău timp de o săptămână, ajustează porția cu o jumătate de palmă sau de pumn și vezi ce face tendința greutății."
+		}
+	],
+	"sources": [
+		{
+			"label": "Școala T.H. Chan de la Harvard: Healthy Eating Plate",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/"
+		},
+		{
+			"label": "FDA: cum să înțelegi și să folosești eticheta Nutrition Facts",
+			"url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label"
+		}
+	]
+}

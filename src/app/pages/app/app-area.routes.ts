@@ -2,8 +2,11 @@ import { inject } from '@angular/core';
 import { ActivatedRouteSnapshot, Router, Routes } from '@angular/router';
 import { isAccountSection } from '../../feature/account/account.interface';
 import { environment } from '../../../environments/environment';
+import { THEORY_PAGES } from '../theory/theory-pages';
+import { dietPlanChosenGuard } from '../../feature/nutrition/nutrition.guard';
 import { appPageMeta, exercisePageMeta } from './app-page-meta';
 import {
+	accountIfSignedInGuard,
 	authGuard,
 	guestGuard,
 	needsOnboardingGuard,
@@ -38,6 +41,16 @@ const STORE_ROUTES: Routes = [
 		loadComponent: () => import('./store/order.component').then((m) => m.OrderComponent),
 	},
 	{
+		path: 'store/food',
+		data: {
+			meta: appPageMeta('store-food'),
+			barTitle: true,
+			topbarLinks: 'store',
+			category: 'food',
+		},
+		loadComponent: () => import('./store/store.component').then((m) => m.StoreComponent),
+	},
+	{
 		path: 'store/:id',
 		data: { meta: appPageMeta('store-product') },
 		loadComponent: () =>
@@ -58,6 +71,14 @@ export const APP_AREA_ROUTES: Routes = [
 				canActivate: [guestGuard],
 				loadComponent: () =>
 					import('./sign-in/sign-in.component').then((m) => m.SignInComponent),
+			},
+			{
+				// Theories are public (prerendered on the website) but shown in the app layout.
+				path: '',
+				canActivate: [accountIfSignedInGuard],
+				loadComponent: () =>
+					import('../../layouts/app-tabs/app-tabs.component').then((m) => m.AppTabsComponent),
+				children: THEORY_PAGES,
 			},
 			{
 				// Parent guard finishes loading the account before child guards check onboarding.
@@ -92,17 +113,39 @@ export const APP_AREA_ROUTES: Routes = [
 								path: 'dashboard',
 								data: { meta: appPageMeta('dashboard'), barTitle: true },
 								loadComponent: () =>
-									import('./dashboard/dashboard.component').then((m) => m.DashboardComponent),
+									import('./dashboard/dashboard.component').then(
+										(m) => m.DashboardComponent,
+									),
 							},
 							{
-								path: 'today',
-								data: { meta: appPageMeta('today'), barTitle: true },
+								path: 'nutrition',
+								data: { meta: appPageMeta('nutrition'), barTitle: true },
+								canActivate: [dietPlanChosenGuard],
 								loadComponent: () =>
-									import('./today/today.component').then((m) => m.TodayComponent),
+									import('./nutrition/nutrition.component').then(
+										(m) => m.NutritionComponent,
+									),
+							},
+							{
+								path: 'nutrition/plans',
+								data: { meta: appPageMeta('nutrition-plans'), barTitle: true },
+								loadComponent: () =>
+									import('./diet-plans/diet-plans.component').then((m) => m.DietPlansComponent),
+							},
+							{
+								path: 'nutrition/plans/:id',
+								data: { meta: appPageMeta('nutrition-plan') },
+								loadComponent: () =>
+									import('./diet-plans/diet-plan.component').then((m) => m.DietPlanComponent),
+							},
+							{
+								// The Today page became Workouts; keep old links working.
+								path: 'today',
+								redirectTo: 'workout',
 							},
 							{
 								path: 'workout',
-								data: { meta: appPageMeta('workout'), barTitle: true },
+								data: { meta: appPageMeta('workout'), barTitle: true, topbarLinks: 'workout' },
 								loadComponent: () =>
 									import('./workout/workout.component').then(
 										(m) => m.WorkoutComponent,
@@ -131,12 +174,6 @@ export const APP_AREA_ROUTES: Routes = [
 									),
 							},
 							{
-								path: 'todos',
-								data: { meta: appPageMeta('todos'), barTitle: true },
-								loadComponent: () =>
-									import('./todos/todos.component').then((m) => m.TodosComponent),
-							},
-							{
 								path: 'reminders',
 								data: { meta: appPageMeta('reminders'), barTitle: true },
 								loadComponent: () =>
@@ -148,7 +185,11 @@ export const APP_AREA_ROUTES: Routes = [
 							...(environment.mobile ? [] : STORE_ROUTES),
 							{
 								path: 'explore',
-								data: { meta: appPageMeta('explore'), barTitle: true, filters: true },
+								data: {
+									meta: appPageMeta('explore'),
+									barTitle: true,
+									filters: true,
+								},
 								loadComponent: () =>
 									import('./explore/explore.component').then(
 										(m) => m.ExploreComponent,

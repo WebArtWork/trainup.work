@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Die Zahlen",
+			"text": "Die allgemeine Mindestmenge für Erwachsene liegt bei 0.8 Gramm pro Kilogramm und Tag, das deckt den Grundbedarf der meisten wenig aktiven Menschen. Das Positionspapier der ISSN zu Eiweiß und Bewegung empfiehlt für die meisten Menschen, die Sport treiben, 1.4–2.0 g/kg pro Tag. Eine Metaanalyse von Krafttrainingsstudien aus dem Jahr 2018 ergab, dass die fettfreie Masse über etwa 1.6 g/kg pro Tag hinaus nicht weiter zunimmt."
+		},
+		{
+			"title": "Deinen Bereich berechnen",
+			"text": "Multipliziere dein Körpergewicht in Kilogramm mit 1.4 und mit 2.0. Die beiden Ergebnisse sind dein Bereich in Gramm pro Tag. Du musst keine exakte Zahl treffen. An den meisten Tagen innerhalb des Bereichs zu liegen reicht."
+		},
+		{
+			"title": "Beispiel",
+			"text": "Eine Person mit 70 kg hat einen Bereich von etwa 98–140 Gramm pro Tag. Das könnten 25–35 Gramm bei jeder der drei Mahlzeiten plus ein Eiweiß-Snack sein. Eier, Milchprodukte, Fisch, Geflügel, Tofu, Bohnen und Linsen zählen alle dazu."
+		},
+		{
+			"title": "Wer zuerst prüfen sollte",
+			"text": "Menschen mit Nierenerkrankungen und alle, denen geraten wurde, ihren Eiweißkonsum zu begrenzen, sollten vor einer höheren Zufuhr ihre Ärztin oder ihren Arzt fragen. Auch Jugendliche, Schwangere und ältere Menschen sollten ihren Bedarf mit einer Ärztin, einem Arzt oder einer Ernährungsfachkraft besprechen."
+		},
+		{
+			"title": "Mit TrainUp",
+			"text": "Die Seite Ernährung enthält ein Eiweißziel, und jede erfasste Mahlzeit erhöht deine Tagessumme. Der Bereich Lebensmittel im Store kann helfen, wenn es schwerfällt, deinen Bereich mit normalen Lebensmitteln zu erreichen. Wie Eiweiß in das Gesamtbild passt, erfährst du in der Theorie zu den Grundlagen der Ernährung."
+		}
+	],
+	"sources": [
+		{
+			"label": "ISSN-Positionspapier: Eiweiß und Bewegung",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Metaanalyse 2018 zu Eiweißergänzung und Krafttraining",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/28698222/"
+		},
+		{
+			"label": "Harvard T.H. Chan School: Eiweiß",
+			"url": "https://nutritionsource.hsph.harvard.edu/what-should-you-eat/protein/"
+		}
+	]
+}

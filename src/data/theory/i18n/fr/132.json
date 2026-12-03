@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Partir d’un modèle",
+			"text": "L’assiette de l’alimentation saine de Harvard suggère de remplir la moitié de votre assiette de légumes et de fruits, un quart de céréales complètes et un quart de protéines. Utilisez-la comme modèle pour chaque repas et choisissez deux ou trois options pour chaque partie pour la semaine. L’assiette est un guide approximatif : adaptez les quantités à votre faim et à votre entraînement."
+		},
+		{
+			"title": "Cuisiner en quantité",
+			"text": "Préparez en lot une céréale comme le riz, une source de protéines comme le poulet, les haricots ou le tofu, et une plaque de légumes rôtis. Gardez des fruits, du yaourt, des œufs et du poisson en conserve à portée de main pour les repas rapides. Le CDC recommande de choisir une variété d’aliments riches en nutriments et de limiter les sucres ajoutés, le sodium et les graisses saturées."
+		},
+		{
+			"title": "Conserver les aliments en toute sécurité",
+			"text": "Le CDC indique qu’il faut réfrigérer les aliments périssables dans les 2 heures suivant la cuisson. Gardez le réfrigérateur à 4 °C (40 °F) ou moins et réchauffez les restes à 74 °C (165 °F). Congelez les portions que vous ne mangerez pas dans les prochains jours."
+		},
+		{
+			"title": "Exemple",
+			"text": "Le dimanche, vous cuisez du riz, faites cuire des cuisses de poulet au four, rôtissez des légumes et faites bouillir des œufs. Répartissez-les en 4 boîtes et congelez-en 2. Les déjeuners de la semaine ne prennent alors que cinq minutes."
+		},
+		{
+			"title": "Utiliser TrainUp",
+			"text": "Le journal des repas de la page Nutrition peut montrer quels repas manquent de protéines, pour savoir quoi préparer davantage. La section Alimentation de la boutique propose des collations et des produits protéinés qui se conservent bien."
+		}
+	],
+	"sources": [
+		{
+			"label": "Harvard T.H. Chan School : assiette de l’alimentation saine",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/"
+		},
+		{
+			"label": "CDC : manger des aliments riches en nutriments",
+			"url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html"
+		},
+		{
+			"label": "CDC : prévenir les intoxications alimentaires",
+			"url": "https://www.cdc.gov/food-safety/prevention/index.html"
+		}
+	]
+}

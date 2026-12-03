@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Mediterranea",
+			"text": "La Nutrition Source di Harvard la descrive come una dieta prevalentemente vegetale, con olio d’oliva come grasso principale, pesce almeno due volte a settimana e poca carne rossa. Le evidenze la collegano a un minor rischio cardiovascolare. Non fissa le porzioni, quindi aiuta a perdere peso solo se anche le calorie scendono. È una buona base per l’allenamento, perché fornisce molti carboidrati, fibre e grassi sani."
+		},
+		{
+			"title": "Digiuno intermittente",
+			"text": "Consiste nel mangiare solo in certe ore o certi giorni. La posizione ISSN sulle diete e la composizione corporea non ha trovato un vantaggio significativo rispetto alla restrizione calorica giornaliera per la composizione corporea. Può andare bene a chi preferisce meno pasti, ma è più difficile inserire abbastanza proteine e un pasto pre-allenamento in una finestra breve."
+		},
+		{
+			"title": "Basso contenuto di carboidrati",
+			"text": "La posizione ISSN conclude che un’ampia gamma di approcci, dalla dieta a basso contenuto di grassi a quella a basso contenuto di carboidrati o chetogenica, può essere ugualmente efficace per la composizione corporea. Un’alimentazione con pochissimi carboidrati può rendere più difficili sforzi intensi e ripetuti e sessioni lunghe. La Nutrition Source di Harvard osserva che gli studi a lungo termine non hanno mostrato in modo costante che uno schema sia superiore agli altri per perdere peso."
+		},
+		{
+			"title": "Esempio",
+			"text": "Chi ama saltare la colazione potrebbe provare a mangiare in una finestra di 10 ore assumendo comunque 3 pasti ricchi di proteine. Se gli allenamenti sembrano piatti o il sonno peggiora, torna ai pasti regolari."
+		},
+		{
+			"title": "Usare TrainUp",
+			"text": "La pagina Nutrizione mostra i tuoi obiettivi giornalieri qualunque schema tu segua, quindi usala per controllare proteine e calorie. Chiedi prima a un medico o a un dietista se sei in gravidanza, hai meno di 18 anni, hai il diabete, assumi farmaci o hai avuto un disturbo alimentare."
+		}
+	],
+	"sources": [
+		{
+			"label": "Harvard T.H. Chan School: dieta mediterranea",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/diet-reviews/mediterranean-diet/"
+		},
+		{
+			"label": "Posizione ISSN: diete e composizione corporea",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5470183/"
+		},
+		{
+			"label": "Harvard T.H. Chan School: peso sano",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/"
+		}
+	]
+}

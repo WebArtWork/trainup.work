@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Proteínas",
+			"text": "El posicionamiento de la ISSN sobre el momento de la ingesta de nutrientes sugiere unos 20–40 gramos (0.25–0.40 g/kg) de proteína de alta calidad después del ejercicio, con la primera dosis entre inmediatamente y unas dos horas después de la sesión. Si comiste una comida rica en proteínas antes de entrenar, el momento importa aún menos. El total del día sigue siendo lo más importante."
+		},
+		{
+			"title": "Carbohidratos",
+			"text": "El mismo posicionamiento indica que, cuando tienes menos de 4 horas antes de la siguiente sesión intensa, es útil reponer carbohidratos más rápido. Para la mayoría de las personas que entrenan una vez al día, las comidas normales bastan para reponer el glucógeno en 24 horas. El arroz, las patatas, la pasta, la fruta y el pan sirven."
+		},
+		{
+			"title": "Líquidos",
+			"text": "Repón lo que perdiste en el sudor durante las horas siguientes, siguiendo las indicaciones de la teoría sobre hidratación. Agua con la comida basta para la mayoría de las sesiones."
+		},
+		{
+			"title": "Ejemplo",
+			"text": "Después de una sesión de fuerza por la tarde, puedes tomar pollo, arroz y verduras, o huevos con tostada y fruta. Si no puedes comer durante un par de horas, un yogur y un plátano servirán mientras tanto."
+		},
+		{
+			"title": "Uso de TrainUp",
+			"text": "Registra tu comida posterior al entrenamiento en la página de Nutrición para ver si tus proteínas del día van bien encaminadas. La sección de Alimentos de la Tienda tiene opciones de proteínas y tentempiés si a menudo entrenas fuera de casa."
+		}
+	],
+	"sources": [
+		{
+			"label": "Posicionamiento de la ISSN: momento de la ingesta de nutrientes",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/"
+		},
+		{
+			"label": "Posicionamiento de la ISSN: proteínas y ejercicio",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Posicionamiento conjunto sobre nutrición y rendimiento deportivo",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

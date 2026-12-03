@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Co to je",
+			"text": "Kreatin je látka, kterou si tělo vytváří a kterou přijímáte i z masa a ryb. Svaly ho využívají k rychlému doplnění energie během krátkých a intenzivních výkonů. Stanovisko ISSN označuje kreatin monohydrát za nejúčinnější ergogenní výživový doplněk, který je v současnosti sportovcům k dispozici pro zvýšení kapacity intenzivního cvičení a přírůstek štíhlé tělesné hmoty."
+		},
+		{
+			"title": "Jak ho užívat",
+			"text": "Stanovisko ISSN popisuje nasycovací fázi přibližně 0,3 g/kg denně po dobu 5–7 dní, následovanou 3–5 g denně. Uvádí také, že 3–5 g denně bez nasycování zvyšuje zásoby ve svalech pomaleji, během 3–4 týdnů. Nasycování je volitelné. Denní doba užití není zásadní, takže ho berte v době, kdy si na něj vzpomenete."
+		},
+		{
+			"title": "Bezpečnost",
+			"text": "Stanovisko ISSN nenašlo přesvědčivé důkazy o škodlivosti krátkodobého ani dlouhodobého užívání u zdravých lidí, studie trvaly až 5 let. Někteří lidé na začátku přibírají 1–2 kg, hlavně díky vodě zadržené ve svalech. Při velkých jednorázových dávkách se může objevit podrážděný žaludek. Pokud máte onemocnění ledvin nebo pravidelně užíváte léky, nejdřív se poraďte s lékařem. Osoby mladší 18 let by ho měly užívat jen na radu lékaře a pod dohledem dospělého."
+		},
+		{
+			"title": "Příklad",
+			"text": "Člověk, který zvedá třikrát týdně, každé ráno rozmíchá 5 gramů prášku kreatin monohydrátu do vody nebo do smoothie a dál trénuje jako obvykle. Po několika týdnech si může všimnout o opakování navíc v těžkých sériích."
+		},
+		{
+			"title": "Jak používat TrainUp",
+			"text": "Sekce Potraviny v Obchodu je místo, kde TrainUp nabízí bílkoviny, svačiny a nápoje, takže se tam podívejte, co je k dispozici, a porovnejte etikety. Kreatin je volitelný, důležitější jsou pravidelný trénink a dostatek jídla."
+		}
+	],
+	"sources": [
+		{
+			"label": "Stanovisko ISSN: bezpečnost a účinnost suplementace kreatinu",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5469049/"
+		},
+		{
+			"label": "Společné stanovisko k výživě a sportovnímu výkonu",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Mi ez",
+			"text": "A kreatin olyan vegyület, amelyet a tested maga is termel, és húsból és halból is jut belőle. Az izmok rövid, kemény erőfeszítések közben ezzel töltik fel a gyors energiát. Az ISSN állásfoglalás a kreatin-monohidrátot a nagy intenzitású terhelés kapacitását és a sovány tömeget tekintve a sportolóknak jelenleg elérhető leghatékonyabb teljesítményfokozó étrend-kiegészítőnek nevezi."
+		},
+		{
+			"title": "Hogyan szedd",
+			"text": "Az ISSN állásfoglalás szerint egy 5–7 napos telítési szakasz javasolt, testtömeg-kilogrammonként nagyjából napi 0,3 g-mal, ezt követi napi 3–5 g. Azt is megjegyzi, hogy telítés nélkül a napi 3–5 g az izomraktárakat lassabban, 3–4 hét alatt tölti fel. A telítés nem kötelező. A napszak nem számít sokat, szedd olyankor, amikor biztosan eszedbe jut."
+		},
+		{
+			"title": "Biztonság",
+			"text": "Az ISSN állásfoglalás szerint egészséges embereknél nem találtak meggyőző bizonyítékot kárra sem rövid, sem hosszú távú használat esetén, az 5 évig tartó vizsgálatokban. Egyesek a kezdetekben 1–2 kg-ot híznak, főleg az izomban megkötött víztől. Nagy egyszeri adagoknál előfordulhat gyomorpanasz. Ha vesebetegséged van vagy rendszeresen szedsz gyógyszert, előbb kérdezd meg orvosodat. A 18 év alattiak csak orvosi tanács és felnőtt felügyelete mellett használhatják."
+		},
+		{
+			"title": "Példa",
+			"text": "Az a személy, aki hetente háromszor emel, minden reggel 5 gramm kreatin-monohidrát port kever vízbe vagy turmixba, és a szokásos módon edz. Néhány hét után észrevehet egy-két extra ismétlést a kemény sorozatokban."
+		},
+		{
+			"title": "A TrainUp használata",
+			"text": "A Bolt Élelmiszer része a fehérjés termékeket, snackeket és italokat sorolja fel, ott megnézheted a kínálatot és összehasonlíthatod a címkéket. A kreatin nem kötelező, a rendszeres edzés és az elegendő étel többet számít."
+		}
+	],
+	"sources": [
+		{
+			"label": "ISSN állásfoglalás: a kreatin-kiegészítés biztonságossága és hatékonysága",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5469049/"
+		},
+		{
+			"label": "Közös állásfoglalás a táplálkozásról és a sportteljesítményről",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

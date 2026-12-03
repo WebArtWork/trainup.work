@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Size of the deficit",
+			"text": "The ISSN position stand on diets and body composition says the more body fat you carry, the more aggressively you can cut calories, and that slower loss helps preserve lean mass in leaner people. A modest cut, with weight dropping gradually over weeks, is a sensible starting point. Very low intakes make training harder and recovery slower."
+		},
+		{
+			"title": "Protein and strength training",
+			"text": "Higher protein helps keep muscle while you eat less. The ISSN diets stand notes that lean, resistance-trained people in a deficit may need more protein than usual, up to 2.3–3.1 g per kilogram of fat-free mass. Most people do well with the 1.4–2.0 g/kg range in the protein theories. Keep lifting, since the training signal tells your body to keep the muscle."
+		},
+		{
+			"title": "The pattern you choose",
+			"text": "Harvard’s Nutrition Source notes that long-term studies haven’t consistently shown one diet beating the others for weight loss. Pick an approach with plenty of vegetables, protein and foods you enjoy, because the one you can keep doing is the one that works."
+		},
+		{
+			"title": "Example",
+			"text": "A person who trains three times a week trims snacks and large evening portions, keeps protein at every meal and keeps lifting. Over the next 8 weeks the scale trend drifts slowly down while their lifts hold steady."
+		},
+		{
+			"title": "Using TrainUp",
+			"text": "The Nutrition page gives a daily target from your profile, and the weight log on your Dashboard shows the trend. If your energy, sleep or mood drop, eat more. Skip dieting and ask a doctor or dietitian if you are pregnant, are under 18, have a medical condition or have had an eating disorder."
+		}
+	],
+	"sources": [
+		{
+			"label": "ISSN position stand: diets and body composition",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5470183/"
+		},
+		{
+			"label": "ISSN position stand: protein and exercise",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Harvard T.H. Chan School: healthy weight",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/"
+		}
+	]
+}

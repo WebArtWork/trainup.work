@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Wielkość deficytu",
+			"text": "Stanowisko ISSN o dietach i składzie ciała mówi, że im więcej masz tkanki tłuszczowej, tym agresywniej możesz ograniczać kalorie, a wolniejszy spadek pomaga zachować beztłuszczową masę u szczuplejszych osób. Umiarkowane cięcie, przy którym waga spada stopniowo przez tygodnie, to rozsądny punkt wyjścia. Bardzo niskie spożycie utrudnia trening i spowalnia regenerację."
+		},
+		{
+			"title": "Białko i trening siłowy",
+			"text": "Wyższe białko pomaga utrzymać mięśnie, gdy jesz mniej. Stanowisko ISSN o dietach mówi, że szczupli ćwiczący siłowo w deficycie mogą potrzebować więcej białka niż zwykle, nawet do 2,3–3,1 g na kilogram beztłuszczowej masy ciała. Większość osób dobrze funkcjonuje w zakresie 1,4–2,0 g/kg z teorii o białku. Dalej podnoś ciężary, bo bodziec treningowy mówi organizmowi, by zachował mięśnie."
+		},
+		{
+			"title": "Wybrany wzorzec",
+			"text": "Harvard Nutrition Source zauważa, że badania długoterminowe nie wykazały konsekwentnie, by jedna dieta przewyższała inne w odchudzaniu. Wybierz podejście z dużą ilością warzyw, białka i produktów, które lubisz, bo działa to, co możesz utrzymać."
+		},
+		{
+			"title": "Przykład",
+			"text": "Osoba trenująca trzy razy w tygodniu ogranicza przekąski i duże wieczorne porcje, utrzymuje białko w każdym posiłku i nadal ćwiczy siłowo. W ciągu kolejnych 8 tygodni trend wagi powoli spada, a jej wyniki w ćwiczeniach pozostają stabilne."
+		},
+		{
+			"title": "Jak korzystać z TrainUp",
+			"text": "Strona Odżywianie podaje dzienny cel na podstawie Twojego profilu, a dziennik wagi na Panelu pokazuje trend. Jeśli spada Twoja energia, sen lub nastrój, jedz więcej. Zrezygnuj z odchudzania i zapytaj lekarza lub dietetyka, jeśli jesteś w ciąży, masz mniej niż 18 lat, schorzenie lub miałeś/miałaś zaburzenia odżywiania."
+		}
+	],
+	"sources": [
+		{
+			"label": "Stanowisko ISSN: diety a skład ciała",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5470183/"
+		},
+		{
+			"label": "Stanowisko ISSN: białko a ćwiczenia",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Harvard T.H. Chan School: zdrowa waga",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/"
+		}
+	]
+}

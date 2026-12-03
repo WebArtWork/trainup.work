@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Muskler och protein",
+			"text": "En studie från 2021 fann att en växtbaserad kost med högt proteininnehåll (cirka 1,6 g/kg per dag, med sojaprotein) gav lika stora ökningar av muskelstyrka och muskelmassa som en blandad kost med samma proteinmängd hos untränade unga män. Harvards Nutrition Source noterar att växtproteiner ofta saknar vissa essentiella aminosyror var för sig, och att en variation av baljväxter, nötter, frön och fullkorn täcker luckan. Växtbaserade proteinkällor är ofta mindre proteintäta, så du kan behöva större portioner."
+		},
+		{
+			"title": "Näringsämnen att hålla koll på",
+			"text": "NHS noterar att vitamin B12 inte finns naturligt i frukt, grönsaker och spannmål, så veganer kanske inte får i sig tillräckligt. Använd berikade livsmedel eller tillskott, och fråga din läkare eller dietist om ett blodprov. Järn från bönor, nötter och torkad frukt tas upp sämre än järn från kött, och teorin om järn behandlar riskerna med för lågt och för högt intag. Kalcium och D-vitamin bör också kontrolleras."
+		},
+		{
+			"title": "Att få i sig tillräckligt",
+			"text": "Bygg måltider kring tofu, tempeh, linser, bönor, sojamjölk och ärtor, samt spannmål och nötter. Ät tillräckligt med energi totalt, eftersom växtbaserad mat med hög fiberhalt mättar snabbt."
+		},
+		{
+			"title": "Exempel",
+			"text": "En vegansk styrkeidrottare som väger 70 kg siktar på cirka 110 gram protein per dag: tofuröra till frukost, linssoppa till lunch, tempeh och ris till middag och sojayoghurt som mellanmål. Hen tar ett B12-tillskott."
+		},
+		{
+			"title": "Använda TrainUp",
+			"text": "Måltidsloggen på sidan Kost visar ditt protein per måltid, och Store-sektionen Mat kan hjälpa till att fylla luckor. Be om hjälp av en dietist om du är gravid, under 18 år eller tränar mycket."
+		}
+	],
+	"sources": [
+		{
+			"label": "Studie från 2021 om växtbaserad och allätande kost och styrketräning",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/33599941/"
+		},
+		{
+			"label": "NHS: vitamin B12",
+			"url": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-b/"
+		},
+		{
+			"label": "Harvard T.H. Chan School: protein",
+			"url": "https://nutritionsource.hsph.harvard.edu/what-should-you-eat/protein/"
+		}
+	]
+}

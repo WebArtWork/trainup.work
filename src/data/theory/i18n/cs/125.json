@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Co tuk dělá",
+			"text": "Vaše tělo potřebuje tuk pro buněčné membrány, hormony a vstřebávání vitaminů A, D, E a K. Tuk je také energeticky hustý, má víc kalorií na gram než bílkoviny nebo sacharidy. Velmi nízkotučná strava vás může nechat hladové a s nedostatkem některých živin."
+		},
+		{
+			"title": "Kolik a jaký druh",
+			"text": "Světová zdravotnická organizace doporučuje, aby tuky tvořily alespoň 15 % a nejvýše 30 % denní energie, přičemž nasycené tuky by měly tvořit méně než 10 % a trans tuky méně než 1 %. Zdroj Harvardu o výživě spojuje nenasycené tuky z olivového oleje, ořechů, semen a ryb s nižším rizikem onemocnění. Uvádí, že nasycené tuky z červeného masa, másla a sýrů jsou méně zdravé než nenasycené tuky."
+		},
+		{
+			"title": "Praktická volba",
+			"text": "Vařte na olivovém nebo řepkovém oleji, přidávejte do jídel ořechy nebo semínka a pravidelně jezte ryby. U smažených a balených potravin kontrolujte etikety, zda neobsahují částečně hydrogenované oleje, což je zdroj trans tuků. Velké tučné jídlo těsně před tréninkem může být v žaludku těžké, takže předtréninkové jídlo volte lehčí."
+		},
+		{
+			"title": "Příklad",
+			"text": "Pokud salát z fazolí zalijete olivovým olejem a přidáte hrst vlašských ořechů, získáte tuky ze zdravých zdrojů a pomůžete tělu vstřebat vitaminy ze zeleniny."
+		},
+		{
+			"title": "Jak používat TrainUp",
+			"text": "Stránka Výživa zobrazuje cíl pro tuky vedle bílkovin a sacharidů. Pokud si zapisujete jídla, všimněte si, zda váš tuk pochází hlavně z olejů, ořechů a ryb, nebo z smažených a balených potravin."
+		}
+	],
+	"sources": [
+		{
+			"label": "WHO: zdravá strava",
+			"url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+		},
+		{
+			"label": "Harvardská škola T. H. Chan: tuky a cholesterol",
+			"url": "https://nutritionsource.hsph.harvard.edu/what-should-you-eat/fats-and-cholesterol/"
+		}
+	]
+}

@@ -47,6 +47,24 @@ export const authGuard: CanActivateFn = async (_route, state) => {
 	return true;
 };
 
+/**
+ * Public pages inside the app layout (theories): open to everyone, but a signed-in user's account
+ * is loaded so the top bar and tabs show it. Never blocks, and does nothing on the server.
+ */
+export const accountIfSignedInGuard: CanActivateFn = async () => {
+	// inject() only works before the first await.
+	const accountService = inject(AccountService);
+	const user = await inject(AuthService).whenReady();
+
+	if (user) {
+		await accountService
+			.ensureLoaded(user)
+			.catch((error: unknown) => console.error(error));
+	}
+
+	return true;
+};
+
 /** Sign-in page: signed-in users skip straight into the app. */
 export const guestGuard: CanActivateFn = async () => {
 	const router = inject(Router);

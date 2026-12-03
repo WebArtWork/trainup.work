@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "The common claim",
+			"text": "Many people believe that anything eaten after a certain hour, such as 8 p.m., gets stored as fat. Your body keeps digesting and using energy at night, and weight change follows your total intake over days and weeks. The Harvard T.H. Chan School says that calorie intake and diet quality, among other factors, drive weight."
+		},
+		{
+			"title": "What the research says",
+			"text": "A 2015 review of nighttime eating found that large mixed meals eaten late have been linked with worse outcomes, especially in people who eat most of their food at night. It also found that small snacks of about 150 calories did not appear harmful and may help muscle protein building. The ISSN nutrient timing stand notes that 30–40 grams of casein before sleep can raise overnight muscle protein building."
+		},
+		{
+			"title": "Where late eating can backfire",
+			"text": "Late-night grazing in front of a screen, large heavy meals and sweet snacks can raise your daily total without you noticing. A big meal close to bedtime can also upset sleep, and poor sleep affects appetite."
+		},
+		{
+			"title": "Example",
+			"text": "If you train at 8 p.m., eating a proper dinner at 9:30 is sensible. A bowl of yogurt before bed is fine. A whole bag of chips on the sofa adds calories at any time of day."
+		},
+		{
+			"title": "Using TrainUp",
+			"text": "The meal log on the Nutrition page counts food from any hour toward your daily total, so use it to check the whole day. If late eating helps you reach your protein, keep it."
+		}
+	],
+	"sources": [
+		{
+			"label": "The health impact of nighttime eating: old and new perspectives",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/25859885/"
+		},
+		{
+			"label": "ISSN position stand: nutrient timing",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/"
+		},
+		{
+			"label": "Harvard T.H. Chan School: healthy weight",
+			"url": "https://nutritionsource.hsph.harvard.edu/healthy-weight/"
+		}
+	]
+}

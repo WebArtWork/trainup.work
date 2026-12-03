@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Wat het onderzoek zegt",
+			"text": "Het ISSN-positionstandpunt meldt dat cafeïne de sportprestatie consequent verbetert bij 3–6 mg/kg lichaamsmassa. Lagere doses, misschien al vanaf 2 mg/kg, kunnen nog steeds helpen. Het meest gebruikelijke moment is ongeveer 60 minuten voor het sporten, en cafeïnekauwgom werkt mogelijk sneller."
+		},
+		{
+			"title": "Te veel",
+			"text": "Het ISSN-standpunt zegt dat zeer hoge doses zoals 9 mg/kg een hoog aantal bijwerkingen met zich meebrengen en niet nodig zijn om het voordeel te krijgen. Trillen, een snelle hartslag, maagklachten en angst zijn de gebruikelijke klachten. Cafeïne werkt bij mensen verschillend, deels door genetica, dus begin laag en kijk hoe je reageert."
+		},
+		{
+			"title": "Slaap",
+			"text": "Cafeïne blijft uren in je lichaam, dus een late dosis kan je slaap verstoren, wat je herstel schaadt. Als je 's avonds traint, overweeg het dan over te slaan of een kleine hoeveelheid te nemen. Vraag eerst je arts als je zwanger bent, een hartaandoening hebt, hoge bloeddruk of angst."
+		},
+		{
+			"title": "Voorbeeld",
+			"text": "Iemand van 70 kg krijgt binnen het bereik van 3–6 mg/kg ongeveer 210–420 mg, wat ongeveer één of twee grote koffies is. Probeer eerst 2 mg/kg (ongeveer 140 mg) en houd bij hoe de training en je slaap verliepen."
+		},
+		{
+			"title": "Met TrainUp",
+			"text": "De Voedingspagina heeft een watertracker, en de Store-sectie Voeding toont dranken. Controleer het cafeïnegehalte op het etiket, want energiedranken en pre-workoutproducten verschillen sterk."
+		}
+	],
+	"sources": [
+		{
+			"label": "ISSN-positionstandpunt: cafeïne en sportprestatie",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7777221/"
+		},
+		{
+			"label": "Gezamenlijk standpunt over voeding en sportprestatie",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}

@@ -89,6 +89,32 @@
 					</ul>
 				}
 
+				@if (progress().length) {
+					<section class="surface mt-5 p-4" aria-labelledby="exercise-progress">
+						<div class="flex items-baseline justify-between gap-3">
+							<h2 id="exercise-progress" class="font-display text-xl text-[var(--c-text-strong)]" translate>
+								Ваші ваги
+							</h2>
+							<p class="text-sm text-[var(--c-text-muted)]">
+								<span translate>Рекорд</span> {{ bestKg() }} <span translate>кг</span>
+							</p>
+						</div>
+						<ul class="mt-3 divide-y divide-[var(--c-border)] text-sm">
+							@for (point of progress(); track point.date) {
+								<li class="flex justify-between gap-3 py-2">
+									<span class="text-[var(--c-text)]">{{ dateLabel(point.date) }}</span>
+									<span class="tabular-nums text-[var(--c-text-strong)]">
+										{{ point.topKg }} <span translate>кг</span>
+										@if (point.reps) {
+											× {{ point.reps }}
+										}
+									</span>
+								</li>
+							}
+						</ul>
+					</section>
+				}
+
 				@if (item.warnings.length) {
 					<ul
 						class="mt-4 flex flex-col gap-2 rounded-[var(--radius-card)] border-2 border-[var(--c-warning)] bg-[color:color-mix(in_srgb,var(--c-warning)_10%,var(--c-bg-secondary))] p-4"

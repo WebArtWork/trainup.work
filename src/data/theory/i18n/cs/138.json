@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Co obsahují",
+			"text": "Sportovní nápoje kombinují vodu, cukry a sodík. Sacharidy dodávají palivo a sodík pomáhá udržet tekutiny v těle. Společné stanovisko Akademie výživy a dietetiky, kanadských dietologů a ACSM se zabývá strategiemi doplňování tekutin a sacharidů u sportovců a propojuje potřebu s délkou a intenzitou cvičení."
+		},
+		{
+			"title": "Kdy pomáhají",
+			"text": "Nejužitečnější jsou při dlouhých tréninkech, náročném úsilí v horku nebo při velmi silném pocení. Stanovisko NATA k doplňování tekutin uvádí, že plán pití by měl odrážet ztráty potem, prostředí a délku cvičení. Pro trénink v posilovně do hodiny u většiny lidí stačí voda a normální jídlo po něm."
+		},
+		{
+			"title": "Na co si dát pozor",
+			"text": "Sportovní nápoje obsahují cukr a Světová zdravotnická organizace doporučuje udržet volné cukry pod 10 % denní energie. Pití velkého množství jakékoli tekutiny nad rámec žízně může zředit sodík v krvi, jak vysvětluje teorie o hydrataci. Pokud máte vysoký krevní tlak, onemocnění srdce nebo ledvin, poraďte se s lékařem, než začnete užívat elektrolytové produkty."
+		},
+		{
+			"title": "Příklad",
+			"text": "Na horké dvouhodinové túře nebo při dlouhém běhu si můžete vzít sportovní nápoj nebo přidat slanou svačinu. Při 45minutovém silovém tréninku pijete vodu, když máte žízeň."
+		},
+		{
+			"title": "Jak používat TrainUp",
+			"text": "Stránka Výživa má sledování vody a sekce Potraviny v Obchodu nabízí nápoje. Před nákupem zkontrolujte na etiketě cukr a sodík."
+		}
+	],
+	"sources": [
+		{
+			"label": "Stanovisko NATA: doplňování tekutin u fyzicky aktivních lidí",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5634236/"
+		},
+		{
+			"label": "Společné stanovisko k výživě a sportovnímu výkonu",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		},
+		{
+			"label": "WHO: zdravá strava",
+			"url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+		}
+	]
+}

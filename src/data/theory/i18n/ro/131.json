@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Antrenamentul vine primul",
+			"text": "Mâncarea susține creșterea musculară, dar antrenamentul de rezistență progresiv o declanșează. Poziția ACSM din 2026 privind antrenamentul de rezistență descrie cum antrenamentul construiește mușchi și forță la adulții sănătoși. Fără un stimul provocator, mâncarea în plus se transformă în grăsime corporală."
+		},
+		{
+			"title": "Proteine",
+			"text": "Poziția ISSN sugerează 1,4–2,0 g/kg pe zi pentru persoanele care fac sport. O meta-analiză din 2018 nu a găsit o creștere suplimentară a masei fără grăsime peste aproximativ 1,6 g/kg pe zi. Împarte-le în trei sau patru mese."
+		},
+		{
+			"title": "Energie",
+			"text": "Construirea țesutului necesită energie, așa că cei foarte slabi sau cei care ard mult au adesea dificultăți să câștige în greutate fără să mănânce mai mult. Un mic surplus este suficient, iar unul mare adaugă mai ales grăsime. Adaugă mâncare în pași mici, de exemplu o gustare în plus sau o porție mai mare de orez, și urmărește tendința greutății pe parcursul câtorva săptămâni."
+		},
+		{
+			"title": "Exemplu",
+			"text": "O persoană de 65 kg care se antrenează de patru ori pe săptămână păstrează proteinele în jur de 100–120 de grame pe zi, adaugă zilnic o gustare cu iaurt și banană și verifică faptul că greutatea ei crește doar puțin pe parcursul unei luni."
+		},
+		{
+			"title": "Folosirea TrainUp",
+			"text": "Folosește pagina Nutrition ca să vezi proteinele și caloriile pe fiecare masă, iar jurnalul greutății din Dashboard ca să urmărești tendința. Secțiunea Alimente din Store are opțiuni de proteine și gustări dacă e greu să încadrezi mâncare în plus."
+		}
+	],
+	"sources": [
+		{
+			"label": "Poziția ISSN: proteine și exercițiu",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+		},
+		{
+			"label": "Meta-analiză din 2018 despre suplimentarea cu proteine și antrenamentul de rezistență",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/28698222/"
+		},
+		{
+			"label": "Poziția ACSM din 2026",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/41843416/"
+		}
+	]
+}

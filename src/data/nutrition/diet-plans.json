@@ -1,0 +1,2269 @@
+{
+	"dietitians": [
+		{
+			"id": "female",
+			"title": "Дієтологиня TrainUp",
+			"bio": "Робить ставку на збалансоване харчування без жорстких заборон. Підбирає прості страви з доступних продуктів, щоб раціон було легко тримати щодня."
+		},
+		{
+			"id": "male",
+			"title": "Дієтолог TrainUp",
+			"bio": "Працює з раціонами для тих, хто тренується: рахує білок і калорії під конкретну ціль. Віддає перевагу ситній, звичній їжі, яку швидко готувати."
+		}
+	],
+	"foods": [
+		{
+			"id": "oats",
+			"name": "Вівсянка на воді",
+			"portion": "50 г сухої",
+			"kcal": 185,
+			"protein": 6,
+			"carbs": 30,
+			"fat": 3.5
+		},
+		{
+			"id": "buckwheat",
+			"name": "Гречка варена",
+			"portion": "150 г",
+			"kcal": 165,
+			"protein": 6,
+			"carbs": 31,
+			"fat": 1.5
+		},
+		{
+			"id": "rice",
+			"name": "Рис варений",
+			"portion": "150 г",
+			"kcal": 195,
+			"protein": 4,
+			"carbs": 42,
+			"fat": 0.5
+		},
+		{
+			"id": "potato",
+			"name": "Картопля відварна",
+			"portion": "200 г",
+			"kcal": 175,
+			"protein": 4,
+			"carbs": 38,
+			"fat": 0.5
+		},
+		{
+			"id": "pasta",
+			"name": "Макарони з твердих сортів варені",
+			"portion": "150 г",
+			"kcal": 235,
+			"protein": 8,
+			"carbs": 46,
+			"fat": 1.5
+		},
+		{
+			"id": "bread",
+			"name": "Хліб цільнозерновий",
+			"portion": "2 скибки (60 г)",
+			"kcal": 150,
+			"protein": 6,
+			"carbs": 26,
+			"fat": 2
+		},
+		{
+			"id": "egg",
+			"name": "Яйце варене",
+			"portion": "1 шт.",
+			"kcal": 75,
+			"protein": 6.5,
+			"carbs": 0.5,
+			"fat": 5
+		},
+		{
+			"id": "syrniki",
+			"name": "Сирники запечені",
+			"portion": "2 шт. (120 г)",
+			"kcal": 270,
+			"protein": 20,
+			"carbs": 24,
+			"fat": 10
+		},
+		{
+			"id": "cottage",
+			"name": "Кисломолочний сир 5%",
+			"portion": "100 г",
+			"kcal": 125,
+			"protein": 17,
+			"carbs": 3,
+			"fat": 5
+		},
+		{
+			"id": "cottage0",
+			"name": "Кисломолочний сир 0%",
+			"portion": "100 г",
+			"kcal": 90,
+			"protein": 18,
+			"carbs": 3.5,
+			"fat": 0.5
+		},
+		{
+			"id": "greek",
+			"name": "Грецький йогурт 2%",
+			"portion": "150 г",
+			"kcal": 110,
+			"protein": 14,
+			"carbs": 6,
+			"fat": 3
+		},
+		{
+			"id": "kefir",
+			"name": "Кефір 1%",
+			"portion": "250 мл",
+			"kcal": 100,
+			"protein": 8,
+			"carbs": 10,
+			"fat": 2.5
+		},
+		{
+			"id": "milk",
+			"name": "Молоко 2,5%",
+			"portion": "200 мл",
+			"kcal": 105,
+			"protein": 6.5,
+			"carbs": 9.5,
+			"fat": 5
+		},
+		{
+			"id": "chicken",
+			"name": "Куряче філе запечене",
+			"portion": "120 г",
+			"kcal": 190,
+			"protein": 37,
+			"carbs": 0,
+			"fat": 4.5
+		},
+		{
+			"id": "cutlet",
+			"name": "Котлета курина парова",
+			"portion": "100 г",
+			"kcal": 150,
+			"protein": 16,
+			"carbs": 6,
+			"fat": 6
+		},
+		{
+			"id": "turkey",
+			"name": "Філе індички запечене",
+			"portion": "120 г",
+			"kcal": 165,
+			"protein": 35,
+			"carbs": 0,
+			"fat": 2.5
+		},
+		{
+			"id": "beef",
+			"name": "Яловичина тушкована пісна",
+			"portion": "120 г",
+			"kcal": 235,
+			"protein": 33.5,
+			"carbs": 0,
+			"fat": 11
+		},
+		{
+			"id": "pork",
+			"name": "Свиняча вирізка запечена",
+			"portion": "120 г",
+			"kcal": 170,
+			"protein": 31,
+			"carbs": 0,
+			"fat": 4.5
+		},
+		{
+			"id": "hake",
+			"name": "Хек запечений",
+			"portion": "150 г",
+			"kcal": 150,
+			"protein": 31.5,
+			"carbs": 0,
+			"fat": 2.5
+		},
+		{
+			"id": "salmon",
+			"name": "Лосось запечений",
+			"portion": "120 г",
+			"kcal": 250,
+			"protein": 26.5,
+			"carbs": 0,
+			"fat": 15.5
+		},
+		{
+			"id": "herring",
+			"name": "Оселедець слабосолений",
+			"portion": "80 г",
+			"kcal": 160,
+			"protein": 14,
+			"carbs": 0,
+			"fat": 11
+		},
+		{
+			"id": "tuna",
+			"name": "Тунець консервований у власному соку",
+			"portion": "100 г",
+			"kcal": 110,
+			"protein": 25,
+			"carbs": 0,
+			"fat": 1
+		},
+		{
+			"id": "beans",
+			"name": "Квасоля варена",
+			"portion": "150 г",
+			"kcal": 190,
+			"protein": 13,
+			"carbs": 34,
+			"fat": 1
+		},
+		{
+			"id": "lentils",
+			"name": "Сочевиця варена",
+			"portion": "150 г",
+			"kcal": 175,
+			"protein": 13.5,
+			"carbs": 30,
+			"fat": 0.5
+		},
+		{
+			"id": "chickpeas",
+			"name": "Нут варений",
+			"portion": "150 г",
+			"kcal": 250,
+			"protein": 13.5,
+			"carbs": 41,
+			"fat": 4
+		},
+		{
+			"id": "tofu",
+			"name": "Тофу",
+			"portion": "120 г",
+			"kcal": 100,
+			"protein": 10,
+			"carbs": 2,
+			"fat": 5.5
+		},
+		{
+			"id": "hummus",
+			"name": "Хумус",
+			"portion": "50 г",
+			"kcal": 85,
+			"protein": 3,
+			"carbs": 6,
+			"fat": 5.5
+		},
+		{
+			"id": "borscht",
+			"name": "Борщ пісний",
+			"portion": "300 мл",
+			"kcal": 120,
+			"protein": 5,
+			"carbs": 15,
+			"fat": 4
+		},
+		{
+			"id": "cabbage",
+			"name": "Тушкована капуста",
+			"portion": "200 г",
+			"kcal": 120,
+			"protein": 4,
+			"carbs": 18,
+			"fat": 3.5
+		},
+		{
+			"id": "tomato",
+			"name": "Помідори",
+			"portion": "150 г",
+			"kcal": 35,
+			"protein": 1.5,
+			"carbs": 6,
+			"fat": 0.5
+		},
+		{
+			"id": "cucumber",
+			"name": "Огірки",
+			"portion": "150 г",
+			"kcal": 25,
+			"protein": 1,
+			"carbs": 5,
+			"fat": 0
+		},
+		{
+			"id": "broccoli",
+			"name": "Броколі на парі",
+			"portion": "150 г",
+			"kcal": 50,
+			"protein": 4,
+			"carbs": 8,
+			"fat": 0.5
+		},
+		{
+			"id": "zucchini",
+			"name": "Кабачок запечений",
+			"portion": "200 г",
+			"kcal": 50,
+			"protein": 2,
+			"carbs": 8,
+			"fat": 1.5
+		},
+		{
+			"id": "mixveg",
+			"name": "Овочі тушковані (перець, кабачок, морква)",
+			"portion": "200 г",
+			"kcal": 80,
+			"protein": 3,
+			"carbs": 12,
+			"fat": 2.5
+		},
+		{
+			"id": "apple",
+			"name": "Яблуко",
+			"portion": "1 середнє (180 г)",
+			"kcal": 85,
+			"protein": 0.5,
+			"carbs": 19,
+			"fat": 0.5
+		},
+		{
+			"id": "banana",
+			"name": "Банан",
+			"portion": "1 шт. (120 г без шкірки)",
+			"kcal": 105,
+			"protein": 1.5,
+			"carbs": 25,
+			"fat": 0.5
+		},
+		{
+			"id": "berries",
+			"name": "Ягоди (лохина, малина)",
+			"portion": "100 г",
+			"kcal": 50,
+			"protein": 1,
+			"carbs": 10,
+			"fat": 0.5
+		},
+		{
+			"id": "walnuts",
+			"name": "Волоські горіхи",
+			"portion": "20 г",
+			"kcal": 130,
+			"protein": 3,
+			"carbs": 3,
+			"fat": 12.5
+		},
+		{
+			"id": "almonds",
+			"name": "Мигдаль",
+			"portion": "20 г",
+			"kcal": 120,
+			"protein": 4,
+			"carbs": 4,
+			"fat": 10.5
+		},
+		{
+			"id": "pbutter",
+			"name": "Арахісова паста",
+			"portion": "20 г",
+			"kcal": 125,
+			"protein": 5,
+			"carbs": 3.5,
+			"fat": 10
+		},
+		{
+			"id": "olive",
+			"name": "Оливкова олія",
+			"portion": "1 ст. л. (10 мл)",
+			"kcal": 90,
+			"protein": 0,
+			"carbs": 0,
+			"fat": 10
+		},
+		{
+			"id": "cheese",
+			"name": "Твердий сир",
+			"portion": "30 г",
+			"kcal": 105,
+			"protein": 7.5,
+			"carbs": 0.5,
+			"fat": 8.5
+		},
+		{
+			"id": "feta",
+			"name": "Бринза",
+			"portion": "40 г",
+			"kcal": 105,
+			"protein": 6,
+			"carbs": 1,
+			"fat": 8.5
+		},
+		{
+			"id": "smetana",
+			"name": "Сметана 15%",
+			"portion": "1 ст. л. (20 г)",
+			"kcal": 30,
+			"protein": 0.5,
+			"carbs": 0.5,
+			"fat": 3
+		},
+		{
+			"id": "honey",
+			"name": "Мед",
+			"portion": "1 ст. л. (20 г)",
+			"kcal": 60,
+			"protein": 0,
+			"carbs": 16,
+			"fat": 0
+		},
+		{
+			"id": "saladoil",
+			"name": "Салат з олією",
+			"portion": "200 г салату + 5 мл олії",
+			"kcal": 90,
+			"protein": 2,
+			"carbs": 8,
+			"fat": 5.5
+		},
+		{
+			"id": "avocado",
+			"name": "Авокадо",
+			"portion": "півплода (70 г)",
+			"kcal": 115,
+			"protein": 1.5,
+			"carbs": 6,
+			"fat": 10.5
+		}
+	],
+	"plans": [
+		{
+			"id": "female-lose-1650",
+			"dietitian": "female",
+			"goal": "lose",
+			"title": "Легке схуднення, близько 1650 ккал",
+			"summary": "Для тих, хто хоче поступово скинути вагу без голоду. Багато білка, овочів і цільних круп, а порції помірні, тож ситість зберігається цілий день.",
+			"tips": [
+				"Пийте не менше 1,5–2 л води на день, а склянку перед обідом.",
+				"Овочі додавайте до кожного обіду та вечері: вони дають об’єм без зайвих калорій.",
+				"Олію відміряйте ложкою, а не на око: саме в ній найчастіше ховаються зайві калорії.",
+				"Вечеряйте за 2–3 години до сну."
+			],
+			"days": [
+				{
+					"breakfast": [
+						{
+							"food": "egg",
+							"qty": 2
+						},
+						{
+							"food": "bread",
+							"qty": 1
+						},
+						{
+							"food": "tomato",
+							"qty": 1
+						}
+					],
+					"lunch": [
+						{
+							"food": "chicken",
+							"qty": 1
+						},
+						{
+							"food": "buckwheat",
+							"qty": 1.5
+						},
+						{
+							"food": "saladoil",
+							"qty": 1
+						}
+					],
+					"dinner": [
+						{
+							"food": "hake",
+							"qty": 1
+						},
+						{
+							"food": "potato",
+							"qty": 1.5
+						},
+						{
+							"food": "broccoli",
+							"qty": 1
+						},
+						{
+							"food": "olive",
+							"qty": 1
+						}
+					],
+					"snack": [
+						{
+							"food": "greek",
+							"qty": 1
+						},
+						{
+							"food": "almonds",
+							"qty": 1
+						}
+					]
+				},
+				{
+					"breakfast": [
+						{
+							"food": "cottage",
+							"qty": 1.5
+						},
+						{
+							"food": "berries",
+							"qty": 1
+						},
+						{
+							"food": "bread",
+							"qty": 1
+						}
+					],
+					"lunch": [
+						{
+							"food": "borscht",
+							"qty": 1
+						},
+						{
+							"food": "turkey",
+							"qty": 1
+						},
+						{
+							"food": "buckwheat",
+							"qty": 1
+						},
+						{
+							"food": "cucumber",
+							"qty": 1
+						}
+					],
+					"dinner": [
+						{
+							"food": "salmon",
+							"qty": 1
+						},
+						{
+							"food": "rice",
+							"qty": 1
+						},
+						{
+							"food": "saladoil",
+							"qty": 1
+						},
+						{
+							"food": "mixveg",
+							"qty": 1
+						}
+					],
+					"snack": [
+						{
+							"food": "apple",
+							"qty": 1
+						},
+						{
+							"food": "cheese",
+							"qty": 1
+						}
+					]
+				},
+				{
+					"breakfast": [
+						{
+							"food": "oats",
+							"qty": 1
+						},
+						{
+							"food": "greek",
+							"qty": 1
+						},
+						{
+							"food": "banana",
+							"qty": 1
+						}
+					],
+					"lunch": [
+						{
+							"food": "tuna",
+							"qty": 1.5
+						},
+						{
+							"food": "pasta",
+							"qty": 1
+						},
+						{
+							"food": "tomato",
+							"qty": 1
+						},
+						{
+							"food": "olive",
+							"qty": 0.5
+						}
+					],
+					"dinner": [
+						{
+							"food": "beef",
+							"qty": 1
+						},
+						{
+							"food": "cabbage",
+							"qty": 1.5
+						},
+						{
+							"food": "saladoil",
+							"qty": 1
+						}
+					],
+					"snack": [
+						{
+							"food": "cottage0",
+							"qty": 1
+						},
+						{
+							"food": "walnuts",
+							"qty": 1
+						}
+					]
+				},
+				{
+					"breakfast": [
+						{
+							"food": "egg",
+							"qty": 2
+						},
+						{
+							"food": "bread",
+							"qty": 1
+						},
+						{
+							"food": "avocado",
+							"qty": 1
+						}
+					],
+					"lunch": [
+						{
+							"food": "lentils",
+							"qty": 1.5
+						},
+						{
+							"food": "chicken",
+							"qty": 1
+						},
+						{
+							"food": "saladoil",
+							"qty": 1
+						}
+					],
+					"dinner": [
+						{
+							"food": "pork",
+							"qty": 1
+						},
+						{
+							"food": "potato",
+							"qty": 1
+						},
+						{
+							"food": "broccoli",
+							"qty": 1
+						},
+						{
+							"food": "olive",
+							"qty": 1
+						}
+					],
+					"snack": [
+						{
+							"food": "kefir",
+							"qty": 1
+						},
+						{
+							"food": "almonds",
+							"qty": 1
+						}
+					]
+				},
+				{
+					"breakfast": [
+						{
+							"food": "syrniki",
+							"qty": 1
+						},
+						{
+							"food": "berries",
+							"qty": 1
+						},
+						{
+							"food": "smetana",
+							"qty": 1
+						}
+					],
+					"lunch": [
+						{
+							"food": "borscht",
+							"qty": 1
+						},
+						{
+							"food": "cutlet",
+							"qty": 1.5
+						},
+						{
+							"food": "buckwheat",
+							"qty": 1
+						},
+						{
+							"food": "tomato",
+							"qty": 1
+						}
+					],
+					"dinner": [
+						{
+							"food": "hake",
+							"qty": 1
+						},
+						{
+							"food": "rice",
+							"qty": 1.5
+						},
+						{
+							"food": "mixveg",
+							"qty": 1
+						},
+						{
+							"food": "olive",
+							"qty": 0.5
+						}
+					],
+					"snack": [
+						{
+							"food": "greek",
+							"qty": 1
+						},
+						{
+							"food": "banana",
+							"qty": 1
+						}
+					]
+				},
+				{
+					"breakfast": [
+						{
+							"food": "oats",
+							"qty": 1
+						},
+						{
+							"food": "greek",
+							"qty": 1
+						},
+						{
+							"food": "berries",
+							"qty": 1
+						}
+					],
+					"lunch": [
+						{
+							"food": "chicken",
+							"qty": 1
+						},
+						{
+							"food": "rice",
+							"qty": 1
+						},
+						{
+							"food": "broccoli",
+							"qty": 1
+						},
+						{
+							"food": "saladoil",
+							"qty": 1
+						}
+					],
+					"dinner": [
+						{
+							"food": "salmon",
+							"qty": 1
+						},
+						{
+							"food": "potato",
+							"qty": 1.5
+						},
+						{
+							"food": "cucumber",
+							"qty": 1
+						},
+						{
+							"food": "tomato",
+							"qty": 1
+						}
+					],
+					"snack": [
+						{
+							"food": "egg",
+							"qty": 2
+						},
+						{
+							"food": "apple",
+							"qty": 1
+						}
+					]
+				},
+				{
+					"breakfast": [
+						{
+							"food": "egg",
+							"qty": 3
+						},
+						{
+							"food": "bread",
+							"qty": 1
+						},
+						{
+							"food": "cucumber",
+							"qty": 1
+						},
+						{
+							"food": "tomato",
+							"qty": 1
+						}
+					],
+					"lunch": [
+						{
+							"food": "turkey",
+							"qty": 1
+						},
+						{
+							"food": "pasta",
+							"qty": 1
+						},
+						{
+							"food": "mixveg",
+							"qty": 1
+						},
+						{
+							"food": "olive",
+							"qty": 0.5
+						}
+					],
+					"dinner": [
+						{
+							"food": "chicken",
+							"qty": 1
+						},
+						{
+							"food": "potato",
+							"qty": 1
+						},
+						{
+							"food": "cabbage",
+							"qty": 1
+						}
+					],
+					"snack": [
+						{
+							"food": "cottage",
+							"qty": 1
+						},
+						{
+							"food": "berries",
+							"qty": 1
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "female-mediterranean-2050",
+			"dietitian": "female",
+			"goal": "maintain",
+			"title": "Середземноморське меню для підтримки ваги",
+			"summary": "Для тих, хто хоче тримати вагу й почуватися бадьоро. Основа раціону: риба, бобові, овочі, оливкова олія та горіхи.",
+			"tips": [
+				"Рибу їжте 2–3 рази на тиждень: лосось, хек або оселедець.",
+				"Бобові (нут, сочевиця, квасоля) легко замінюють м’ясо в обід.",
+				"Оливкову олію додавайте до свіжих страв, а замість смаження обирайте запікання чи тушкування.",
+				"Не пропускайте сніданок: він допомагає уникнути перекусів солодким."
+			],
+			"days": [
+				{
+					"breakfast": [
+						{
+							"food": "oats",
+							"qty": 1
+						},
+						{
+							"food": "greek",
+							"qty": 1
+						},
+						{
+							"food": "berries",
+							"qty": 1
+						},
+						{
+							"food": "walnuts",
+							"qty": 1
+						}
+					],
+					"lunch": [
+						{
+							"food": "chickpeas",
+							"qty": 1.5
+						},
+						{
+							"food": "saladoil",
+							"qty": 1.5
+						},
+						{
+							"food": "feta",
+							"qty": 1
+						},
+						{
+							"food": "bread",
+							"qty": 1
+						}
+					],
+					"dinner": [
+						{
+							"food": "salmon",
+							"qty": 1
+						},
+						{
+							"food": "rice",
+							"qty": 1.5
+						},
+						{
+							"food": "zucchini",
+							"qty": 1
+						},
+						{
+							"food": "olive",
+							"qty": 0.5
+						}
+					],
+					"snack": [
+						{
+							"food": "apple",
+							"qty": 1
+						},
+						{
+							"food": "almonds",
+							"qty": 1
+						}
+					]
+				},
+				{
+					"breakfast": [
+						{
+							"food": "egg",
+							"qty": 2
+						},
+						{
+							"food": "bread",
+							"qty": 2
+						},
+						{
+							"food": "avocado",
+							"qty": 1
+						},
+						{
+							"food": "tomato",
+							"qty": 1
+						}
+					],
+					"lunch": [
+						{
+							"food": "hake",
+							"qty": 1.5
+						},
+						{
+							"food": "potato",
+							"qty": 1.5
+						},
+						{
+							"food": "saladoil",
+							"qty": 1
+						},
+						{
+							"food": "olive",
+							"qty": 1
+						}
+					],
+					"dinner": [
+						{
+							"food": "beans",
+							"qty": 1.5
+						},
+						{
+							"food": "mixveg",
+							"qty": 1
+						},
+						{
+							"food": "tofu",
+							"qty": 1
+						},
+						{
+							"food": "bread",
+							"qty": 1
+						}
+					],
+					"snack": [
+						{
+							"food": "hummus",
+							"qty": 1
+						},
+						{
+							"food": "walnuts",
+							"qty": 1
+						}
+					]
+				},
+				{
+					"breakfast": [
+						{
+							"food": "cottage",
+							"qty": 1.5
+						},
+						{
+							"food": "berries",
+							"qty": 1
+						},
+						{
+							"food": "honey",
+							"qty": 1
+						},
+						{
+							"food": "bread",
+							"qty": 2
+						}
+					],
+					"lunch": [
+						{
+							"food": "tuna",
+							"qty": 1.5
+						},
+						{
+							"food": "pasta",
+							"qty": 1.5
+						},
+						{
+							"food": "tomato",
+							"qty": 1
+						},
+						{
+							"food": "saladoil",
+							"qty": 1.5
+						}
+					],
+					"dinner": [
+						{
+							"food": "turkey",
+							"qty": 1
+						},
+						{
+							"food": "buckwheat",
+							"qty": 1.5
+						},
+						{
+							"food": "mixveg",
+							"qty": 1.5
+						},
+						{
+							"food": "olive",
+							"qty": 0.5
+						}
+					],
+					"snack": [
+						{
+							"food": "greek",
+							"qty": 1
+						},
+						{
+							"food": "almonds",
+							"qty": 1
+						}
+					]
+				},
+				{
+					"breakfast": [
+						{
+							"food": "oats",
+							"qty": 1
+						},
+						{
+							"food": "milk",
+							"qty": 1
+						},
+						{
+							"food": "banana",
+							"qty": 1
+						},
+						{
+							"food": "walnuts",
+							"qty": 1
+						}
+					],
+					"lunch": [
+						{
+							"food": "herring",
+							"qty": 1
+						},
+						{
+							"food": "potato",
+							"qty": 1.5
+						},
+						{
+							"food": "saladoil",
+							"qty": 1
+						},
+						{
+							"food": "bread",
+							"qty": 1
+						}
+					],
+					"dinner": [
+						{
+							"food": "lentils",
+							"qty": 1.5
+						},
+						{
+							"food": "zucchini",
+							"qty": 1
+						},
+						{
+							"food": "chicken",
+							"qty": 1
+						},
+						{
+							"food": "olive",
+							"qty": 1
+						}
+					],
+					"snack": [
+						{
+							"food": "greek",
+							"qty": 1.5
+						},
+						{
+							"food": "almonds",
+							"qty": 1
+						}
+					]
+				},
+				{
+					"breakfast": [
+						{
+							"food": "egg",
+							"qty": 3
+						},
+						{
+							"food": "bread",
+							"qty": 1
+						},
+						{
+							"food": "feta",
+							"qty": 1
+						},
+						{
+							"food": "cucumber",
+							"qty": 1
+						}
+					],
+					"lunch": [
+						{
+							"food": "chickpeas",
+							"qty": 1.5
+						},
+						{
+							"food": "saladoil",
+							"qty": 1
+						},
+						{
+							"food": "hummus",
+							"qty": 1
+						},
+						{
+							"food": "bread",
+							"qty": 1
+						}
+					],
+					"dinner": [
+						{
+							"food": "hake",
+							"qty": 1.5
+						},
+						{
+							"food": "rice",
+							"qty": 1.5
+						},
+						{
+							"food": "broccoli",
+							"qty": 1
+						},
+						{
+							"food": "olive",
+							"qty": 0.5
+						}
+					],
+					"snack": [
+						{
+							"food": "banana",
+							"qty": 1
+						},
+						{
+							"food": "walnuts",
+							"qty": 1
+						}
+					]
+				},
+				{
+					"breakfast": [
+						{
+							"food": "greek",
+							"qty": 1.5
+						},
+						{
+							"food": "oats",
+							"qty": 1
+						},
+						{
+							"food": "honey",
+							"qty": 1
+						},
+						{
+							"food": "berries",
+							"qty": 1
+						}
+					],
+					"lunch": [
+						{
+							"food": "salmon",
+							"qty": 1
+						},
+						{
+							"food": "rice",
+							"qty": 1.5
+						},
+						{
+							"food": "saladoil",
+							"qty": 1
+						},
+						{
+							"food": "bread",
+							"qty": 1
+						}
+					],
+					"dinner": [
+						{
+							"food": "lentils",
+							"qty": 1.5
+						},
+						{
+							"food": "mixveg",
+							"qty": 1.5
+						},
+						{
+							"food": "cheese",
+							"qty": 1
+						},
+						{
+							"food": "olive",
+							"qty": 1
+						}
+					],
+					"snack": [
+						{
+							"food": "hummus",
+							"qty": 1
+						},
+						{
+							"food": "bread",
+							"qty": 1
+						}
+					]
+				},
+				{
+					"breakfast": [
+						{
+							"food": "egg",
+							"qty": 3
+						},
+						{
+							"food": "bread",
+							"qty": 1
+						},
+						{
+							"food": "avocado",
+							"qty": 1
+						},
+						{
+							"food": "tomato",
+							"qty": 1
+						}
+					],
+					"lunch": [
+						{
+							"food": "tuna",
+							"qty": 1.5
+						},
+						{
+							"food": "pasta",
+							"qty": 1.5
+						},
+						{
+							"food": "saladoil",
+							"qty": 1.5
+						}
+					],
+					"dinner": [
+						{
+							"food": "chickpeas",
+							"qty": 1
+						},
+						{
+							"food": "hake",
+							"qty": 1
+						},
+						{
+							"food": "mixveg",
+							"qty": 1
+						},
+						{
+							"food": "bread",
+							"qty": 1
+						}
+					],
+					"snack": [
+						{
+							"food": "banana",
+							"qty": 1
+						},
+						{
+							"food": "walnuts",
+							"qty": 1
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "male-gain-2900",
+			"dietitian": "male",
+			"goal": "gain",
+			"title": "Набір маси, близько 2900 ккал",
+			"summary": "Для тих, хто тренується з обтяженнями й хоче додати м’язову масу. Достатньо білка та складних вуглеводів, щоб відновлюватися й рости.",
+			"tips": [
+				"Розподіляйте білок на 4 прийоми їжі по 30–45 г.",
+				"Основний вуглеводний прийом з’їдайте за 1–2 години до тренування.",
+				"Після тренування додайте порцію сиру або йогурту з фруктом.",
+				"Зважуйтеся раз на тиждень вранці: оптимальний набір складає 0,25–0,5 кг на тиждень."
+			],
+			"days": [
+				{
+					"breakfast": [
+						{
+							"food": "oats",
+							"qty": 2
+						},
+						{
+							"food": "milk",
+							"qty": 1.5
+						},
+						{
+							"food": "egg",
+							"qty": 2
+						},
+						{
+							"food": "pbutter",
+							"qty": 1
+						}
+					],
+					"lunch": [
+						{
+							"food": "chicken",
+							"qty": 1.5
+						},
+						{
+							"food": "rice",
+							"qty": 2
+						},
+						{
+							"food": "saladoil",
+							"qty": 1.5
+						}
+					],
+					"dinner": [
+						{
+							"food": "beef",
+							"qty": 1.5
+						},
+						{
+							"food": "potato",
+							"qty": 2.5
+						},
+						{
+							"food": "mixveg",
+							"qty": 1
+						},
+						{
+							"food": "olive",
+							"qty": 0.5
+						}
+					],
+					"snack": [
+						{
+							"food": "cottage",
+							"qty": 2
+						},
+						{
+							"food": "walnuts",
+							"qty": 1
+						}
+					]
+				},
+				{
+					"breakfast": [
+						{
+							"food": "egg",
+							"qty": 3
+						},
+						{
+							"food": "bread",
+							"qty": 2
+						},
+						{
+							"food": "cheese",
+							"qty": 1
+						},
+						{
+							"food": "avocado",
+							"qty": 1
+						}
+					],
+					"lunch": [
+						{
+							"food": "borscht",
+							"qty": 1.5
+						},
+						{
+							"food": "pork",
+							"qty": 1.5
+						},
+						{
+							"food": "buckwheat",
+							"qty": 2.5
+						},
+						{
+							"food": "saladoil",
+							"qty": 1
+						}
+					],
+					"dinner": [
+						{
+							"food": "salmon",
+							"qty": 1.5
+						},
+						{
+							"food": "rice",
+							"qty": 2
+						},
+						{
+							"food": "broccoli",
+							"qty": 1
+						},
+						{
+							"food": "olive",
+							"qty": 1
+						}
+					],
+					"snack": [
+						{
+							"food": "greek",
+							"qty": 2
+						},
+						{
+							"food": "banana",
+							"qty": 1
+						}
+					]
+				},
+				{
+					"breakfast": [
+						{
+							"food": "syrniki",
+							"qty": 2
+						},
+						{
+							"food": "berries",
+							"qty": 1
+						},
+						{
+							"food": "honey",
+							"qty": 1
+						},
+						{
+							"food": "banana",
+							"qty": 1
+						}
+					],
+					"lunch": [
+						{
+							"food": "turkey",
+							"qty": 1.5
+						},
+						{
+							"food": "pasta",
+							"qty": 2.5
+						},
+						{
+							"food": "saladoil",
+							"qty": 1
+						},
+						{
+							"food": "cheese",
+							"qty": 1
+						}
+					],
+					"dinner": [
+						{
+							"food": "chicken",
+							"qty": 1.5
+						},
+						{
+							"food": "potato",
+							"qty": 2
+						},
+						{
+							"food": "cabbage",
+							"qty": 1
+						},
+						{
+							"food": "olive",
+							"qty": 1
+						}
+					],
+					"snack": [
+						{
+							"food": "kefir",
+							"qty": 2
+						},
+						{
+							"food": "pbutter",
+							"qty": 1
+						}
+					]
+				},
+				{
+					"breakfast": [
+						{
+							"food": "oats",
+							"qty": 2
+						},
+						{
+							"food": "greek",
+							"qty": 1
+						},
+						{
+							"food": "walnuts",
+							"qty": 1
+						},
+						{
+							"food": "egg",
+							"qty": 2
+						}
+					],
+					"lunch": [
+						{
+							"food": "beef",
+							"qty": 1.5
+						},
+						{
+							"food": "rice",
+							"qty": 2.5
+						},
+						{
+							"food": "mixveg",
+							"qty": 1.5
+						},
+						{
+							"food": "olive",
+							"qty": 0.5
+						}
+					],
+					"dinner": [
+						{
+							"food": "hake",
+							"qty": 2
+						},
+						{
+							"food": "potato",
+							"qty": 2
+						},
+						{
+							"food": "saladoil",
+							"qty": 1
+						},
+						{
+							"food": "olive",
+							"qty": 0.5
+						}
+					],
+					"snack": [
+						{
+							"food": "cottage",
+							"qty": 2
+						},
+						{
+							"food": "almonds",
+							"qty": 1
+						}
+					]
+				},
+				{
+					"breakfast": [
+						{
+							"food": "egg",
+							"qty": 3
+						},
+						{
+							"food": "bread",
+							"qty": 2
+						},
+						{
+							"food": "cottage",
+							"qty": 1
+						},
+						{
+							"food": "banana",
+							"qty": 1
+						}
+					],
+					"lunch": [
+						{
+							"food": "chicken",
+							"qty": 2
+						},
+						{
+							"food": "buckwheat",
+							"qty": 2.5
+						},
+						{
+							"food": "tomato",
+							"qty": 1
+						},
+						{
+							"food": "saladoil",
+							"qty": 1
+						}
+					],
+					"dinner": [
+						{
+							"food": "pork",
+							"qty": 1.5
+						},
+						{
+							"food": "potato",
+							"qty": 2.5
+						},
+						{
+							"food": "cabbage",
+							"qty": 1
+						},
+						{
+							"food": "olive",
+							"qty": 0.5
+						}
+					],
+					"snack": [
+						{
+							"food": "greek",
+							"qty": 2
+						},
+						{
+							"food": "pbutter",
+							"qty": 1
+						}
+					]
+				},
+				{
+					"breakfast": [
+						{
+							"food": "oats",
+							"qty": 2
+						},
+						{
+							"food": "milk",
+							"qty": 1.5
+						},
+						{
+							"food": "egg",
+							"qty": 2
+						},
+						{
+							"food": "pbutter",
+							"qty": 1
+						}
+					],
+					"lunch": [
+						{
+							"food": "salmon",
+							"qty": 1.5
+						},
+						{
+							"food": "rice",
+							"qty": 2.5
+						},
+						{
+							"food": "broccoli",
+							"qty": 1.5
+						},
+						{
+							"food": "olive",
+							"qty": 0.5
+						}
+					],
+					"dinner": [
+						{
+							"food": "turkey",
+							"qty": 2
+						},
+						{
+							"food": "pasta",
+							"qty": 1.5
+						},
+						{
+							"food": "tomato",
+							"qty": 1
+						},
+						{
+							"food": "mixveg",
+							"qty": 1
+						}
+					],
+					"snack": [
+						{
+							"food": "cottage",
+							"qty": 1.5
+						},
+						{
+							"food": "walnuts",
+							"qty": 1
+						}
+					]
+				},
+				{
+					"breakfast": [
+						{
+							"food": "egg",
+							"qty": 3
+						},
+						{
+							"food": "bread",
+							"qty": 2
+						},
+						{
+							"food": "cheese",
+							"qty": 1
+						},
+						{
+							"food": "banana",
+							"qty": 1
+						}
+					],
+					"lunch": [
+						{
+							"food": "lentils",
+							"qty": 1.5
+						},
+						{
+							"food": "chicken",
+							"qty": 1.5
+						},
+						{
+							"food": "rice",
+							"qty": 1.5
+						},
+						{
+							"food": "saladoil",
+							"qty": 1
+						}
+					],
+					"dinner": [
+						{
+							"food": "beef",
+							"qty": 1.5
+						},
+						{
+							"food": "potato",
+							"qty": 2
+						},
+						{
+							"food": "cabbage",
+							"qty": 1
+						},
+						{
+							"food": "olive",
+							"qty": 0.5
+						}
+					],
+					"snack": [
+						{
+							"food": "greek",
+							"qty": 2
+						},
+						{
+							"food": "almonds",
+							"qty": 1
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "male-lose-2150",
+			"dietitian": "male",
+			"goal": "lose",
+			"title": "Схуднення на білку, близько 2150 ккал",
+			"summary": "Для чоловіків, які хочуть втратити жир і зберегти м’язи. Багато білка та ситних продуктів, а дефіцит калорій помірний.",
+			"tips": [
+				"Починайте обід з овочів або супу: так легше не переїсти.",
+				"Тримайте вдома готові білкові перекуси: сир, йогурт, варені яйця.",
+				"Солодкі напої замініть водою або несолодким чаєм.",
+				"Продовжуйте силові тренування, щоб втрачати жир, а не м’язи."
+			],
+			"days": [
+				{
+					"breakfast": [
+						{
+							"food": "egg",
+							"qty": 3
+						},
+						{
+							"food": "bread",
+							"qty": 2
+						},
+						{
+							"food": "tomato",
+							"qty": 1
+						}
+					],
+					"lunch": [
+						{
+							"food": "chicken",
+							"qty": 1.5
+						},
+						{
+							"food": "buckwheat",
+							"qty": 1.5
+						},
+						{
+							"food": "saladoil",
+							"qty": 1
+						}
+					],
+					"dinner": [
+						{
+							"food": "hake",
+							"qty": 1.5
+						},
+						{
+							"food": "potato",
+							"qty": 2
+						},
+						{
+							"food": "broccoli",
+							"qty": 1
+						},
+						{
+							"food": "olive",
+							"qty": 0.5
+						}
+					],
+					"snack": [
+						{
+							"food": "greek",
+							"qty": 1.5
+						},
+						{
+							"food": "almonds",
+							"qty": 1
+						}
+					]
+				},
+				{
+					"breakfast": [
+						{
+							"food": "cottage",
+							"qty": 2
+						},
+						{
+							"food": "berries",
+							"qty": 1
+						},
+						{
+							"food": "bread",
+							"qty": 2
+						}
+					],
+					"lunch": [
+						{
+							"food": "borscht",
+							"qty": 1.5
+						},
+						{
+							"food": "turkey",
+							"qty": 1.5
+						},
+						{
+							"food": "buckwheat",
+							"qty": 1
+						},
+						{
+							"food": "cucumber",
+							"qty": 1
+						}
+					],
+					"dinner": [
+						{
+							"food": "salmon",
+							"qty": 1
+						},
+						{
+							"food": "rice",
+							"qty": 1.5
+						},
+						{
+							"food": "mixveg",
+							"qty": 1
+						},
+						{
+							"food": "saladoil",
+							"qty": 1
+						}
+					],
+					"snack": [
+						{
+							"food": "apple",
+							"qty": 1
+						},
+						{
+							"food": "cottage0",
+							"qty": 1.5
+						}
+					]
+				},
+				{
+					"breakfast": [
+						{
+							"food": "oats",
+							"qty": 1.5
+						},
+						{
+							"food": "greek",
+							"qty": 1
+						},
+						{
+							"food": "banana",
+							"qty": 1
+						},
+						{
+							"food": "egg",
+							"qty": 1
+						}
+					],
+					"lunch": [
+						{
+							"food": "tuna",
+							"qty": 1.5
+						},
+						{
+							"food": "pasta",
+							"qty": 1.5
+						},
+						{
+							"food": "tomato",
+							"qty": 1
+						},
+						{
+							"food": "olive",
+							"qty": 0.5
+						}
+					],
+					"dinner": [
+						{
+							"food": "beef",
+							"qty": 1.5
+						},
+						{
+							"food": "cabbage",
+							"qty": 1.5
+						},
+						{
+							"food": "potato",
+							"qty": 1
+						}
+					],
+					"snack": [
+						{
+							"food": "cottage0",
+							"qty": 1.5
+						},
+						{
+							"food": "walnuts",
+							"qty": 1
+						}
+					]
+				},
+				{
+					"breakfast": [
+						{
+							"food": "egg",
+							"qty": 3
+						},
+						{
+							"food": "bread",
+							"qty": 1
+						},
+						{
+							"food": "avocado",
+							"qty": 1
+						}
+					],
+					"lunch": [
+						{
+							"food": "lentils",
+							"qty": 2
+						},
+						{
+							"food": "chicken",
+							"qty": 1.5
+						},
+						{
+							"food": "saladoil",
+							"qty": 1
+						}
+					],
+					"dinner": [
+						{
+							"food": "pork",
+							"qty": 1.5
+						},
+						{
+							"food": "potato",
+							"qty": 2
+						},
+						{
+							"food": "broccoli",
+							"qty": 1
+						},
+						{
+							"food": "olive",
+							"qty": 1
+						}
+					],
+					"snack": [
+						{
+							"food": "kefir",
+							"qty": 1
+						},
+						{
+							"food": "cottage0",
+							"qty": 1.5
+						}
+					]
+				},
+				{
+					"breakfast": [
+						{
+							"food": "syrniki",
+							"qty": 1.5
+						},
+						{
+							"food": "berries",
+							"qty": 1
+						},
+						{
+							"food": "smetana",
+							"qty": 1
+						}
+					],
+					"lunch": [
+						{
+							"food": "borscht",
+							"qty": 1.5
+						},
+						{
+							"food": "chicken",
+							"qty": 1.5
+						},
+						{
+							"food": "buckwheat",
+							"qty": 1.5
+						},
+						{
+							"food": "tomato",
+							"qty": 1
+						}
+					],
+					"dinner": [
+						{
+							"food": "hake",
+							"qty": 1.5
+						},
+						{
+							"food": "rice",
+							"qty": 1.5
+						},
+						{
+							"food": "mixveg",
+							"qty": 1.5
+						},
+						{
+							"food": "olive",
+							"qty": 0.5
+						}
+					],
+					"snack": [
+						{
+							"food": "greek",
+							"qty": 1.5
+						},
+						{
+							"food": "cheese",
+							"qty": 1
+						}
+					]
+				},
+				{
+					"breakfast": [
+						{
+							"food": "oats",
+							"qty": 1.5
+						},
+						{
+							"food": "greek",
+							"qty": 1
+						},
+						{
+							"food": "berries",
+							"qty": 1
+						},
+						{
+							"food": "egg",
+							"qty": 1
+						}
+					],
+					"lunch": [
+						{
+							"food": "chicken",
+							"qty": 1.5
+						},
+						{
+							"food": "rice",
+							"qty": 2
+						},
+						{
+							"food": "broccoli",
+							"qty": 1
+						},
+						{
+							"food": "saladoil",
+							"qty": 1
+						}
+					],
+					"dinner": [
+						{
+							"food": "salmon",
+							"qty": 1
+						},
+						{
+							"food": "potato",
+							"qty": 1.5
+						},
+						{
+							"food": "cucumber",
+							"qty": 1
+						},
+						{
+							"food": "tomato",
+							"qty": 1
+						}
+					],
+					"snack": [
+						{
+							"food": "egg",
+							"qty": 2
+						},
+						{
+							"food": "cottage0",
+							"qty": 1.5
+						}
+					]
+				},
+				{
+					"breakfast": [
+						{
+							"food": "egg",
+							"qty": 3
+						},
+						{
+							"food": "bread",
+							"qty": 1
+						},
+						{
+							"food": "cucumber",
+							"qty": 1
+						},
+						{
+							"food": "tomato",
+							"qty": 1
+						}
+					],
+					"lunch": [
+						{
+							"food": "turkey",
+							"qty": 1.5
+						},
+						{
+							"food": "pasta",
+							"qty": 1.5
+						},
+						{
+							"food": "mixveg",
+							"qty": 1
+						},
+						{
+							"food": "olive",
+							"qty": 0.5
+						}
+					],
+					"dinner": [
+						{
+							"food": "chicken",
+							"qty": 1.5
+						},
+						{
+							"food": "potato",
+							"qty": 2
+						},
+						{
+							"food": "cabbage",
+							"qty": 1
+						}
+					],
+					"snack": [
+						{
+							"food": "cottage",
+							"qty": 1.5
+						},
+						{
+							"food": "berries",
+							"qty": 1
+						}
+					]
+				}
+			]
+		}
+	]
+}

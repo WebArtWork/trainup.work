@@ -1,0 +1,38 @@
+{
+	"sections": [
+		{
+			"title": "Mușchi și proteine",
+			"text": "Un studiu din 2021 a constatat că o dietă vegetală bogată în proteine (aproximativ 1,6 g/kg pe zi, cu proteină de soia) a susținut câștigurile de forță și masă musculară la fel de bine ca o dietă mixtă cu aport proteic egal, la tineri bărbați neantrenați. Nutrition Source de la Harvard notează că proteinele vegetale adesea nu conțin singure unii aminoacizi esențiali, iar consumul unei varietăți de leguminoase, nuci, semințe și cereale integrale acoperă lacuna. Alimentele vegetale cu proteine tind să aibă mai puține proteine pe porție, așa că s-ar putea să ai nevoie de porții mai mari."
+		},
+		{
+			"title": "Nutrienți la care trebuie să fii atent",
+			"text": "NHS notează că vitamina B12 nu se găsește natural în fructe, legume și cereale, așa că vegetarienii stricți s-ar putea să nu primească suficientă. Folosește alimente fortificate sau un supliment și întreabă medicul sau dieteticianul despre un test de sânge. Fierul din fasole, nuci și fructe uscate este absorbit mai greu decât fierul din carne, iar teoria despre fier acoperă riscurile unui aport scăzut sau ridicat. Calciul și vitamina D merită, de asemenea, verificate."
+		},
+		{
+			"title": "Să obții suficient",
+			"text": "Construiește mesele în jurul tofu-ului, tempeh-ului, lintei, fasolei, laptelui de soia și mazărei, plus cereale și nuci. Mănâncă suficientă energie în total, pentru că alimentele vegetale bogate în fibre te satură repede."
+		},
+		{
+			"title": "Exemplu",
+			"text": "O persoană vegană de 70 kg care ridică greutăți țintește în jur de 110 grame de proteine pe zi, cu omletă de tofu la micul dejun, supă de linte la prânz, tempeh cu orez la cină și iaurt de soia ca gustare. Ia un supliment de B12."
+		},
+		{
+			"title": "Folosirea TrainUp",
+			"text": "Jurnalul de mese de pe pagina Nutrition arată proteinele pe masă, iar secțiunea Alimente din Store te poate ajuta să acoperi lipsurile. Cere ajutorul unui dietetician dacă ești gravidă, ai sub 18 ani sau te antrenezi intens."
+		}
+	],
+	"sources": [
+		{
+			"label": "Studiu din 2021 despre diete vegetale și omnivore și antrenamentul de rezistență",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/33599941/"
+		},
+		{
+			"label": "NHS: vitamina B12",
+			"url": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-b/"
+		},
+		{
+			"label": "Școala T.H. Chan de la Harvard: proteine",
+			"url": "https://nutritionsource.hsph.harvard.edu/what-should-you-eat/protein/"
+		}
+	]
+}

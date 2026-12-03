@@ -1,0 +1,34 @@
+{
+	"sections": [
+		{
+			"title": "Ce spune cercetarea",
+			"text": "Poziția ISSN raportează că cafeina îmbunătățește constant performanța la exercițiu la doze de 3–6 mg/kg din masa corporală. Dozele mai mici, poate până la 2 mg/kg, pot ajuta totuși. Momentul cel mai frecvent este cu aproximativ 60 de minute înainte de exercițiu, iar guma cu cafeină poate acționa mai rapid."
+		},
+		{
+			"title": "Prea mult",
+			"text": "Standardul ISSN spune că dozele foarte mari, cum ar fi 9 mg/kg, aduc o rată mare de efecte adverse și nu sunt necesare pentru a obține beneficiul. Tremurul, bătăile rapide ale inimii, tulburările gastrice și anxietatea sunt plângerile obișnuite. Cafeina afectează oamenii diferit, parțial din cauza geneticii, așa că începe cu o doză mică și observă cum reacționezi."
+		},
+		{
+			"title": "Somnul",
+			"text": "Cafeina rămâne în organism ore întregi, așa că o doză târzie în zi poate tulbura somnul, ceea ce dăunează recuperării. Dacă te antrenezi seara, ia în calcul să o eviți sau să folosești o cantitate mică. Întreabă mai întâi medicul dacă ești gravidă, ai o boală de inimă, tensiune arterială mare sau anxietate."
+		},
+		{
+			"title": "Exemplu",
+			"text": "O persoană de 70 kg ar primi aproximativ 210–420 mg în intervalul 3–6 mg/kg, adică aproximativ una sau două cafele mari. Încearcă mai întâi 2 mg/kg (aproximativ 140 mg) și notează cum au decurs sesiunea și somnul tău."
+		},
+		{
+			"title": "Folosirea TrainUp",
+			"text": "Pagina Nutrition are un tracker pentru apă, iar secțiunea Alimente din Store listează băuturile. Verifică conținutul de cafeină de pe etichetă, pentru că băuturile energizante și produsele pre-antrenament variază mult."
+		}
+	],
+	"sources": [
+		{
+			"label": "Poziția ISSN: cafeina și performanța la exercițiu",
+			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7777221/"
+		},
+		{
+			"label": "Poziție comună privind nutriția și performanța sportivă",
+			"url": "https://pubmed.ncbi.nlm.nih.gov/26920240/"
+		}
+	]
+}
