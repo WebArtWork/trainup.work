@@ -1,41 +1,41 @@
 {
 	"sections": [
 		{
-			"title": "Два поширені застосування",
-			"text": "RPE заняття оцінює загальну складність усього тренування, часто за шкалою 0–10 у стилі категорійного співвідношення, що йде від спокою до максимального зусилля. RPE підходу оцінює один підхід силового тренування. Вони вимірюють різне: один підхід може бути надзвичайно важким у занятті, яке загалом здалося помірним."
+			"title": "Deux usages courants",
+			"text": "Le RPE de séance évalue la difficulté globale d’une séance entière, souvent sur une échelle de style catégorie-ratio de 0 à 10 qui va du repos à l’effort maximal. Le RPE de série évalue une série de musculation. Les deux mesurent des choses différentes : une série peut être extrêmement difficile dans une séance qui a paru modérée dans l’ensemble."
 		},
 		{
-			"title": "RPE підходу та повторення в запасі",
-			"text": "Одна система силових тренувань пов’язує кожну оцінку з кількістю повторень, які, на вашу думку, лишилися. RPE 10 означає, що ви не могли б зробити ще одне повне повторення із задуманою технікою, RPE 9 означає, що лишилося одне, а RPE 8 означає, що лишилося приблизно два. Це оцінки, а не точні фізіологічні вимірювання, і з тренувальним досвідом ви стаєте в них кращими."
+			"title": "RPE de série et répétitions en réserve",
+			"text": "Un système de musculation relie chaque note au nombre de répétitions que vous pensez avoir en réserve. RPE 10 signifie que vous n’auriez pas pu faire une répétition complète de plus avec la technique voulue, RPE 9 qu’il en restait une, et RPE 8 qu’il en restait environ deux. Ce sont des estimations, pas des mesures physiologiques précises, et vous vous améliorez avec l’expérience de l’entraînement."
 		},
 		{
-			"title": "Приклади",
-			"text": "Жвава 25-хвилинна прогулянка може здаватися 4/10 для однієї людини і 7/10 для нетренованого початківця. Підхід із восьми присідань із ще приблизно двома можливими повтореннями був би приблизно RPE 8 за шкалою повторень у запасі. Завжди кажіть, яку шкалу використовуєте, інакше числа плутають."
+			"title": "Exemples",
+			"text": "Une marche rapide de 25 minutes peut valoir 4/10 pour une personne et 7/10 pour un débutant peu entraîné. Une série de huit squats avec environ deux répétitions de plus possibles serait à peu près RPE 8 sur l’échelle de musculation en répétitions en réserve. Précisez toujours l’échelle que vous utilisez, sinon les chiffres deviennent confus."
 		},
 		{
-			"title": "Поширені помилки",
-			"text": "Оцінки втрачають цінність, якщо оцінювати зусилля лише за тим, скільки ви спітніли, плутати болючість м’язів зі складністю заняття чи завжди обирати 10, бо тренування «має бути важким». Сон, стрес, спека й незнайомі рухи змінюють, наскільки важкими здаються вправи, тож читайте кожну оцінку в її контексті."
+			"title": "Erreurs courantes",
+			"text": "Les évaluations perdent leur valeur si vous notez l’effort seulement d’après la sueur, si vous confondez les courbatures avec la difficulté de la séance, ou si vous choisissez toujours 10 parce qu’une séance « doit être dure ». Le sommeil, le stress, la chaleur et les mouvements inhabituels changent tous la difficulté ressentie : lisez donc chaque note dans son contexte."
 		},
 		{
-			"title": "Перетворення оцінок на рішення",
-			"text": "Якщо кілька занять здаються значно важчими за заплановане, подивіться на сон, вагу, кількість підходів, відпочинок і відновлення. Якщо заняття постійно здаються дуже легкими, а техніка надійна, спробуйте невелике збільшення наступного разу. Однієї незвичної оцінки недостатньо, щоб діагностувати перетренування чи робити великі зміни."
+			"title": "Transformer les notes en décisions",
+			"text": "Si plusieurs séances paraissent bien plus difficiles que prévu, regardez votre sommeil, la charge, le nombre de séries, le repos et la récupération. Si les séances paraissent toujours très faciles et que votre technique est solide, essayez une petite augmentation la fois suivante. Une note inhabituelle ne suffit pas pour diagnostiquer un surentraînement ni pour faire de gros changements."
 		},
 		{
-			"title": "Використання TrainUp",
-			"text": "Після кожного тренування ви оцінюєте все заняття від 1 до 10. Сприймайте це число як зусилля заняття й не перетворюйте його на RPE підходу чи повторення в запасі. Дивіться на свої оцінки поряд із тим, яку частину кожного тренування ви завершили, упродовж кількох тренувань."
+			"title": "Avec TrainUp",
+			"text": "Après chaque séance, vous notez la séance entière de 1 à 10. Considérez ce chiffre comme l’effort de séance, et ne le convertissez pas en RPE de série ni en répétitions en réserve. Regardez vos notes à côté de la part de chaque séance que vous avez terminée, sur plusieurs séances."
 		}
 	],
 	"sources": [
 		{
-			"label": "Дослідження RPE на основі RIR (Зурдос та співавт.)",
+			"label": "Zourdos et al. : recherche sur la RPE basée sur les RIR",
 			"url": "https://pubmed.ncbi.nlm.nih.gov/26049792/"
 		},
 		{
-			"label": "Практичні поради щодо RPE (Хелмс та співавт.)",
+			"label": "Helms et al. : conseils pratiques sur la RPE",
 			"url": "https://pubmed.ncbi.nlm.nih.gov/27531969/"
 		},
 		{
-			"label": "Рекомендації CDC щодо зусилля",
+			"label": "CDC : repères d’effort perçu",
 			"url": "https://www.cdc.gov/physical-activity-basics/measuring/"
 		}
 	]

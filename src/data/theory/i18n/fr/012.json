@@ -1,37 +1,37 @@
 {
 	"sections": [
 		{
-			"title": "Суглоби та їхній рух",
-			"text": "Лікоть працює переважно як шарнір, дозволяючи згинання й розгинання. Плече й стегно є кулястими суглобами, що можуть рухатися в кількох напрямках. Хребет має багато суглобів, і їхній сукупний рух допомагає з позиціонуванням і передачею навантаження. Справжній рух суглобів ніколи не буває таким простим, як на малюнку з підручника."
+			"title": "Les articulations et leurs mouvements",
+			"text": "Le coude fonctionne surtout comme une charnière, permettant la flexion et l’extension. L’épaule et la hanche sont des articulations en rotule qui peuvent bouger dans plusieurs directions. La colonne vertébrale a de nombreuses articulations, et leur mouvement combiné aide à se positionner et à transmettre la charge. Le mouvement réel d’une articulation n’est jamais tout à fait aussi simple qu’un dessin de manuel."
 		},
 		{
-			"title": "Амплітуда руху (ROM)",
-			"text": "Активна амплітуда є діапазоном, якого ви можете досягти власними м’язами. Пасивна амплітуда є діапазоном, якого можна досягти зі сторонньою допомогою, і вона може бути більшою. Обмежена активна амплітуда може походити від слабкості, навички, скутості, болю чи їх поєднання, тож «затиснуті м’язи» не завжди вся історія. Пропорції тіла та будова суглобів також впливають на те, наскільки глибоко вправа здається комфортною."
+			"title": "Amplitude de mouvement (ROM)",
+			"text": "L’amplitude active est celle que vous atteignez avec vos propres muscles. L’amplitude passive est celle que vous atteignez avec une aide extérieure, et elle peut être plus grande. Une amplitude active limitée peut venir d’une faiblesse, d’un manque d’habileté, d’une raideur, d’une douleur ou d’un mélange de ces causes : les « muscles raides » ne sont donc pas toujours toute l’histoire. Les proportions du corps et la structure des articulations influencent aussi la profondeur confortable d’un exercice."
 		},
 		{
-			"title": "Повні й часткові повторення",
-			"text": "Повне повторення використовує заплановану безпечну амплітуду для цієї вправи. Це не означає змушувати суглоб до анатомічної межі. Дані підтримують тренування в повній амплітуді, яку ви контролюєте, для сили в багатьох умовах, а часткові повторення можуть допомагати, коли їх планують навмисно. Коротша безболісна амплітуда може бути кращим вибором, ніж глибока болісна."
+			"title": "Répétitions complètes et partielles",
+			"text": "Une répétition complète utilise l’amplitude prévue et sûre pour cet exercice. Cela ne veut pas dire forcer l’articulation jusqu’à sa limite anatomique. Les données soutiennent l’entraînement sur une amplitude complète que vous contrôlez pour la force dans de nombreux contextes, et les répétitions partielles peuvent aider quand elles sont planifiées volontairement. Une amplitude plus courte sans douleur peut être un meilleur choix qu’une amplitude profonde et douloureuse."
 		},
 		{
-			"title": "Практичні перевірки",
-			"text": "У присіданні дивіться, чи ступні залишаються в контакті з підлогою, тулуб лишається під контролем, а коліна й стегна рухаються комфортно. У жимі над головою перевіряйте, чи руки досягають положення над головою без великого прогину в попереку. Якщо рух стає неконтрольованим унизу чи вгорі, змініть глибину, хват або варіацію вправи."
+			"title": "Vérifications pratiques",
+			"text": "Dans un squat, observez si vos pieds restent en contact avec le sol, si votre tronc reste contrôlé et si vos genoux et vos hanches bougent confortablement. Dans un développé au-dessus de la tête, vérifiez si vos bras montent au-dessus de la tête sans grande cambrure du bas du dos. Si un mouvement devient incontrôlé en bas ou en haut, changez la profondeur, la prise ou la variante de l’exercice."
 		},
 		{
-			"title": "Розширення амплітуди",
-			"text": "Спершу знайдіть амплітуду, яку контролюєте, потім надійно повторюйте її, а тоді розширюйте, якщо це корисно й комфортно. Амплітуда є однією з тренувальних змінних поряд з іншими, як-от вага, повторення та стабільність."
+			"title": "Élargir votre amplitude",
+			"text": "Trouvez d’abord l’amplitude que vous contrôlez, puis répétez-la de façon fiable, puis élargissez-la si c’est utile et confortable. L’amplitude est une variable d’entraînement parmi d’autres, comme la charge, les répétitions et la stabilité."
 		},
 		{
-			"title": "Використання TrainUp",
-			"text": "Якщо рух в якійсь ділянці тіла обмежений, додайте це як обмеження в Профілі з нотатками, щоб план добирав вправи, які пасують. TrainUp не може сказати, чи обмежений рух походить від медичної проблеми. Якщо обмеження болісне й не минає, нехай лікар чи фізіотерапевт його оцінить."
+			"title": "Avec TrainUp",
+			"text": "Si le mouvement est limité dans une zone du corps, ajoutez-la comme limite dans Profil, avec des notes, pour que le programme choisisse des exercices adaptés. TrainUp ne peut pas dire si une restriction de mouvement vient d’un problème médical. Si une limite est douloureuse et ne disparaît pas, faites-la évaluer par un médecin ou un kinésithérapeute."
 		}
 	],
 	"sources": [
 		{
-			"label": "Позиційна заява ACSM 2026",
+			"label": "Prise de position 2026 de l’ACSM",
 			"url": "https://pubmed.ncbi.nlm.nih.gov/41843416/"
 		},
 		{
-			"label": "Настанови ВООЗ щодо активності",
+			"label": "Lignes directrices de l’OMS sur l’activité",
 			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9219310/"
 		}
 	]

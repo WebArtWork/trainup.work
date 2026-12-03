@@ -8,10 +8,18 @@ const read = (file) => readFileSync(path.join(root, file), 'utf8');
 const catalog = JSON.parse(read('src/data/exercise/exercises.json'));
 const products = JSON.parse(read('src/data/store/products.json'));
 const company = JSON.parse(read('src/data/company/company.json'));
+const theories = JSON.parse(read('src/data/theory/theories.json')).theories;
 const lookup = read('src/app/feature/exercise/exercise-images.ts');
 const meta = read('src/app/pages/app/app-page-meta.ts');
 const titles = meta.match(/const PAGE_TITLES = \{([\s\S]*?)\} as const;/)[1];
 const pages = [...titles.matchAll(/^\s*'?([\w-]+)'?:/gm)].map((match) => match[1]);
+const aliases = Object.fromEntries(
+	[
+		...(meta.match(/const PAGE_IMAGES:[\s\S]*?= \{([\s\S]*?)\};/)?.[1] ?? '').matchAll(
+			/['"]?([\w-]+)['"]?:\s*['"]([^'"]+)['"]/g,
+		),
+	].map((match) => [match[1], match[2]]),
+);
 let checked = 0;
 
 function checkImage(url, expected) {
@@ -47,11 +55,11 @@ const covers = new Set([
 	company.image,
 	...Object.values(company.pageSeo).map((page) => page.image),
 ]);
-for (const page of pages) covers.add(`/seo/${page}.jpg`);
+for (const page of pages) covers.add(`/seo/${aliases[page] ?? page}.jpg`);
+covers.add('/seo/theories.jpg');
+for (const theory of theories) covers.add(`/seo/theory/${theory.slug}.jpg`);
 for (const url of covers) checkImage(url, [1200, 630]);
 for (const product of products) {
-	// Products without a photo yet (image: null) show their icon instead.
-	if (product.image === null) continue;
 	assert.equal(product.image, `/products/${product.id}.jpg`);
 	checkImage(product.image, [1200, 900]);
 }

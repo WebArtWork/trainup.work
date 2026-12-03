@@ -1,33 +1,33 @@
 {
 	"sections": [
 		{
-			"title": "Цикл адаптації",
-			"text": "Тренування є стимулом. М’язи створюють силу, серце й судини доставляють більше кисню, а ви практикуєте рухові навички. Одразу після цього втома може на деякий час знизити вашу результативність. Під час відновлення, що йде далі, тіло відновлюється, поповнює запаси та адаптується. Результат ви помічаєте за тижні й місяці повторюваних циклів."
+			"title": "Le cycle d’adaptation",
+			"text": "Une séance est un stimulus. Vos muscles produisent de la force, votre cœur et vos vaisseaux acheminent plus d’oxygène, et vous pratiquez des habiletés motrices. Juste après, la fatigue peut baisser votre performance pendant un moment. Pendant la récupération qui suit, votre corps se répare, refait ses réserves et s’adapte. Vous voyez le résultat au fil de semaines et de mois de cycles répétés."
 		},
 		{
-			"title": "Специфічні адаптації",
-			"text": "Принцип SAID (специфічна адаптація до накладених вимог) означає, що тіло адаптується переважно до того, що ви практикуєте. Важкі присідання покращують продукування сили в патернах, схожих на присідання, а жвава ходьба здебільшого тренує аеробну здатність. Загальна форма поєднує кілька видів виклику. Ранній приріст сили часто походить від кращої координації та залучення нервової системи, а помітний ріст м’язів зазвичай потребує більше часу."
+			"title": "Adaptations spécifiques",
+			"text": "Le principe SAID (Specific Adaptation to Imposed Demands, adaptation spécifique aux contraintes imposées) signifie que votre corps s’adapte surtout à ce que vous pratiquez. Les squats lourds améliorent la production de force dans des mouvements proches du squat, et la marche rapide entraîne surtout la capacité aérobie. La forme générale combine plusieurs types de défis. Les premiers gains de force viennent souvent d’une meilleure coordination et d’un meilleur recrutement par le système nerveux, alors qu’une prise de muscle visible demande en général plus de temps."
 		},
 		{
-			"title": "Суперкомпенсація",
-			"text": "Популярна діаграма показує, що форма падає після тренування, відновлюється, а потім ненадовго підіймається вище за початковий рівень. Це корисна навчальна картинка, але не точний розклад і не універсальний біологічний закон. Різні системи відновлюються з різною швидкістю, і не потрібно підлаштовувати кожне заняття під міфічний пік."
+			"title": "La surcompensation",
+			"text": "Un schéma très répandu montre la forme physique qui baisse après l’entraînement, remonte, puis dépasse brièvement son point de départ. C’est une image utile pour expliquer, mais ce n’est ni un calendrier précis ni une loi biologique universelle. Les différents systèmes récupèrent à des rythmes différents, et vous n’avez pas besoin de caler chaque séance sur un pic mythique."
 		},
 		{
-			"title": "Приклад",
-			"text": "Початківець робить два помірні заняття на все тіло на тиждень. Після кількох занять ті самі вправи здаються легшими. Він додає одне-два повторення, трохи ваги чи інший ретельно обраний виклик, зберігаючи техніку. Якщо ж він і далі нашаровує важкі заняття без відновлення, прогрес може зупинитися."
+			"title": "Exemple",
+			"text": "Un débutant fait deux séances modérées du corps entier par semaine. Après plusieurs séances, les mêmes exercices lui paraissent plus faciles. Il ajoute une ou deux répétitions, un peu de poids ou un autre défi bien choisi, tout en gardant sa technique. S’il enchaîne les séances dures sans récupérer, ses progrès peuvent stagner."
 		},
 		{
-			"title": "Використання TrainUp",
-			"text": "Оберіть головну ціль у Профілі, відмічайте підходи під час кожного тренування та оцінюйте зусилля після нього. Історія показує 4-тижневий графік, тож дивіться на тренди за кілька тижнів. Перш ніж ускладнювати тренування, подумайте про сон, болючість м’язів і те, наскільки регулярно ви тренувалися."
+			"title": "Avec TrainUp",
+			"text": "Choisissez un objectif principal dans Profil, cochez vos séries pendant chaque séance et notez votre effort ensuite. Historique affiche un graphique sur 4 semaines : regardez donc les tendances sur plusieurs semaines. Avant d’alourdir l’entraînement, pensez à votre sommeil, à vos courbatures et à votre régularité."
 		}
 	],
 	"sources": [
 		{
-			"label": "Позиційна заява ACSM 2026",
+			"label": "Prise de position 2026 de l’ACSM",
 			"url": "https://pubmed.ncbi.nlm.nih.gov/41843416/"
 		},
 		{
-			"label": "Рекомендації ВООЗ щодо фізичної активності",
+			"label": "Lignes directrices de l’OMS sur l’activité physique",
 			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9219310/"
 		}
 	]

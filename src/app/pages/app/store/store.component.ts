@@ -22,7 +22,7 @@ import { ProductImageComponent } from '../../../ui/product-image/product-image.c
 							<span
 								class="surface-inset relative m-2 flex aspect-[4/3] items-center justify-center text-[var(--c-primary-text)]"
 							>
-								<app-product-image [product]="product" />
+								<app-product-image [product]="product" [priority]="$index < 2" />
 								@if (product.equipment && owned().has(product.equipment.type)) {
 									<span class="chip chip-success absolute left-2 top-2" translate
 										>Є у вас</span

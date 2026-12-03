@@ -1,37 +1,37 @@
 {
 	"sections": [
 		{
-			"title": "Початківець",
-			"text": "Можливо, ви маєте мало стабільного досвіду силових тренувань, повертаєтеся після довгої перерви або вперше робите якийсь рух. Прості вправи, повторювана практика техніки, помірні ваги й кілька хороших робочих підходів підходять цьому етапу. Швидкий ранній прогрес часто походить від кращої координації та знайомства з рухом, а також від нової м’язової тканини."
+			"title": "Débutant",
+			"text": "Vous avez peut-être peu d’expérience régulière de la musculation, vous reprenez après une longue pause, ou vous découvrez un mouvement. Des exercices simples, une pratique répétée de la technique, des charges modérées et quelques bonnes séries de travail conviennent à ce stade. Les progrès rapides du début viennent souvent d’une meilleure coordination et d’une familiarité accrue, autant que de nouveau tissu musculaire."
 		},
 		{
-			"title": "Середній рівень",
-			"text": "Ви послідовно робите основні патерни, можете оцінити своє зусилля, повторюєте техніку від заняття до заняття та прогресуєте завдяки запланованим змінам ваги чи повторень. Можливо, вам доведеться розподіляти роботу на кілька днів, рахувати складні підходи й уважніше стежити за відновленням і плато."
+			"title": "Intermédiaire",
+			"text": "Vous faites les grands schémas de façon régulière, vous pouvez estimer votre effort, vous reproduisez votre technique d’une séance à l’autre et vous progressez par des changements planifiés de charge ou de répétitions. Vous aurez peut-être besoin de répartir le travail sur plusieurs jours, de compter les séries difficiles et de surveiller de plus près la récupération et les plateaux."
 		},
 		{
-			"title": "Просунутий",
-			"text": "Просунутий означає довгу історію продуктивної практики в конкретній дисципліні, з прогресом, що став повільним. Складніше планування може допомогти, хоча складність сама по собі не є досягненням. Хтось просунутий у бігу може бути початківцем у присіданнях зі штангою."
+			"title": "Avancé",
+			"text": "Avancé signifie un long historique de pratique productive dans une discipline précise, avec des progrès devenus lents. Une planification plus complexe peut aider. Quelqu’un d’avancé en course à pied peut rester débutant au squat avec barre."
 		},
 		{
-			"title": "Корисні перевірки",
-			"text": "Чи можете ви присісти або зробити нахил у стегнах у контрольованій амплітуді? Чи можете виконати варіант віджимання, не втрачаючи положення тіла? Чи знаєте, як відчувається підхід із двома повтореннями в запасі? Це тренерські спостереження, а не універсальні тести «склав чи ні». Жодна кількість віджимань, вага в присіданні чи кількість місяців тренувань не класифікує всіх правильно."
+			"title": "Vérifications utiles",
+			"text": "Pouvez-vous faire un squat ou une charnière sur une amplitude contrôlée ? Pouvez-vous faire une variante de pompe sans perdre votre position du corps ? Savez-vous ce que l’on ressent pendant une série où il reste deux répétitions ? Ce sont des observations de coaching, pas des tests universels de réussite ou d’échec. Aucun nombre de pompes, aucun poids au squat ni aucun nombre de mois d’entraînement ne classe tout le monde correctement."
 		},
 		{
-			"title": "Що це означає для програми",
-			"text": "Двох-трьох занять на все тіло, побудованих на базових рухових патернах, часто досить для новачка. Тренованому атлету може знадобитися більший тижневий обсяг чи специфічніші вправи. Обоє дотримуються тих самих принципів: специфічності, поступової прогресії та відновлення."
+			"title": "Ce que cela signifie pour votre programme",
+			"text": "Deux ou trois séances du corps entier basées sur les schémas de mouvement de base suffisent souvent à un novice. Quelqu’un qui s’entraîne depuis longtemps peut avoir besoin de plus de volume hebdomadaire ou d’exercices plus spécifiques. Les deux suivent les mêmes principes : spécificité, progression graduelle et récupération."
 		},
 		{
-			"title": "Використання TrainUp",
-			"text": "Вкажіть рівень підготовки в Профілі відповідно до того, що ви можете зараз, а не до того, що сподіваєтеся могти. Якщо повертаєтеся після перерви, починайте з легших ваг і меншого обсягу. Оновлюйте рівень, коли покращуються ваша техніка, регулярність і переносимість."
+			"title": "Avec TrainUp",
+			"text": "Réglez votre niveau de forme dans Profil selon ce que vous savez faire maintenant, pas selon ce que vous espérez faire. Si vous reprenez après une pause, commencez avec des charges plus légères et moins de volume. Mettez le niveau à jour à mesure que votre technique, votre régularité et votre tolérance s’améliorent."
 		}
 	],
 	"sources": [
 		{
-			"label": "Позиційна заява ACSM 2026",
+			"label": "Prise de position 2026 de l’ACSM",
 			"url": "https://pubmed.ncbi.nlm.nih.gov/41843416/"
 		},
 		{
-			"label": "CDC: безпечний початок",
+			"label": "CDC : bien commencer en sécurité",
 			"url": "https://www.cdc.gov/healthy-weight-growth/physical-activity/getting-started.html"
 		}
 	]

@@ -40,7 +40,7 @@
 	"theories": {
 		"1": {
 			"title": "Jak trening zmienia ciało",
-			"short": "Trening to kontrolowane wyzwanie, które zmusza układ nerwowy, mięśnie, serce i inne tkanki do poprawy w zadaniach, które powtarzasz. Postęp bierze się z połączenia tego wyzwania z odpowiednią regeneracją i stopniowego zwiększania wymagań, a nie z doprowadzania się do wyczerpania na każdym treningu."
+			"short": "Trening to kontrolowane wyzwanie, które zmusza układ nerwowy, mięśnie, serce i inne tkanki do poprawy w zadaniach, które powtarzasz. Postęp bierze się z połączenia tego wyzwania z odpowiednią regeneracją i stopniowego zwiększania wymagań."
 		},
 		"2": {
 			"title": "Składowe sprawności fizycznej",
@@ -460,11 +460,11 @@
 		},
 		"106": {
 			"title": "Trening po 50. roku życia",
-			"short": "Siłę i sprawność możesz budować także po 50. roku życia, a regularne ćwiczenia pomagają zachować ruchliwość i samodzielność. Opieraj plan na zdrowiu, historii treningowej, równowadze i regeneracji. Bycie po pięćdziesiątce nie oznacza, że potrzebujesz tej samej łatwej rutyny co wszyscy w Twoim wieku."
+			"short": "Siłę i sprawność możesz budować także po 50. roku życia, a regularne ćwiczenia pomagają zachować ruchliwość i samodzielność. Opieraj plan na zdrowiu, historii treningowej, równowadze i regeneracji, bo sam wiek niewiele mówi o tym, na co Cię stać."
 		},
 		"107": {
 			"title": "Trening siłowy dla nastolatków",
-			"short": "Nadzorowany trening siłowy dostosowany do wieku może pomóc w budowaniu koordynacji, siły i pewności w poruszaniu się. Najważniejsze są dobra technika i stopniowy postęp, a kopiowanie dorosłego programu maksymalnych podniesień to zły wzór."
+			"short": "Nadzorowany trening siłowy dostosowany do wieku może pomóc w budowaniu koordynacji, siły i pewności w poruszaniu się. Najważniejsze są dobra technika i stopniowy postęp, więc nie kopiuj programów maksymalnych podniesień dla dorosłych."
 		},
 		"108": {
 			"title": "Ćwiczenia w ciąży i po porodzie",
@@ -524,11 +524,11 @@
 		},
 		"122": {
 			"title": "Ile białka potrzebują aktywni ludzie",
-			"short": "Większość zdrowych osób regularnie ćwiczących dobrze funkcjonuje przy około 1,4–2,0 grama białka na kilogram masy ciała dziennie. Powyżej mniej więcej 1,6 g/kg większość osób zyskuje niewiele dodatkowej masy mięśniowej, więc więcej nie znaczy automatycznie lepiej."
+			"short": "Większość zdrowych osób regularnie ćwiczących dobrze funkcjonuje przy około 1,4–2,0 grama białka na kilogram masy ciała dziennie. Powyżej mniej więcej 1,6 g/kg większość osób zyskuje niewiele dodatkowej masy mięśniowej."
 		},
 		"123": {
 			"title": "Rozłożenie białka w ciągu dnia",
-			"short": "Najważniejsza jest suma białka za cały dzień. Jeśli możesz, rozłóż ją na trzy lub cztery posiłki po około 20–40 gramów, a mięśnie dostaną regularny materiał budulcowy. To rozsądny nawyk, a nie sztywna zasada."
+			"short": "Najważniejsza jest suma białka za cały dzień. Rozłożenie jej na trzy lub cztery posiłki po około 20–40 gramów daje mięśniom regularny materiał budulcowy, ale jest opcjonalne."
 		},
 		"124": {
 			"title": "Węglowodany jako paliwo do treningu",

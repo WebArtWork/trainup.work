@@ -40,7 +40,7 @@
 	"theories": {
 		"1": {
 			"title": "Como o treino muda o corpo",
-			"short": "O treino é um desafio controlado que leva o sistema nervoso, os músculos, o coração e outros tecidos a ficarem melhores nas tarefas que repete. O progresso vem de combinar esse desafio com recuperação suficiente e de aumentar a exigência gradualmente, não de tornar cada treino exaustivo."
+			"short": "O treino é um desafio controlado que leva o sistema nervoso, os músculos, o coração e outros tecidos a ficarem melhores nas tarefas que repete. O progresso vem de combinar esse desafio com recuperação suficiente e de aumentar a exigência gradualmente."
 		},
 		"2": {
 			"title": "Componentes da condição física",
@@ -460,11 +460,11 @@
 		},
 		"106": {
 			"title": "Treinar depois dos 50",
-			"short": "Pode continuar a desenvolver força e condição física depois dos 50, e o exercício regular ajuda a manter-se móvel e independente. Baseie o plano na sua saúde, no seu historial de treino, no equilíbrio e na recuperação. Ter mais de 50 anos não significa que precise da mesma rotina fácil que todos os outros da sua idade."
+			"short": "Pode continuar a desenvolver força e condição física depois dos 50, e o exercício regular ajuda a manter-se móvel e independente. Baseie o plano na sua saúde, no seu historial de treino, no equilíbrio e na recuperação, porque a idade por si só diz pouco sobre o que consegue fazer."
 		},
 		"107": {
 			"title": "Treino de força para adolescentes",
-			"short": "O treino de força supervisionado e pensado para a sua idade pode ajudar a desenvolver coordenação, força e confiança na forma como se move. A boa técnica e a progressão gradual vêm primeiro, e copiar um programa de levantamentos máximos de um adulto é o modelo errado."
+			"short": "O treino de força supervisionado e pensado para a sua idade pode ajudar a desenvolver coordenação, força e confiança na forma como se move. A boa técnica e a progressão gradual vêm primeiro, por isso não copie programas de levantamentos máximos de adultos."
 		},
 		"108": {
 			"title": "Exercício durante a gravidez e após o parto",
@@ -524,11 +524,11 @@
 		},
 		"122": {
 			"title": "Quanta proteína precisam as pessoas ativas",
-			"short": "A maioria das pessoas saudáveis que treinam regularmente dá-se bem com cerca de 1.4–2.0 gramas de proteína por quilo de peso corporal por dia. Acima de cerca de 1.6 g/kg acrescenta pouco músculo extra para a maioria das pessoas, por isso mais nem sempre é melhor."
+			"short": "A maioria das pessoas saudáveis que treinam regularmente dá-se bem com cerca de 1.4–2.0 gramas de proteína por quilo de peso corporal por dia. Acima de cerca de 1.6 g/kg acrescenta pouco músculo extra para a maioria das pessoas."
 		},
 		"123": {
 			"title": "Distribuir a proteína ao longo do dia",
-			"short": "O que mais importa é a proteína total do dia. Se puder, dividi-la por três ou quatro refeições de cerca de 20–40 gramas cada dá aos músculos um material de construção regular, e é um hábito sensato e não uma regra rígida."
+			"short": "O que mais importa é a proteína total do dia. Dividi-la por três ou quatro refeições de cerca de 20–40 gramas cada dá aos músculos um material de construção regular, mas é opcional."
 		},
 		"124": {
 			"title": "Os hidratos de carbono como combustível do treino",

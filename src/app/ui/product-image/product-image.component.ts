@@ -16,7 +16,8 @@ import type { StoreProduct } from '../../feature/store/store.interface';
 				[alt]="alt()"
 				width="1200"
 				height="900"
-				[loading]="lazy() ? 'lazy' : 'eager'"
+				[priority]="priority()"
+				[loading]="priority() ? undefined : lazy() ? 'lazy' : 'eager'"
 				(error)="failed.set(source)"
 			/>
 		} @else {
@@ -30,6 +31,7 @@ export class ProductImageComponent {
 	readonly product = input.required<StoreProduct>();
 	readonly alt = input('');
 	readonly lazy = input(true);
+	readonly priority = input(false);
 	readonly iconClass = input('text-[56px]');
 
 	protected readonly failed = signal<string | null>(null);

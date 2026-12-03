@@ -18,7 +18,7 @@
 		},
 		{
 			"title": "Usare TrainUp",
-			"text": "Il timer di recupero e il timer di tenuta tengono i tuoi intervalli a tempo, e dopo l’allenamento valuti lo sforzo della sessione da 1 a 10. Più duro non è automaticamente meglio. Quando rigeneri il piano, diventa più facile se 2 dei tuoi ultimi 3 allenamenti sono stati molto duri (RPE 9 o più) o completati per meno del 60%, e sale di un gradino solo se gli ultimi 4 sono stati facili e completi. Se ti serve meno impatto, anche la pedalata o la marcia veloce funzionano come intervalli."
+			"text": "Il timer di recupero e il timer di tenuta tengono i tuoi intervalli a tempo, e dopo l’allenamento valuti lo sforzo della sessione da 1 a 10. Quando rigeneri il piano, diventa più facile se 2 dei tuoi ultimi 3 allenamenti sono stati molto duri (RPE 9 o più) o completati per meno del 60%, e sale di un gradino solo se gli ultimi 4 sono stati facili e completi. Se ti serve meno impatto, anche la pedalata o la marcia veloce funzionano come intervalli."
 		}
 	],
 	"sources": [

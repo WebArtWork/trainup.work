@@ -1,37 +1,37 @@
 {
 	"sections": [
 		{
-			"title": "Дихання в силових вправах",
-			"text": "Для звичайного віджимання чи присідання спробуйте вдихати під час легшої фази опускання та видихати під час зусилля. Прагніть до шаблону, який можна повторювати, не задихаючись і не втрачаючи контролю. Є винятки: вимогливі підйоми можуть використовувати коротке навмисне затримання дихання, щоб зміцнити тулуб, під наглядом досвідченого фахівця."
+			"title": "Respirer pendant la musculation",
+			"text": "Pour une pompe ou un squat ordinaire, essayez d’inspirer pendant la phase de descente, plus facile, et d’expirer pendant l’effort. Visez un rythme que vous pouvez répéter sans haleter ni perdre le contrôle. Il y a des exceptions : les mouvements exigeants peuvent utiliser une courte apnée volontaire pour raidir le tronc, sous supervision qualifiée."
 		},
 		{
-			"title": "Брейсинг і затримання дихання",
-			"text": "Узгоджене напруження живота може допомогти стабілізувати хребет. Маневр Вальсальви (сильний видих проти закритих дихальних шляхів) може спричинити значні короткочасні зміни тиску й кровообігу. Він не для всіх, особливо для людей із гіпертензією, серцево-судинними захворюваннями чи іншими відповідними медичними проблемами."
+			"title": "Gainage et apnée",
+			"text": "Une tension abdominale coordonnée peut aider à stabiliser la colonne. Une manœuvre de Valsalva (une expiration forcée contre les voies respiratoires fermées) peut provoquer de grands changements à court terme de la tension artérielle et de la circulation. Elle ne convient pas à tout le monde, surtout aux personnes souffrant d’hypertension, de maladie cardiovasculaire ou d’autres problèmes médicaux concernés."
 		},
 		{
-			"title": "Дихання під час кардіо",
-			"text": "Із зростанням інтенсивності ви дихаєте більше, щоб набрати кисню та вивести вуглекислий газ. Не обов’язково підганяти кожен крок під точну кількість вдихів і видихів. Природний комфортний шаблон підходить для більшості легкої активності, а під час важких інтервалів можна дозволити диханню прискорюватися настільки, наскільки потрібно."
+			"title": "Respirer pendant le cardio",
+			"text": "Quand l’intensité monte, vous respirez davantage pour faire entrer de l’oxygène et évacuer le dioxyde de carbone. Vous n’avez pas besoin d’accorder chaque pas à un nombre précis d’inspirations et d’expirations. Un rythme naturel et confortable convient à la plupart des activités faciles, et pendant des intervalles intenses vous pouvez laisser votre respiration s’accélérer autant qu’il le faut."
 		},
 		{
-			"title": "Приклад",
-			"text": "У підході з десяти кубкових присідань вдихніть перед опусканням, лишайтеся м’яко напруженими й видихайте під час підйому. Якщо відчуваєте запаморочення, зупиніться й відпочиньте. Не долайте це силою. Під час легкої прогулянки чи їзди можливість говорити є хорошою перевіркою, що зусилля ще помірне."
+			"title": "Exemple",
+			"text": "Sur une série de dix squats goblet, inspirez avant de descendre, restez légèrement gainé et expirez en vous relevant. Si vous avez des vertiges, arrêtez-vous et reposez-vous. Ne forcez pas. Pendant une marche ou une sortie à vélo tranquille, pouvoir parler est un bon repère pour savoir que votre effort reste modéré."
 		},
 		{
-			"title": "Типові помилки",
-			"text": "Затримання дихання впродовж багатьох повторень, примусовий дуже повільний шаблон під час важкого кардіо та сприйняття гучного дихання як ознаки хорошого тренування заважають контролювати інтенсивність."
+			"title": "Erreurs courantes",
+			"text": "Retenir son souffle pendant de nombreuses répétitions, forcer un rythme très lent pendant un cardio intense et prendre une respiration bruyante pour le signe d’une bonne séance empêchent tous de contrôler votre intensité."
 		},
 		{
-			"title": "Коли обстежитися",
-			"text": "Якщо ви постійно задихаєтеся без очевидної причини, відчуваєте слабкість чи симптоми в грудях, зверніться до лікаря. Інша техніка дихання цього не виправить."
+			"title": "Quand se faire examiner",
+			"text": "Si vous êtes souvent essoufflé sans raison claire, si vous vous sentez sur le point de vous évanouir ou si vous avez des symptômes dans la poitrine, consultez un médecin. Une autre technique de respiration ne réglera pas ces problèmes."
 		}
 	],
 	"sources": [
 		{
-			"label": "Інтенсивність і дихання (CDC)",
+			"label": "CDC : intensité et respiration",
 			"url": "https://www.cdc.gov/physical-activity-basics/measuring/"
 		},
 		{
-			"label": "Рекомендації Американської кардіологічної асоціації щодо вправ",
+			"label": "American Heart Association : recommandations d’exercice",
 			"url": "https://www.heart.org/en/healthy-living/exercise-and-physical-activity/"
 		}
 	]

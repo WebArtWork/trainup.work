@@ -1,33 +1,33 @@
 {
 	"sections": [
 		{
-			"title": "Дорослі віком 18–64",
-			"text": "Настанови Всесвітньої організації охорони здоров’я рекомендують 150–300 хвилин аеробної активності помірної інтенсивності на тиждень, або 75–150 хвилин активності високої інтенсивності, або еквівалентну суміш обох. Вони також рекомендують м’язозміцнювальну активність для всіх основних груп м’язів щонайменше у два дні на тиждень. Більша активність може дати додаткові переваги, але потрібна кількість залежить від вашого здоров’я та можливостей."
+			"title": "Adultes de 18 à 64 ans",
+			"text": "Les recommandations de l’Organisation mondiale de la santé (OMS) préconisent 150–300 minutes d’activité aérobie d’intensité modérée par semaine, ou 75–150 minutes d’activité intense, ou un mélange équivalent des deux. Elles recommandent aussi une activité de renforcement musculaire pour tous les grands groupes musculaires au moins deux jours par semaine. Plus d’activité peut apporter des bénéfices supplémentaires, mais la bonne quantité dépend de votre santé et de vos capacités."
 		},
 		{
-			"title": "Що означає інтенсивність",
-			"text": "Помірна активність підвищує дихання й пульс, але ви все ще можете підтримувати розмову. Висока інтенсивність ускладнює мовлення повними реченнями. Швидка ходьба чи легка їзда на велосипеді вважаються помірними, а біг чи швидка їзда вважаються високоінтенсивними. Хвилини можна розподілити впродовж тижня в заняттях, що вписуються у ваш розклад, тож одне довге тренування не обов’язкове."
+			"title": "Ce que signifie l’intensité",
+			"text": "Une activité modérée accélère votre respiration et votre fréquence cardiaque, mais vous pouvez encore tenir une conversation. Une activité intense rend difficile de parler en phrases complètes. La marche rapide ou le vélo tranquille comptent comme modérés, la course ou le vélo soutenu comme intenses. Vous pouvez répartir les minutes sur la semaine en séances adaptées à votre emploi du temps : une longue séance n’est pas nécessaire."
 		},
 		{
-			"title": "Літні люди та молодь",
-			"text": "Літні люди дотримуються тих самих аеробних і силових цілей. Їм також радять багатокомпонентну активність, що наголошує на рівновазі та силі, щонайменше у три дні на тиждень, де це можливо. Для віку 5–17 років ВООЗ рекомендує в середньому щонайменше 60 хвилин активності від помірної до високої інтенсивності на день упродовж тижня, а також активність високої інтенсивності та вправи для м’язів і кісток щонайменше у три дні на тиждень."
+			"title": "Personnes âgées et jeunes",
+			"text": "Les personnes âgées suivent les mêmes objectifs aérobies et de force. Elles sont aussi encouragées à pratiquer une activité multicomposante qui met l’accent sur l’équilibre et la force au moins trois jours par semaine quand c’est possible. Pour les 5–17 ans, l’OMS recommande en moyenne au moins 60 minutes par jour d’activité modérée à intense sur la semaine, avec de l’activité intense et du renforcement des muscles et des os au moins trois jours par semaine."
 		},
 		{
-			"title": "Початок із малого теж має значення",
-			"text": "Будь-яке збільшення порівняно з бездіяльністю допомагає. Десятихвилинні прогулянки, підйом сходами й короткі домашні заняття: усе це наближає до рекомендованих сум. Менше сидіти корисно, навіть якщо ви вже тренуєтеся, а легка активність може замінити частину цього часу сидіння."
+			"title": "Commencer petit compte aussi",
+			"text": "Toute augmentation par rapport à l’inactivité aide. Des marches de dix minutes, prendre les escaliers et de courtes séances à la maison construisent peu à peu les totaux recommandés. Moins rester assis aide même si vous vous entraînez déjà, et une activité légère peut remplacer une partie de ce temps assis."
 		},
 		{
-			"title": "Приклад",
-			"text": "Початківець може запланувати два заняття на все тіло й три 30-хвилинні прогулянки, а потім повільно подовжувати прогулянки до аеробної цілі. Ведіть хвилини ходьби окремо від силових підходів. Настанови є цілями для цілих популяцій, тож не потрібно одразу стрибати до повної кількості."
+			"title": "Exemple",
+			"text": "Un débutant peut programmer deux séances du corps entier et trois marches de 30 minutes, puis allonger lentement les marches vers l’objectif aérobie. Suivez les minutes de marche séparément des séries de force. Les recommandations sont des objectifs pour des populations entières, vous n’avez donc pas à viser tout de suite le total complet."
 		}
 	],
 	"sources": [
 		{
-			"label": "Настанови ВООЗ 2020",
+			"label": "Lignes directrices 2020 de l’OMS",
 			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9219310/"
 		},
 		{
-			"label": "Рекомендації CDC щодо активності",
+			"label": "CDC : recommandations d’activité",
 			"url": "https://www.cdc.gov/healthy-weight-growth/physical-activity/getting-started.html"
 		}
 	]

@@ -1,17 +1,14 @@
 import { ChangeDetectionStrategy, Component, computed, inject, resource } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, RouterLink } from '@angular/router';
-import { TranslateService } from '@wawjs/ngx-translate';
+import { TranslateDirective, TranslateService } from '@wawjs/ngx-translate';
+import { StateMessageComponent } from '../../ui/state-message/state-message.component';
 import { TheoryFilterService } from '../../feature/theory/theory-filter.service';
-import {
-	THEORY_CATALOG,
-	THEORY_TOPICS,
-	loadTheoryTexts,
-} from '../../feature/theory/theory.data';
+import { THEORY_CATALOG, THEORY_TOPICS, loadTheoryTexts } from '../../feature/theory/theory.data';
 
 /** Theory library: every theory grouped by topic. Search and topic come from the URL, set by the topbar filters. */
 @Component({
-	imports: [RouterLink],
+	imports: [RouterLink, StateMessageComponent, TranslateDirective],
 	changeDetection: ChangeDetectionStrategy.OnPush,
 	template: `
 		@if (texts(); as t) {
@@ -62,14 +59,30 @@ import {
 						</ul>
 					</section>
 				} @empty {
-					<div class="mt-10 rounded-[var(--radius-card)] bg-[var(--c-bg-tertiary)] px-5 py-6">
-						<p class="text-base font-semibold text-[var(--c-text-strong)]">{{ t.ui['empty'] }}</p>
+					<div
+						class="mt-10 rounded-[var(--radius-card)] bg-[var(--c-bg-tertiary)] px-5 py-6"
+					>
+						<p class="text-base font-semibold text-[var(--c-text-strong)]">
+							{{ t.ui['empty'] }}
+						</p>
 						<button class="btn btn-outline btn-sm mt-4" type="button" (click)="reset()">
 							{{ t.ui['reset'] }}
 						</button>
 					</div>
 				}
 			</div>
+		} @else if (loadError()) {
+			<app-state-message
+				tone="error"
+				icon="cloud_off"
+				title="Не вдалося завантажити матеріал"
+			>
+				<button class="btn btn-outline" type="button" (click)="reload()" translate>
+					Спробувати ще раз
+				</button>
+			</app-state-message>
+		} @else {
+			<app-state-message tone="loading" title="Завантаження…" />
 		}
 	`,
 })
@@ -84,6 +97,11 @@ export class TheoriesComponent {
 		params: () => ({ language: this._language() }),
 		loader: ({ params }) => loadTheoryTexts(params.language),
 	});
+	protected readonly loadError = computed(() => !!this._textsResource.error());
+	protected reload() {
+		this._textsResource.reload();
+	}
+
 	protected readonly texts = computed(() =>
 		this._textsResource.hasValue() ? this._textsResource.value() : undefined,
 	);

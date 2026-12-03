@@ -18,7 +18,7 @@
 		},
 		{
 			"title": "A TrainUp használata",
-			"text": "A pihenőidőzítő és a tartásidőzítő időben tartja az intervallumaidat, és az edzés után 1-től 10-ig értékeled az edzés erőfeszítését. A keményebb nem automatikusan jobb. Amikor újragenerálod a tervedet, könnyebb lesz, ha az utolsó 3 edzésedből 2 nagyon nehéz volt (RPE 9 vagy több), vagy kevesebb mint 60%-ban teljesült, és egy lépéssel nehezebb csak akkor, ha az utolsó 4 könnyű és teljes volt. Ha kevesebb ütésterhelésre van szükséged, a kerékpározás vagy a gyors menetelés is működik intervallumként."
+			"text": "A pihenőidőzítő és a tartásidőzítő időben tartja az intervallumaidat, és az edzés után 1-től 10-ig értékeled az edzés erőfeszítését. Amikor újragenerálod a tervedet, könnyebb lesz, ha az utolsó 3 edzésedből 2 nagyon nehéz volt (RPE 9 vagy több), vagy kevesebb mint 60%-ban teljesült, és egy lépéssel nehezebb csak akkor, ha az utolsó 4 könnyű és teljes volt. Ha kevesebb ütésterhelésre van szükséged, a kerékpározás vagy a gyors menetelés is működik intervallumként."
 		}
 	],
 	"sources": [

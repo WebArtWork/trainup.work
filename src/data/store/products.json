@@ -643,7 +643,7 @@
 		"price": 1299,
 		"stock": 25,
 		"icon": "nutrition",
-		"image": null,
+		"image": "/products/whey-protein-1kg.jpg",
 		"equipment": null,
 		"category": "food",
 		"nutrition": {
@@ -661,7 +661,7 @@
 		"price": 1199,
 		"stock": 15,
 		"icon": "eco",
-		"image": null,
+		"image": "/products/plant-protein-1kg.jpg",
 		"equipment": null,
 		"category": "food",
 		"nutrition": {
@@ -679,7 +679,7 @@
 		"price": 799,
 		"stock": 30,
 		"icon": "science",
-		"image": null,
+		"image": "/products/creatine-300g.jpg",
 		"equipment": null,
 		"category": "food",
 		"nutrition": {
@@ -697,7 +697,7 @@
 		"price": 899,
 		"stock": 20,
 		"icon": "cookie",
-		"image": null,
+		"image": "/products/protein-bars-12.jpg",
 		"equipment": null,
 		"category": "food",
 		"nutrition": {
@@ -715,7 +715,7 @@
 		"price": 89,
 		"stock": 60,
 		"icon": "breakfast_dining",
-		"image": null,
+		"image": "/products/oat-flakes-1kg.jpg",
 		"equipment": null,
 		"category": "food",
 		"nutrition": {
@@ -733,7 +733,7 @@
 		"price": 199,
 		"stock": 40,
 		"icon": "grocery",
-		"image": null,
+		"image": "/products/peanut-butter-500g.jpg",
 		"equipment": null,
 		"category": "food",
 		"nutrition": {
@@ -751,7 +751,7 @@
 		"price": 349,
 		"stock": 35,
 		"icon": "grocery",
-		"image": null,
+		"image": "/products/nut-mix-500g.jpg",
 		"equipment": null,
 		"category": "food",
 		"nutrition": {
@@ -769,7 +769,7 @@
 		"price": 59,
 		"stock": 80,
 		"icon": "rice_bowl",
-		"image": null,
+		"image": "/products/rice-cakes-100g.jpg",
 		"equipment": null,
 		"category": "food",
 		"nutrition": {
@@ -787,7 +787,7 @@
 		"price": 179,
 		"stock": 40,
 		"icon": "nutrition",
-		"image": null,
+		"image": "/products/dried-fruit-mix-300g.jpg",
 		"equipment": null,
 		"category": "food",
 		"nutrition": {
@@ -805,7 +805,7 @@
 		"price": 299,
 		"stock": 25,
 		"icon": "local_drink",
-		"image": null,
+		"image": "/products/isotonic-powder-500g.jpg",
 		"equipment": null,
 		"category": "food",
 		"nutrition": {
@@ -823,7 +823,7 @@
 		"price": 249,
 		"stock": 50,
 		"icon": "water_drop",
-		"image": null,
+		"image": "/products/electrolyte-tablets-20.jpg",
 		"equipment": null,
 		"category": "food",
 		"nutrition": {
@@ -841,7 +841,7 @@
 		"price": 399,
 		"stock": 30,
 		"icon": "set_meal",
-		"image": null,
+		"image": "/products/omega-3-90.jpg",
 		"equipment": null,
 		"category": "food"
 	},
@@ -852,7 +852,7 @@
 		"price": 249,
 		"stock": 30,
 		"icon": "wb_sunny",
-		"image": null,
+		"image": "/products/vitamin-d3-90.jpg",
 		"equipment": null,
 		"category": "food"
 	}

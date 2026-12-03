@@ -1,37 +1,37 @@
 {
 	"sections": [
 		{
-			"title": "Способи рахувати роботу",
-			"text": "Найпростіший підрахунок є кількістю робочих підходів. «Обсяг навантаження» множить підходи × повторення × вагу, тож три підходи по десять із 40 кг дають 1 200 кг обсягу навантаження для цієї вправи. Це допомагає, коли ви порівнюєте той самий рух із часом. Не працює між вправами: жим на тренажері та віджимання з власною вагою не перетворюються на однакові кілограми стимулу."
+			"title": "Façons de compter le travail",
+			"text": "Le comptage le plus simple est le nombre de séries de travail. Le « volume de charge » multiplie séries × répétitions × poids : trois séries de dix à 40 kg donnent 1 200 kg de volume de charge pour cet exercice. Cela aide à comparer le même mouvement dans le temps. Cela ne marche pas d’un exercice à l’autre : un développé à la machine et une pompe au poids du corps ne se traduisent pas par les mêmes kilos de stimulus."
 		},
 		{
-			"title": "Складні підходи на м’яз",
-			"text": "Для росту м’язів тренери часто рахують складні підходи, що навантажують кожну групу м’язів. Складні підйоми зараховуються кільком м’язам, хоча не завжди однаково. Присідання сильно тренує розгиначі коліна й стегна, а тяга додає роботи для спини й рук. Якщо рахувати кожен задіяний м’яз так, ніби він отримав однаковий стимул, підсумки вийдуть завищеними."
+			"title": "Séries difficiles par muscle",
+			"text": "Pour la croissance musculaire, les coachs comptent souvent les séries difficiles qui chargent chaque groupe musculaire. Les mouvements à plusieurs articulations comptent pour plusieurs muscles, mais pas toujours de façon égale. Un squat entraîne fortement les extenseurs du genou et de la hanche, tandis qu’un rowing ajoute du travail pour le dos et les bras. Si vous comptez chaque muscle concerné comme s’il recevait le même stimulus, vos totaux seront trop élevés."
 		},
 		{
-			"title": "Скільки підходів робити",
-			"text": "Позиційна заява ACSM 2026 виявила, що вищі тижневі обсяги, зокрема щонайменше близько десяти підходів на групу м’язів, можуть підвищувати гіпертрофію. Це не стартова доза для всіх і не гарантія прогресу. Початківці часто покращуються з меншою кількістю підходів. Досвідченим може бути корисне більше, якщо дозволяють час, техніка й відновлення."
+			"title": "Combien de séries faire",
+			"text": "La prise de position 2026 de l’ACSM a constaté que des volumes hebdomadaires plus élevés, dont au moins environ dix séries par groupe musculaire, peuvent augmenter l’hypertrophie. Ce n’est pas une dose de départ pour tout le monde, et cela ne garantit pas le progrès. Les débutants progressent souvent avec moins de séries. Les pratiquants plus expérimentés peuvent profiter de plus, si le temps, la technique et la récupération le permettent."
 		},
 		{
-			"title": "Нарощуйте поступово",
-			"text": "Новий тренований може почати з двох підходів кожного з кількох патернів за заняття, двічі на тиждень. Після кількох тижнів стабільних результатів додайте підхід до відстаючого патерну лише якщо болючість, сон і якість занять це дозволяють. Стрибок із шести до двадцяти складних підходів на тиждень для одного м’яза додає ризик втоми без вагомої причини."
+			"title": "Progresser graduellement",
+			"text": "Un nouveau pratiquant peut commencer par deux séries de chacun de plusieurs schémas par séance, deux fois par semaine. Après quelques semaines de performance régulière, ajoutez une série à un schéma en retard seulement si les courbatures, le sommeil et la qualité de la séance le permettent. Passer de six à vingt séries difficiles par semaine pour un muscle ajoute un risque de fatigue sans bonne raison."
 		},
 		{
-			"title": "Якість і кількість",
-			"text": "Підходи з поганою технікою, малим зусиллям чи сильною втомою все одно збільшують підсумок у таблиці, але дають мало. Стабільний послідовний прогрес важливіший за найвищий обсяг."
+			"title": "Qualité et quantité",
+			"text": "Les séries faites avec une mauvaise technique, peu d’effort ou une forte fatigue font quand même monter le total d’un tableur, mais elles apportent peu."
 		},
 		{
-			"title": "Використання TrainUp",
-			"text": "У кожному тренуванні ви відмічаєте підходи та записуєте повторення, а Історія показує ваше середнє зусилля та 4-тижневий графік. Порівнюйте подібні тижні. Якщо зусилля вище за очікуване чи повторення зменшуються, подивіться на обсяг, перш ніж додавати більше."
+			"title": "Avec TrainUp",
+			"text": "À chaque séance, vous cochez vos séries et notez vos répétitions, et Historique affiche votre effort moyen et un graphique sur 4 semaines. Comparez des semaines similaires. Si l’effort est plus élevé que prévu ou que vos répétitions baissent, regardez votre volume avant d’en ajouter."
 		}
 	],
 	"sources": [
 		{
-			"label": "Позиційна заява ACSM 2026",
+			"label": "Prise de position 2026 de l’ACSM",
 			"url": "https://pubmed.ncbi.nlm.nih.gov/41843416/"
 		},
 		{
-			"label": "Огляд механізмів гіпертрофії",
+			"label": "Revue des mécanismes de l’hypertrophie",
 			"url": "https://pubmed.ncbi.nlm.nih.gov/35389932/"
 		}
 	]

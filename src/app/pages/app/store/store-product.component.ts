@@ -1,7 +1,6 @@
-import { Component, computed, effect, inject, DestroyRef } from '@angular/core';
+import { Component, computed, inject } from '@angular/core';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { TranslateDirective } from '@wawjs/ngx-translate';
-import { PageTitleService } from '../../../layouts/app-shell/page-title.service';
 import { AccountService } from '../../../feature/account/account.service';
 import { CartService } from '../../../feature/store/cart.service';
 import { MoneyPipe } from '../../../feature/store/money.pipe';
@@ -29,6 +28,7 @@ import { ProductImageComponent } from '../../../ui/product-image/product-image.c
 							[product]="product"
 							[alt]="product.name"
 							[lazy]="false"
+							[priority]="true"
 							iconClass="text-[96px]"
 						/>
 					</div>
@@ -64,7 +64,7 @@ import { ProductImageComponent } from '../../../ui/product-image/product-image.c
 								@for (fact of nutritionFacts(); track fact.label) {
 									<div>
 										<dt
-											class="text-xs text-[var(--c-text-muted)]"
+											class="flex min-h-8 items-end justify-center text-xs text-[var(--c-text-muted)] sm:min-h-0"
 											[translate]="fact.label"
 										>
 											{{ fact.label }}
@@ -170,12 +170,6 @@ export class StoreProductComponent {
 		return !!type && !!this._account.setup()?.equipment.some((item) => item.type === type);
 	});
 
-	constructor() {
-		const pageTitle = inject(PageTitleService);
-
-		effect(() => pageTitle.set(this.product()?.name ?? null));
-		inject(DestroyRef).onDestroy(() => pageTitle.set(null));
-	}
 
 	protected add() {
 		this._cart.add(this._id!);

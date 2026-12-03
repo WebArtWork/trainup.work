@@ -40,7 +40,7 @@
 	"theories": {
 		"1": {
 			"title": "Cum schimbă antrenamentul corpul",
-			"short": "Antrenamentul este o provocare controlată care îți impulsionează sistemul nervos, mușchii, inima și alte țesuturi să devină mai bune la sarcinile pe care le repeți. Progresul vine din îmbinarea acestei provocări cu o refacere suficientă și din creșterea treptată a cerințelor, nu din faptul că fiecare antrenament te epuizează."
+			"short": "Antrenamentul este o provocare controlată care îți impulsionează sistemul nervos, mușchii, inima și alte țesuturi să devină mai bune la sarcinile pe care le repeți. Progresul vine din îmbinarea acestei provocări cu o refacere suficientă și din creșterea treptată a cerințelor."
 		},
 		"2": {
 			"title": "Componentele condiției fizice",
@@ -460,11 +460,11 @@
 		},
 		"106": {
 			"title": "Antrenamentul după 50 de ani",
-			"short": "Poți dezvolta forță și condiție fizică și după 50 de ani, iar exercițiul regulat te ajută să rămâi mobil și independent. Construiește-ți planul pe sănătatea, istoricul de antrenament, echilibrul și refacerea ta. Faptul că ai peste 50 de ani nu înseamnă că ai nevoie de aceeași rutină ușoară ca toți cei de vârsta ta."
+			"short": "Poți dezvolta forță și condiție fizică și după 50 de ani, iar exercițiul regulat te ajută să rămâi mobil și independent. Construiește-ți planul pe sănătatea, istoricul de antrenament, echilibrul și refacerea ta, pentru că vârsta singură spune puțin despre ce poți face."
 		},
 		"107": {
 			"title": "Antrenamentul de forță pentru adolescenți",
-			"short": "Antrenamentul de forță supravegheat și conceput pentru vârsta ta te poate ajuta să-ți dezvolți coordonarea, forța și încrederea în felul în care te miști. Tehnica bună și progresul treptat vin pe primul loc, iar copierea programului de ridicări maxime al unui adult este modelul greșit."
+			"short": "Antrenamentul de forță supravegheat și conceput pentru vârsta ta te poate ajuta să-ți dezvolți coordonarea, forța și încrederea în felul în care te miști. Tehnica bună și progresul treptat vin pe primul loc, așa că nu copia programele de ridicări maxime ale adulților."
 		},
 		"108": {
 			"title": "Exercițiul în sarcină și după naștere",
@@ -524,11 +524,11 @@
 		},
 		"122": {
 			"title": "Câte proteine au nevoie persoanele active",
-			"short": "Majoritatea persoanelor sănătoase care se antrenează regulat se descurcă bine cu aproximativ 1,4–2,0 grame de proteine pe kilogram de greutate corporală pe zi. Depășirea a aproximativ 1,6 g/kg adaugă puțin mușchi în plus pentru majoritatea oamenilor, deci mai mult nu înseamnă automat mai bine."
+			"short": "Majoritatea persoanelor sănătoase care se antrenează regulat se descurcă bine cu aproximativ 1,4–2,0 grame de proteine pe kilogram de greutate corporală pe zi. Depășirea a aproximativ 1,6 g/kg adaugă puțin mușchi în plus pentru majoritatea oamenilor."
 		},
 		"123": {
 			"title": "Distribuirea proteinelor pe parcursul zilei",
-			"short": "Totalul zilnic de proteine contează cel mai mult. Dacă poți, împărțirea lui în trei sau patru mese de aproximativ 20–40 de grame fiecare oferă mușchilor tăi material de construcție constant și este un obicei rezonabil, nu o regulă strictă."
+			"short": "Totalul zilnic de proteine contează cel mai mult. Împărțirea lui în trei sau patru mese de aproximativ 20–40 de grame fiecare oferă mușchilor tăi material de construcție constant, dar este opțională."
 		},
 		"124": {
 			"title": "Carbohidrații ca sursă de energie pentru antrenament",

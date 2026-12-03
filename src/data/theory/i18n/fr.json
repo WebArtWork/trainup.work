@@ -40,7 +40,7 @@
 	"theories": {
 		"1": {
 			"title": "Comment l’entraînement transforme le corps",
-			"short": "L’entraînement est un défi maîtrisé qui pousse votre système nerveux, vos muscles, votre cœur et d’autres tissus à devenir meilleurs dans les tâches que vous répétez. Le progrès vient de l’association de ce défi avec une récupération suffisante et d’une hausse progressive de l’exigence, pas du fait de rendre chaque séance épuisante."
+			"short": "L’entraînement est un défi maîtrisé qui pousse votre système nerveux, vos muscles, votre cœur et d’autres tissus à devenir meilleurs dans les tâches que vous répétez. Le progrès vient de l’association de ce défi avec une récupération suffisante et d’une hausse progressive de l’exigence."
 		},
 		"2": {
 			"title": "Les composantes de la condition physique",
@@ -460,11 +460,11 @@
 		},
 		"106": {
 			"title": "S’entraîner après 50 ans",
-			"short": "Vous pouvez encore développer votre force et votre forme après 50 ans, et un exercice régulier vous aide à rester mobile et autonome. Fondez votre programme sur votre santé, votre historique d’entraînement, votre équilibre et votre récupération. Avoir plus de 50 ans ne signifie pas que vous avez besoin de la même routine facile que tous les gens de votre âge."
+			"short": "Vous pouvez encore développer votre force et votre forme après 50 ans, et un exercice régulier vous aide à rester mobile et autonome. Fondez votre programme sur votre santé, votre historique d’entraînement, votre équilibre et votre récupération, car l’âge seul dit peu de choses sur ce que vous pouvez faire."
 		},
 		"107": {
 			"title": "La musculation chez les adolescents",
-			"short": "Une musculation supervisée et conçue pour votre âge peut vous aider à développer la coordination, la force et la confiance dans vos mouvements. La bonne technique et une progression graduelle passent d’abord, et copier le programme de charges maximales d’un adulte est le mauvais modèle."
+			"short": "Une musculation supervisée et conçue pour votre âge peut vous aider à développer la coordination, la force et la confiance dans vos mouvements. La bonne technique et une progression graduelle passent d’abord, alors ne copiez pas les programmes de charges maximales des adultes."
 		},
 		"108": {
 			"title": "Exercice pendant la grossesse et après l’accouchement",
@@ -524,11 +524,11 @@
 		},
 		"122": {
 			"title": "Quelle quantité de protéines il faut aux personnes actives",
-			"short": "La plupart des personnes en bonne santé qui s’entraînent régulièrement s’en sortent bien avec environ 1.4–2.0 grammes de protéines par kilogramme de poids corporel et par jour. Au-delà d’environ 1.6 g/kg, la plupart des gens ne gagnent guère de muscle en plus, donc davantage n’est pas automatiquement mieux."
+			"short": "La plupart des personnes en bonne santé qui s’entraînent régulièrement s’en sortent bien avec environ 1.4–2.0 grammes de protéines par kilogramme de poids corporel et par jour. Au-delà d’environ 1.6 g/kg, la plupart des gens ne gagnent guère de muscle en plus."
 		},
 		"123": {
 			"title": "Répartir les protéines sur la journée",
-			"short": "Le total de protéines de la journée compte le plus. Si vous le pouvez, répartissez-le sur trois ou quatre repas d’environ 20–40 grammes chacun : vos muscles reçoivent ainsi une matière de construction régulière. C’est une habitude sensée, pas une règle stricte."
+			"short": "Le total de protéines de la journée compte le plus. Le répartir sur trois ou quatre repas d’environ 20–40 grammes chacun donne à vos muscles une matière de construction régulière, mais c’est facultatif."
 		},
 		"124": {
 			"title": "Les glucides comme carburant de l’entraînement",

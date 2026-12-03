@@ -36,10 +36,18 @@ const PAGE_TITLES = {
 	'store-order': 'Замовлення',
 } as const;
 
+/** Dedicated covers for the nutrition and food pages; keep the earlier files intact. */
+const PAGE_IMAGES: Partial<Record<keyof typeof PAGE_TITLES, string>> = {
+	nutrition: 'nutrition-v2',
+	'nutrition-plans': 'nutrition-plans-v2',
+	'nutrition-plan': 'nutrition-plan-v2',
+	'store-food': 'store-food-v2',
+};
+
 export function appPageMeta(page: keyof typeof PAGE_TITLES) {
 	return {
 		title: PAGE_TITLES[page],
-		image: buildAbsoluteUrl(companyProfile.siteUrl, `/seo/${page}.jpg`),
+		image: buildAbsoluteUrl(companyProfile.siteUrl, `/seo/${PAGE_IMAGES[page] ?? page}.jpg`),
 		robots: 'noindex, nofollow',
 	};
 }

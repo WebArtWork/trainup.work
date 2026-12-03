@@ -40,7 +40,7 @@
 	"theories": {
 		"1": {
 			"title": "Wie Training den Körper verändert",
-			"short": "Training ist eine kontrollierte Herausforderung, die dein Nervensystem, deine Muskeln, dein Herz und andere Gewebe dazu bringt, bei den Aufgaben besser zu werden, die du wiederholst. Fortschritt entsteht, wenn du diese Herausforderung mit genug Erholung verbindest und die Anforderung schrittweise steigerst, nicht dadurch, dass jedes Training erschöpfend ist."
+			"short": "Training ist eine kontrollierte Herausforderung, die dein Nervensystem, deine Muskeln, dein Herz und andere Gewebe dazu bringt, bei den Aufgaben besser zu werden, die du wiederholst. Fortschritt entsteht, wenn du diese Herausforderung mit genug Erholung verbindest und die Anforderung schrittweise steigerst."
 		},
 		"2": {
 			"title": "Komponenten der körperlichen Fitness",
@@ -460,11 +460,11 @@
 		},
 		"106": {
 			"title": "Training ab 50",
-			"short": "Auch nach 50 kannst du noch Kraft und Fitness aufbauen, und regelmäßiges Training hilft dir, beweglich und selbstständig zu bleiben. Gründe deinen Plan auf deine Gesundheit, deine Trainingsgeschichte, dein Gleichgewicht und deine Erholung. Über 50 zu sein bedeutet nicht, dass du dieselbe leichte Routine brauchst wie alle anderen in deinem Alter."
+			"short": "Auch nach 50 kannst du noch Kraft und Fitness aufbauen, und regelmäßiges Training hilft dir, beweglich und selbstständig zu bleiben. Gründe deinen Plan auf deine Gesundheit, deine Trainingsgeschichte, dein Gleichgewicht und deine Erholung, denn das Alter allein sagt wenig darüber, was du leisten kannst."
 		},
 		"107": {
 			"title": "Krafttraining für Jugendliche",
-			"short": "Beaufsichtigtes Krafttraining, das auf dein Alter ausgelegt ist, kann dir helfen, Koordination, Kraft und Vertrauen in deine Bewegung aufzubauen. Gute Technik und schrittweiser Fortschritt kommen zuerst, und das Maximalkraft-Programm eines Erwachsenen zu kopieren ist das falsche Vorbild."
+			"short": "Beaufsichtigtes Krafttraining, das auf dein Alter ausgelegt ist, kann dir helfen, Koordination, Kraft und Vertrauen in deine Bewegung aufzubauen. Gute Technik und schrittweiser Fortschritt kommen zuerst, also kopiere keine Maximalkraft-Programme von Erwachsenen."
 		},
 		"108": {
 			"title": "Training während der Schwangerschaft und nach der Geburt",
@@ -524,11 +524,11 @@
 		},
 		"122": {
 			"title": "Wie viel Eiweiß aktive Menschen brauchen",
-			"short": "Die meisten gesunden Menschen, die regelmäßig trainieren, kommen gut mit etwa 1.4–2.0 Gramm Eiweiß pro Kilogramm Körpergewicht und Tag zurecht. Über etwa 1.6 g/kg hinaus bringt das für die meisten Menschen kaum zusätzliche Muskeln, mehr ist also nicht automatisch besser."
+			"short": "Die meisten gesunden Menschen, die regelmäßig trainieren, kommen gut mit etwa 1.4–2.0 Gramm Eiweiß pro Kilogramm Körpergewicht und Tag zurecht. Über etwa 1.6 g/kg hinaus bringt das für die meisten Menschen kaum zusätzliche Muskeln."
 		},
 		"123": {
 			"title": "Eiweiß über den Tag verteilen",
-			"short": "Entscheidend ist vor allem deine gesamte Eiweißmenge am Tag. Wenn möglich, verteile sie auf drei oder vier Mahlzeiten mit jeweils etwa 20–40 Gramm, dann bekommen deine Muskeln regelmäßig Baumaterial. Das ist eine sinnvolle Gewohnheit und keine starre Regel."
+			"short": "Entscheidend ist vor allem deine gesamte Eiweißmenge am Tag. Verteilst du sie auf drei oder vier Mahlzeiten mit jeweils etwa 20–40 Gramm, bekommen deine Muskeln regelmäßig Baumaterial, das ist aber optional."
 		},
 		"124": {
 			"title": "Kohlenhydrate als Trainingstreibstoff",

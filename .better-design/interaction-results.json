@@ -1,0 +1,13 @@
+{
+  "checks": [
+    "Failed save retains meal draft",
+    "Retry saves meal and closes form",
+    "Water action adds 250ml",
+    "Nutrition goal selection updates",
+    "Meal plan shows seven day controls",
+    "Meal-plan day supports keyboard activation",
+    "Meal-plan selected day is exclusive",
+    "Theory read-more opens",
+    "Theory read-more closes"
+  ]
+}

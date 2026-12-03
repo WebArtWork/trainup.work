@@ -40,7 +40,7 @@
 	"theories": {
 		"1": {
 			"title": "Come l’allenamento cambia il corpo",
-			"short": "L’allenamento è una sfida controllata che spinge il sistema nervoso, i muscoli, il cuore e altri tessuti a migliorare nei compiti che ripeti. I progressi nascono dall’abbinare questa sfida a un recupero sufficiente e dall’aumentare gradualmente la richiesta, non dal rendere ogni allenamento estenuante."
+			"short": "L’allenamento è una sfida controllata che spinge il sistema nervoso, i muscoli, il cuore e altri tessuti a migliorare nei compiti che ripeti. I progressi nascono dall’abbinare questa sfida a un recupero sufficiente e dall’aumentare gradualmente la richiesta."
 		},
 		"2": {
 			"title": "Componenti della forma fisica",
@@ -460,11 +460,11 @@
 		},
 		"106": {
 			"title": "Allenarsi dopo i 50 anni",
-			"short": "Puoi ancora sviluppare forza e forma dopo i 50 anni, e l’esercizio regolare ti aiuta a restare mobile e indipendente. Basa il tuo programma su salute, storia di allenamento, equilibrio e recupero. Avere più di 50 anni non significa che ti serva la stessa routine facile di tutti i coetanei."
+			"short": "Puoi ancora sviluppare forza e forma dopo i 50 anni, e l’esercizio regolare ti aiuta a restare mobile e indipendente. Basa il tuo programma su salute, storia di allenamento, equilibrio e recupero, perché l’età da sola dice poco su ciò che puoi fare."
 		},
 		"107": {
 			"title": "Allenamento di forza per adolescenti",
-			"short": "Un allenamento di forza supervisionato e pensato per la tua età può aiutarti a sviluppare coordinazione, forza e fiducia nel modo in cui ti muovi. Contano prima di tutto una buona tecnica e progressi graduali, e copiare un programma da massimali da adulto è il modello sbagliato."
+			"short": "Un allenamento di forza supervisionato e pensato per la tua età può aiutarti a sviluppare coordinazione, forza e fiducia nel modo in cui ti muovi. Contano prima di tutto una buona tecnica e progressi graduali, quindi non copiare i programmi da massimali degli adulti."
 		},
 		"108": {
 			"title": "Esercizio in gravidanza e dopo il parto",
@@ -524,11 +524,11 @@
 		},
 		"122": {
 			"title": "Quante proteine servono a chi è attivo",
-			"short": "La maggior parte delle persone sane che si allenano con regolarità si trova bene con circa 1.4–2.0 grammi di proteine per chilogrammo di peso corporeo al giorno. Oltre circa 1.6 g/kg, per la maggior parte delle persone il muscolo non aumenta molto di più, quindi di più non è automaticamente meglio."
+			"short": "La maggior parte delle persone sane che si allenano con regolarità si trova bene con circa 1.4–2.0 grammi di proteine per chilogrammo di peso corporeo al giorno. Oltre circa 1.6 g/kg, per la maggior parte delle persone il muscolo non aumenta molto di più."
 		},
 		"123": {
 			"title": "Distribuire le proteine nell’arco della giornata",
-			"short": "Conta soprattutto il totale di proteine della giornata. Se puoi, distribuiscilo su tre o quattro pasti da circa 20–40 grammi ciascuno: i muscoli ricevono così materiale da costruzione con regolarità. È un’abitudine sensata, non una regola rigida."
+			"short": "Conta soprattutto il totale di proteine della giornata. Distribuirlo su tre o quattro pasti da circa 20–40 grammi ciascuno dà ai muscoli materiale da costruzione con regolarità, ma è facoltativo."
 		},
 		"124": {
 			"title": "I carboidrati come carburante per l’allenamento",

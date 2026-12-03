@@ -1,37 +1,37 @@
 {
 	"sections": [
 		{
-			"title": "Чому важливі звички",
-			"text": "Сила, серцево-судинна здатність і рухові навички розвиваються через повторювану практику. Тренування, яке чудово виглядає на папері, марне, якщо воно надто довге, незручне чи неприємне для повторення. Тому частота й дотримання є частиною побудови програми, а не лише питанням мотивації."
+			"title": "Pourquoi les habitudes comptent",
+			"text": "La force, la capacité cardiovasculaire et l’habileté motrice se développent par la pratique répétée. Une séance qui a l’air parfaite sur le papier ne sert à rien si elle est trop longue, peu pratique ou désagréable à refaire. La fréquence et la régularité font donc partie de la conception d’un programme, et pas seulement de la motivation."
 		},
 		{
-			"title": "Прив’яжіть тренування до сигналу",
-			"text": "Пов’яжіть тренування з тим, що вже відбувається, або з фіксованою зустріччю: «Після роботи в понеділок і четвер я роблю своє 25-хвилинне заняття». Підготуйте одяг, простір чи обладнання заздалегідь. Зробіть перший крок крихітним, як-от узути кросівки й почати п’ятихвилинну розминку, щоб не залежати від ентузіазму."
+			"title": "Relier l’entraînement à un signal",
+			"text": "Associez l’entraînement à quelque chose qui existe déjà ou à un rendez-vous fixe : « Après le travail, le lundi et le jeudi, je fais ma séance de 25 minutes. » Préparez à l’avance vos vêtements, votre espace ou votre matériel. Rendez la première étape minuscule, comme mettre vos chaussures et commencer cinq minutes d’échauffement, pour ne pas dépendre de l’enthousiasme."
 		},
 		{
-			"title": "Майте мінімальне заняття",
-			"text": "У зайнятий день одна варіація присідання, один жим чи тяга та коротка прогулянка можуть підтримати звичку. Мінімум не є постійною заміною прогресивного тренування. Його завдання в тому, щоб один пропущений день не перетворився на кілька пропущених тижнів. Записуйте те, що справді зробили, і не позначайте скорочене тренування як повне."
+			"title": "Avoir une séance minimale",
+			"text": "Un jour chargé, une variante de squat, une poussée ou un tirage et une courte marche peuvent suffire à garder l’habitude. Le minimum évite qu’un jour manqué devienne plusieurs semaines manquées, et il ne remplace pas un entraînement progressif. Notez ce que vous avez réellement fait, et ne comptez pas une séance raccourcie comme complète."
 		},
 		{
-			"title": "Спокійно ставтеся до збоїв",
-			"text": "Пропущене заняття не стирає ваші попередні адаптації. Продовжуйте з наступного запланованого тренування й не подвоюйте навантаження, щоб «віддати борг» за пропущене. Після хвороби, сильної втоми чи довгої перерви знижуйте інтенсивність і обсяг, доки не повернеться звична переносимість."
+			"title": "Gérer les rechutes calmement",
+			"text": "Une séance manquée n’efface pas vos adaptations précédentes. Reprenez avec la prochaine séance prévue et ne doublez pas la charge de travail pour « rattraper » l’entraînement manqué. Après une maladie, une fatigue importante ou une longue pause, baissez l’intensité et le volume jusqu’à ce que votre tolérance habituelle revienne."
 		},
 		{
-			"title": "Перевірте своє оточення",
-			"text": "Поганий сон, складна дорога до залу, недоступне обладнання та надто довгі заняття можуть підривати регулярність. Усунення цього може допомогти більше, ніж пошук нової вправи. Задоволення від тренувань і самостійний вибір також полегшують підтримку розпорядку."
+			"title": "Vérifier votre environnement",
+			"text": "Un mauvais sommeil, un trajet compliqué jusqu’à la salle, du matériel inaccessible et des séances trop longues peuvent tous nuire à la régularité. Corriger cela peut aider davantage que de trouver un nouvel exercice. Aimer votre entraînement et le choisir vous-même rendent aussi une routine plus facile à tenir."
 		},
 		{
-			"title": "Використання TrainUp",
-			"text": "Задайте реалістичну кількість днів тренувань і бажані дні в Профілі, а також вкажіть свій простір і обладнання, щоб план добирав лише вправи, що пасують. Нагадування про тренування на екрані «Сьогодні» можуть бути вашим сигналом. Історія показує тренування цього тижня та вашу загальну кількість, а прогрес рахується за багато тижнів, тож ідеальна серія не потрібна."
+			"title": "Avec TrainUp",
+			"text": "Réglez dans Profil un nombre réaliste de jours d’entraînement et vos jours préférés, et indiquez votre espace et votre matériel pour que le programme ne choisisse que des exercices adaptés. Les rappels de séance du Tableau de bord peuvent servir de signal. Historique affiche les séances de cette semaine et votre total, et les progrès se comptent sur de nombreuses semaines : une série parfaite n’est pas nécessaire."
 		}
 	],
 	"sources": [
 		{
-			"label": "CDC: звички та планування активності",
+			"label": "CDC : habitudes et planification de l’activité",
 			"url": "https://www.cdc.gov/healthy-weight-growth/physical-activity/getting-started.html"
 		},
 		{
-			"label": "Рекомендації ВООЗ щодо активності",
+			"label": "Recommandations d’activité de l’OMS",
 			"url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity"
 		}
 	]

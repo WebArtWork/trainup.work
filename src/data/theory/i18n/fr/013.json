@@ -1,37 +1,37 @@
 {
 	"sections": [
 		{
-			"title": "Базова анатомія",
-			"text": "Хребет має шийний, грудний, поперековий, крижовий і куприковий відділи. Його природні вигини різняться в різних людей і змінюються залежно від положення. У багатьох підйомах із вагою корисна стартова стратегія полягає в тому, щоб тримати хребет контрольованим і поблизу власного комфортного нейтрального діапазону, особливо поки ви вчитеся."
+			"title": "Anatomie de base",
+			"text": "La colonne vertébrale comprend des régions cervicale, thoracique, lombaire, sacrée et coccygienne. Ses courbures naturelles diffèrent d’une personne à l’autre et changent selon la position. Dans de nombreux mouvements chargés, garder la colonne contrôlée et proche de votre propre plage neutre confortable est une stratégie de départ utile, surtout pendant l’apprentissage."
 		},
 		{
-			"title": "Що входить до «кору»",
-			"text": "Прямі й косі м’язи живота, глибші м’язи тулуба, розгиначі спини, діафрагма та м’язи тазового дна працюють разом, щоб керувати тиском і рухом. Вони згинають тулуб, а також протидіють небажаному розгинанню, обертанню чи нахилу вбік, поки сила передається між руками й ногами."
+			"title": "Ce que comprend le « gainage »",
+			"text": "Les abdominaux, les obliques, les muscles profonds du tronc, les extenseurs du dos, le diaphragme et les muscles du plancher pelvien travaillent ensemble pour gérer la pression et le mouvement. Ils fléchissent le tronc, et ils résistent aussi à l’extension, à la rotation ou à l’inclinaison latérale non voulues pendant que la force passe entre les bras et les jambes."
 		},
 		{
-			"title": "Брейсинг і втягування",
-			"text": "Брейсинг зазвичай означає створення напруження навколо всього тулуба, ніби ви готуєтеся до легкого поштовху в живіт, і водночас контроль дихання. Втягування зосереджується на втягуванні черевної стінки всередину. Обидва можуть мати застосування, але це різні інструкції. Для важких підйомів узгоджений брейсинг зазвичай допомагає більше, ніж просте втягування живота."
+			"title": "Gainage et rentrée du ventre",
+			"text": "Gainer signifie en général créer de la tension tout autour du tronc, comme si vous vous prépariez à recevoir une légère poussée dans le ventre, tout en gardant la respiration sous contrôle. Rentrer le ventre consiste à tirer la paroi abdominale vers l’intérieur. Les deux peuvent avoir leur utilité, mais ce sont des consignes différentes. Pour le travail lourd, un gainage coordonné aide généralement plus que de simplement rentrer le ventre."
 		},
 		{
-			"title": "Внутрішньочеревний тиск",
-			"text": "Діафрагма й черевна стінка можуть створювати внутрішній тиск, що допомагає зміцнити тулуб. Точна стратегія дихання залежить від ваги та вашого досвіду. Довге інтенсивне затримання дихання може не підходити людям із деякими серцево-судинними захворюваннями, тож якщо це про вас, запитайте поради лікаря."
+			"title": "Pression intra-abdominale",
+			"text": "Votre diaphragme et votre paroi abdominale peuvent créer une pression interne qui aide à raidir le tronc. La stratégie respiratoire exacte dépend de la charge et de votre expérience. Retenir longuement et intensément son souffle peut ne pas convenir aux personnes ayant certaines maladies cardiovasculaires : si c’est votre cas, demandez conseil à votre médecin."
 		},
 		{
-			"title": "Приклад",
-			"text": "Для помірного кубкового присідання стійте рівно, зробіть комфортний вдих, напружте тулуб, опускайтеся з контролем і видихайте під час важкого підйому, якщо потрібно. Для перенесення валізи тримайте тулуб вертикально й не дозволяйте вазі тягти вас убік."
+			"title": "Exemple",
+			"text": "Pour un squat goblet modéré, tenez-vous bien droit, prenez une inspiration confortable, contractez le tronc, descendez avec contrôle et soufflez pendant la montée difficile si besoin. Pour une marche du fermier à une main, gardez le tronc droit et ne laissez pas le poids vous tirer sur le côté."
 		},
 		{
-			"title": "Тренування кору",
-			"text": "Робота над кором охоплює планки, «мертвих жуків», перенесення й основні рухові патерни, а також скручування. Жодне положення хребта не є безпечним для всіх, а брейсинг не компенсує вибору розумної ваги."
+			"title": "Travailler le gainage",
+			"text": "Le travail du tronc comprend les planches, les dead bugs, les marches chargées et les grands schémas de mouvement, en plus des relevés de buste. Aucune position de la colonne n’est sûre pour tout le monde, et le gainage ne compense pas le choix d’une charge raisonnable."
 		}
 	],
 	"sources": [
 		{
-			"label": "Позиційна заява ACSM 2026",
+			"label": "Prise de position 2026 de l’ACSM",
 			"url": "https://pubmed.ncbi.nlm.nih.gov/41843416/"
 		},
 		{
-			"label": "Рекомендації CDC щодо фізичної активності",
+			"label": "CDC : recommandations sur l’activité physique",
 			"url": "https://www.cdc.gov/healthy-weight-growth/physical-activity/getting-started.html"
 		}
 	]

@@ -1,0 +1,18 @@
+[
+	{
+		"ua": "Не вдалося завантажити матеріал",
+		"en": "Could not load this page",
+		"cs": "Stránku se nepodařilo načíst",
+		"de": "Diese Seite konnte nicht geladen werden",
+		"el": "Δεν ήταν δυνατή η φόρτωση της σελίδας",
+		"es": "No se pudo cargar esta página",
+		"fr": "Impossible de charger cette page",
+		"hu": "Az oldal betöltése nem sikerült",
+		"it": "Impossibile caricare questa pagina",
+		"nl": "Deze pagina kon niet worden geladen",
+		"pl": "Nie udało się wczytać tej strony",
+		"pt": "Não foi possível carregar esta página",
+		"ro": "Pagina nu a putut fi încărcată",
+		"sv": "Det gick inte att läsa in sidan"
+	}
+]

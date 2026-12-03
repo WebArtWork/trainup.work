@@ -1,33 +1,33 @@
 {
 	"sections": [
 		{
-			"title": "Миттєва високопотужна енергія",
-			"text": "Система АТФ-креатинфосфат (фосфагенна) може швидко поповнювати АТФ під час коротких високопотужних зусиль, як-от стрибок, старт спринту чи важкий підхід. Вона може підтримувати максимальну віддачу лише недовго, що допомагає пояснити, чому кілька хвилин відпочинку можуть відновити результат між важкими силовими чи швидкісними зусиллями."
+			"title": "Énergie immédiate de forte puissance",
+			"text": "Le système ATP-phosphocréatine (phosphagène) peut refaire rapidement de l’ATP pendant des efforts courts de forte puissance comme un saut, un départ de sprint ou une série lourde. Il ne peut maintenir une production maximale que peu de temps, ce qui aide à comprendre pourquoi plusieurs minutes de repos peuvent rétablir la performance entre des efforts intenses de force ou de vitesse."
 		},
 		{
-			"title": "Швидке розщеплення вуглеводів",
-			"text": "Анаеробний гліколіз постачає АТФ із вуглеводів, а реакції, що його виробляють, не потребують кисню. Він найважливіший під час важких зусиль, що тривають від багатьох секунд до кількох хвилин. Лактат часто називають «відходами» чи звинувачують як єдину причину болючості, але тіло також використовує його як паливо та метаболічний сигнал."
+			"title": "Dégradation rapide des glucides",
+			"text": "La glycolyse anaérobie fournit de l’ATP à partir des glucides, et les réactions qui la produisent n’ont pas besoin d’oxygène. Elle compte surtout pendant les efforts intenses qui durent de plusieurs secondes à quelques minutes. Le lactate est souvent appelé « déchet » ou accusé d’être la seule cause des courbatures, mais votre corps l’utilise aussi comme carburant et comme signal métabolique."
 		},
 		{
-			"title": "Тривале аеробне вироблення",
-			"text": "Окисний метаболізм у мітохондріях використовує кисень, щоб робити АТФ з вуглеводів і жирів. Він забезпечує довгі прогулянки, їзду на велосипеді, рівний біг і значну частину відновлення між важкими інтервалами. Навіть короткі зусилля отримують частку аеробного внеску, адже системи ніколи не вмикаються й вимикаються в окремих часових рамках."
+			"title": "Production aérobie soutenue",
+			"text": "Le métabolisme oxydatif dans les mitochondries utilise l’oxygène pour fabriquer de l’ATP à partir des glucides et des graisses. Il alimente les longues marches, le vélo, la course régulière et une grande partie de la récupération entre des intervalles intenses. Même les efforts courts reçoivent une certaine contribution aérobie, car les systèmes ne s’allument et ne s’éteignent jamais dans des cases de temps séparées."
 		},
 		{
-			"title": "Чому важливі тривалість і відпочинок",
-			"text": "Майже максимальний п’ятисекундний спринт і 30-хвилинна прогулянка потребують дуже різної потужності. Повторювані 20-секундні важкі інтервали з коротким відпочинком ускладнюють підтримання віддачі, коли наростає втома. Важкі підходи зі штангою зазвичай потребують довшого відпочинку, щоб зберегти силу й техніку, а мета не в тому, щоб задихатися якомога сильніше."
+			"title": "Pourquoi la durée et le repos comptent",
+			"text": "Un sprint de cinq secondes proche du maximum et une marche de 30 minutes demandent des puissances très différentes. Des intervalles intenses répétés de 20 secondes avec de courts repos rendent plus difficile le maintien de la production à mesure que la fatigue s’installe. Les séries lourdes à la barre demandent généralement des repos plus longs pour garder votre force et votre technique : l’objectif n’est pas d’être le plus essoufflé possible."
 		},
 		{
-			"title": "Застосування на практиці",
-			"text": "Давайте собі достатньо відновлення, коли головна ціль є сила чи швидкість. Використовуйте рівну помірну активність, щоб розвивати аеробну здатність. Застосовуйте інтервали для витривалості, коли вони підходять, і підбирайте роботу та відпочинок за поточними можливостями. Високий пульс під час підйомів не означає, що заняття дало такий самий аеробний стимул, як тривале кардіо."
+			"title": "En pratique",
+			"text": "Donnez-vous assez de récupération quand la force ou la vitesse est la cible principale. Utilisez une activité modérée régulière pour développer la capacité aérobie. Utilisez des intervalles pour l’endurance quand ils conviennent, et réglez l’effort et le repos selon votre capacité actuelle. Une fréquence cardiaque élevée pendant la musculation ne veut pas dire que la séance vous a apporté le même stimulus aérobie qu’un cardio soutenu."
 		}
 	],
 	"sources": [
 		{
-			"label": "Позиційна заява ACSM 2026",
+			"label": "Prise de position 2026 de l’ACSM",
 			"url": "https://pubmed.ncbi.nlm.nih.gov/41843416/"
 		},
 		{
-			"label": "Настанови ВООЗ щодо аеробної активності",
+			"label": "Lignes directrices de l’OMS sur l’activité aérobie",
 			"url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity"
 		}
 	]

@@ -122,9 +122,27 @@ export class NutritionComponent {
 
 		return target
 			? [
-					{ key: 'protein', label: 'Білки', eaten: eaten.protein, planned: planned.protein, target: target.protein },
-					{ key: 'carbs', label: 'Вуглеводи', eaten: eaten.carbs, planned: planned.carbs, target: target.carbs },
-					{ key: 'fat', label: 'Жири', eaten: eaten.fat, planned: planned.fat, target: target.fat },
+					{
+						key: 'protein',
+						label: 'Білки',
+						eaten: eaten.protein,
+						planned: planned.protein,
+						target: target.protein,
+					},
+					{
+						key: 'carbs',
+						label: 'Вуглеводи',
+						eaten: eaten.carbs,
+						planned: planned.carbs,
+						target: target.carbs,
+					},
+					{
+						key: 'fat',
+						label: 'Жири',
+						eaten: eaten.fat,
+						planned: planned.fat,
+						target: target.fat,
+					},
 				]
 			: [];
 	});
@@ -155,9 +173,7 @@ export class NutritionComponent {
 				this.nutrition.ensureSettings(),
 			]);
 			// The day starts from the diet plan, so it needs the settings first.
-			await Promise.all([
-				this.nutrition.loadDay(this.date()),
-			]);
+			await Promise.all([this.nutrition.loadDay(this.date())]);
 			this.state.set('ready');
 		} catch (error) {
 			console.error(error);
@@ -231,7 +247,7 @@ export class NutritionComponent {
 		const carbs = this.draft.carbs ?? 0;
 		const fat = this.draft.fat ?? 0;
 
-		await this._save(() =>
+		const saved = await this._save(() =>
 			this.nutrition.addFood({
 				meal,
 				name: this.draft.name.trim().slice(0, 120),
@@ -243,8 +259,10 @@ export class NutritionComponent {
 				eaten: !this.isFuture(),
 			}),
 		);
-		this.draft = emptyDraft();
-		this.openMeal.set(null);
+		if (saved) {
+			this.draft = emptyDraft();
+			this.openMeal.set(null);
+		}
 	}
 
 	protected toggleEaten(food: FoodEntry) {
@@ -263,17 +281,25 @@ export class NutritionComponent {
 		return this._save(() => this.nutrition.saveGoal(goal));
 	}
 
-	private async _save(action: () => Promise<void>) {
+	private async _save(action: () => Promise<void>): Promise<boolean> {
 		this.saveError.set(false);
 		try {
 			await action();
+			return true;
 		} catch (error) {
 			console.error(error);
 			this.saveError.set(true);
+			return false;
 		}
 	}
 }
 
-function emptyDraft(): { name: string; kcal: number | null; protein: number | null; carbs: number | null; fat: number | null } {
+function emptyDraft(): {
+	name: string;
+	kcal: number | null;
+	protein: number | null;
+	carbs: number | null;
+	fat: number | null;
+} {
 	return { name: '', kcal: null, protein: null, carbs: null, fat: null };
 }

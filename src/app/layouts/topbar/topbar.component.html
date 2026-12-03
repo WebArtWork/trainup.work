@@ -2,12 +2,12 @@
 	class="relative z-50 pt-[env(safe-area-inset-top)] border-b-2 border-[var(--c-border)] bg-[var(--c-bg-primary)]/90 backdrop-blur supports-[backdrop-filter]:bg-[var(--c-bg-primary)]/75 dark:border-b dark:border-[var(--c-border)] dark:bg-[var(--c-bg-primary)]/70"
 >
 	<div
-		class="page-wrap flex min-h-[4.5rem] items-center justify-between gap-3 py-3"
+		class="page-wrap flex min-h-[4.5rem] items-center justify-between gap-3 py-3 max-sm:flex-wrap"
 		[class.page-wrap-narrow]="narrow()"
 	>
 		<a
 			[translate]="{ ariaLabel: 'Перейти на головну сторінку' }"
-			class="theme-focus inline-flex items-center gap-3 rounded-[var(--radius-btn)]"
+			class="theme-focus inline-flex min-h-11 min-w-11 items-center justify-center gap-3 rounded-[var(--radius-btn)]"
 			[routerLink]="homeLink()"
 		>
 			<img
@@ -39,7 +39,10 @@
 			}
 		}
 
-		<div class="ml-auto flex items-center gap-2 sm:gap-3">
+		<div
+			class="ml-auto flex items-center gap-2 sm:gap-3"
+			[class]="links().length ? 'max-sm:contents' : ''"
+		>
 			@if (cta()) {
 				<a class="btn btn-primary btn-sm max-sm:hidden" routerLink="/dashboard">
 					<span translate>Відкрити застосунок</span>
@@ -49,27 +52,43 @@
 			@if (datePicker(); as picker) {
 				<div class="relative flex items-center">
 					<button
-						class="btn btn-ghost h-11 w-8 shrink-0 !p-0 max-sm:hidden"
+						class="btn btn-ghost h-11 w-11 shrink-0 !p-0 max-sm:hidden"
 						type="button"
 						[translate]="{ ariaLabel: 'Попередній день' }"
 						(click)="picker.select(shiftDay(picker.value, -1))"
 					>
-						<span class="material-symbols-outlined text-[22px]" aria-hidden="true">chevron_left</span>
-					</button>
-					<button class="icon-btn flex-col leading-none" type="button" (click)="openPicker(pickerInput)">
-						<span class="text-sm font-bold tabular-nums text-[var(--c-text-strong)]" aria-hidden="true">{{ picker.day }}</span>
-						<span class="text-[0.6rem] font-semibold uppercase text-[var(--c-text-muted)]" aria-hidden="true">{{
-							picker.month
-						}}</span>
-						<span class="sr-only">{{ picker.label }}. <span translate>Вибрати день</span></span>
+						<span class="material-symbols-outlined text-[22px]" aria-hidden="true"
+							>chevron_left</span
+						>
 					</button>
 					<button
-						class="btn btn-ghost h-11 w-8 shrink-0 !p-0 max-sm:hidden"
+						class="icon-btn flex-col leading-none"
+						type="button"
+						(click)="openPicker(pickerInput)"
+					>
+						<span
+							class="text-sm font-bold tabular-nums text-[var(--c-text-strong)]"
+							aria-hidden="true"
+							>{{ picker.day }}</span
+						>
+						<span
+							class="text-[0.6rem] font-semibold uppercase text-[var(--c-text-muted)]"
+							aria-hidden="true"
+							>{{ picker.month }}</span
+						>
+						<span class="sr-only"
+							>{{ picker.label }}. <span translate>Вибрати день</span></span
+						>
+					</button>
+					<button
+						class="btn btn-ghost h-11 w-11 shrink-0 !p-0 max-sm:hidden"
 						type="button"
 						[translate]="{ ariaLabel: 'Наступний день' }"
 						(click)="picker.select(shiftDay(picker.value, 1))"
 					>
-						<span class="material-symbols-outlined text-[22px]" aria-hidden="true">chevron_right</span>
+						<span class="material-symbols-outlined text-[22px]" aria-hidden="true"
+							>chevron_right</span
+						>
 					</button>
 					<input
 						#pickerInput
@@ -78,30 +97,42 @@
 						tabindex="-1"
 						aria-hidden="true"
 						[value]="picker.value"
-						(change)="$any($event.target).value && picker.select($any($event.target).value)"
+						(change)="
+							$any($event.target).value && picker.select($any($event.target).value)
+						"
 					/>
 				</div>
 			}
 
-			@for (link of links(); track link.path) {
-				<a
-					class="icon-btn relative"
-					[routerLink]="link.path"
-					[queryParams]="link.queryParams"
-					routerLinkActive="ring-2 ring-[var(--c-primary)]"
-					[routerLinkActiveOptions]="{ exact: true }"
-					ariaCurrentWhenActive="page"
-					[translate]="{ ariaLabel: link.label }"
+			@if (links().length) {
+				<nav
+					class="flex items-center gap-2 max-sm:order-last max-sm:w-full max-sm:justify-start max-sm:border-t max-sm:border-[var(--c-border)] max-sm:pt-2 sm:contents"
 				>
-					<span class="material-symbols-outlined text-[22px]" aria-hidden="true">{{ link.icon }}</span>
-					@if (link.badge) {
-						<span
-							class="absolute -right-1 -top-1 flex h-5 min-w-5 items-center justify-center rounded-full bg-[var(--c-primary)] px-1 text-[0.7rem] font-bold text-[var(--c-on-primary,#fff)]"
+					@for (link of links(); track link.path) {
+						<a
+							class="icon-btn relative"
+							[routerLink]="link.path"
+							[queryParams]="link.queryParams"
+							routerLinkActive="ring-2 ring-[var(--c-primary)]"
+							[routerLinkActiveOptions]="{ exact: true }"
+							ariaCurrentWhenActive="page"
+							[translate]="{ ariaLabel: link.label }"
 						>
-							{{ link.badge }}
-						</span>
+							<span
+								class="material-symbols-outlined text-[22px]"
+								aria-hidden="true"
+								>{{ link.icon }}</span
+							>
+							@if (link.badge) {
+								<span
+									class="absolute -right-1 -top-1 flex h-5 min-w-5 items-center justify-center rounded-full bg-[var(--c-primary)] px-1 text-[0.7rem] font-bold text-[var(--c-on-primary,#fff)]"
+								>
+									{{ link.badge }}
+								</span>
+							}
+						</a>
 					}
-				</a>
+				</nav>
 			}
 
 			@if (filters()) {
@@ -111,7 +142,9 @@
 					[translate]="{ ariaLabel: 'Фільтри' }"
 					(click)="filtersClick.emit()"
 				>
-					<span class="material-symbols-outlined text-[22px]" aria-hidden="true">tune</span>
+					<span class="material-symbols-outlined text-[22px]" aria-hidden="true"
+						>tune</span
+					>
 					@if (filterCount() > 0) {
 						<span
 							class="absolute -right-1 -top-1 flex h-5 min-w-5 items-center justify-center rounded-full bg-[var(--c-primary)] px-1 text-[0.7rem] font-bold text-[var(--c-on-primary,#fff)]"
@@ -140,7 +173,9 @@
 							(error)="brokenPhoto.set(account.photoUrl)"
 						/>
 					} @else {
-						<span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+						<span class="material-symbols-outlined text-[22px]" aria-hidden="true"
+							>person</span
+						>
 					}
 				</a>
 			}

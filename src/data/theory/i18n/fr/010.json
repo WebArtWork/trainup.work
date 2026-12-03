@@ -1,33 +1,33 @@
 {
 	"sections": [
 		{
-			"title": "Концентрична дія",
-			"text": "М’яз створює силу, поки загалом вкорочується. У згинанні рук на біцепс згиначі ліктя вкорочуються, коли вага піднімається. Під час підйому з присідання кілька розгиначів стегна й коліна працюють, щоб підняти вас. «Концентрична» описує, що робить м’яз, а це не завжди те саме, що вправа виглядає як рух угору."
+			"title": "Action concentrique",
+			"text": "Le muscle produit de la force en se raccourcissant globalement. Dans un curl biceps, les fléchisseurs du coude se raccourcissent quand le poids monte. En remontant d’un squat, plusieurs extenseurs de la hanche et du genou travaillent pour vous soulever. « Concentrique » décrit ce que fait un muscle, ce qui ne correspond pas toujours à un exercice qui ressemble à un mouvement vers le haut."
 		},
 		{
-			"title": "Ексцентрична дія",
-			"text": "М’яз створює силу, поки видовжується під навантаженням, часто гальмуючи рух. Опускання гантелі в згинанні рук чи сідання в присідання використовує ексцентричну дію основних робочих м’язів. Ця фаза допомагає силі й росту м’язів, але дуже незнайома ексцентрична робота може викликати сильну болючість. Нарощуйте її поступово й не перебільшуйте навмисно кожну фазу опускання."
+			"title": "Action excentrique",
+			"text": "Le muscle produit de la force en s’allongeant sous charge, souvent pour freiner un mouvement. Descendre l’haltère d’un curl ou s’asseoir dans un squat fait travailler les principaux muscles en excentrique. Cette phase aide la force et la croissance musculaire, mais un travail excentrique très inhabituel peut causer beaucoup de courbatures. Montez-le progressivement, et n’exagérez pas volontairement chaque phase de descente."
 		},
 		{
-			"title": "Ізометрична дія",
-			"text": "М’яз створює силу без помітної зміни загальної довжини чи кута суглоба, який він контролює. Планки та стілець біля стіни є очевидними прикладами, а м’язи тулуба працюють приблизно ізометрично, коли ви тримаєте важке перенесення. Утримання в одному куті не є ідеальною заміною руху в повній амплітуді."
+			"title": "Action isométrique",
+			"text": "Le muscle produit de la force sans grand changement de sa longueur globale ni de l’angle de l’articulation qu’il contrôle. La planche et la chaise contre le mur en sont des exemples clairs, et vos muscles du tronc travaillent à peu près en isométrique quand vous tenez une marche chargée. Un maintien à un seul angle ne remplace pas parfaitement un mouvement sur toute l’amplitude."
 		},
 		{
-			"title": "Ролі змінюються залежно від завдання",
-			"text": "Агоніст є основним учасником задуманої дії, а антагоніст протидіє їй або допомагає регулювати рух. Синергісти допомагають, а стабілізатори контролюють суглоби чи частини тіла. У віджиманні груди й трицепси виконують жим, а м’язи тулуба тримають вас вирівняними. Ці ролі залежать від руху, тож м’яз не має постійної мітки."
+			"title": "Les rôles changent selon la tâche",
+			"text": "Un agoniste contribue principalement au mouvement voulu, et un antagoniste s’y oppose ou aide à le réguler. Les synergistes aident, et les stabilisateurs contrôlent les articulations ou les segments du corps. Dans une pompe, les pectoraux et les triceps poussent pendant que les muscles du tronc vous gardent aligné. Ces rôles dépendent du mouvement : un muscle n’a donc pas d’étiquette permanente."
 		},
 		{
-			"title": "Застосування на практиці",
-			"text": "Опускайте з контролем, уникайте неконтрольованого відскоку й жміть чи тягніть у амплітуді, яку контролюєте. Утримання на час корисні, коли завдання не потребує руху, а динамічні повторення корисні, коли ви хочете силу в русі. У TrainUp кожна вправа задана повтореннями або часом утримання, а таймер утримання відстежує ваші утримання. Нотатки про техніку й темп допомагають робити хороші повторення, але повільніший рух не завжди дає швидші результати."
+			"title": "En pratique",
+			"text": "Descendez avec contrôle, évitez les rebonds incontrôlés, et poussez ou tirez sur une amplitude que vous maîtrisez. Les maintiens chronométrés sont utiles quand la tâche ne demande aucun mouvement, et les répétitions dynamiques quand vous voulez de la force en mouvement. Dans TrainUp, chaque exercice est défini en répétitions ou en durée de maintien, et le minuteur de maintien suit vos maintiens. Les notes de technique et le tempo vous aident à faire de bonnes répétitions."
 		}
 	],
 	"sources": [
 		{
-			"label": "Позиційна заява ACSM 2026",
+			"label": "Prise de position 2026 de l’ACSM",
 			"url": "https://pubmed.ncbi.nlm.nih.gov/41843416/"
 		},
 		{
-			"label": "Огляд механізмів м’язової гіпертрофії",
+			"label": "Revue des mécanismes de l’hypertrophie musculaire",
 			"url": "https://pubmed.ncbi.nlm.nih.gov/37382939/"
 		}
 	]

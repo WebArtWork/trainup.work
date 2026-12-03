@@ -1,0 +1,6060 @@
+[
+  {
+    "status": "fulfilled",
+    "value": {
+      "name": "final food catalog",
+      "status": "completed",
+      "measured": true,
+      "score": 0,
+      "summary": {
+        "critical": 0,
+        "serious": 21,
+        "moderate": 55,
+        "total": 76
+      },
+      "findings": [
+        {
+          "ruleId": "spacing/off-scale-value",
+          "state": "/store/food 390",
+          "severity": "moderate",
+          "message": "/store/food 390 uses 4 off-scale spacing values across 19 elements: 2px, 6px, 17.6px, 112px.",
+          "fix": "Replace the measured values with the nearest project spacing token. Active scale: 4, 8, 12, 16, 24, 32, 48, 64, 96, 128px.",
+          "elementIds": [
+            "div@23",
+            "button@38",
+            "button@52",
+            "button@66",
+            "button@80",
+            "button@94",
+            "button@108",
+            "button@122",
+            "button@136",
+            "button@150",
+            "button@164",
+            "button@178",
+            "button@190",
+            "button@202",
+            "ul@206",
+            "a@208",
+            "a@212",
+            "a@216",
+            "a@220"
+          ],
+          "evidence": [
+            {
+              "label": "div@23 padding bottom",
+              "value": 112,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding right",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding left",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding right",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding left",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding right",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding left",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding right",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding left",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding right",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding left",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding right",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding left",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding right",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding left",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding right",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding left",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding right",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding left",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding right",
+              "value": 17.6,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-1"
+        },
+        {
+          "ruleId": "spacing/baseline-drift",
+          "state": "/store/food 390",
+          "severity": "serious",
+          "message": "The smaller text sits 7.7px above the baseline of the larger text beside it. The same holds in 6 more copies of this row.",
+          "fix": "Set align-items: baseline on the row that holds the larger text and the smaller text. If the row also holds an icon, wrap the two in their own baseline row and centre that row with the icon. Otherwise move the smaller text 7.7px down.",
+          "elementIds": [
+            "span@40",
+            "span@39",
+            "button@38",
+            "span@54",
+            "span@53",
+            "button@52",
+            "span@96",
+            "span@95",
+            "button@94",
+            "span@110",
+            "span@109",
+            "button@108",
+            "span@152",
+            "span@151",
+            "button@150",
+            "span@166",
+            "span@165",
+            "button@164",
+            "span@204",
+            "span@203",
+            "button@202"
+          ],
+          "evidence": [
+            {
+              "label": "The larger text baseline",
+              "value": 419.8,
+              "unit": "px"
+            },
+            {
+              "label": "The smaller text baseline",
+              "value": 412.1,
+              "unit": "px"
+            },
+            {
+              "label": "Offset",
+              "value": -7.7,
+              "unit": "px"
+            },
+            {
+              "label": "Copies with the same fault",
+              "value": 7,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-2"
+        },
+        {
+          "ruleId": "spacing/baseline-drift",
+          "state": "/store/food 390",
+          "severity": "serious",
+          "message": "The smaller text sits 7.6px above the baseline of the larger text beside it. The same holds in 5 more copies of this row.",
+          "fix": "Set align-items: baseline on the row that holds the larger text and the smaller text. If the row also holds an icon, wrap the two in their own baseline row and centre that row with the icon. Otherwise move the smaller text 7.6px down.",
+          "elementIds": [
+            "span@68",
+            "span@67",
+            "button@66",
+            "span@82",
+            "span@81",
+            "button@80",
+            "span@124",
+            "span@123",
+            "button@122",
+            "span@138",
+            "span@137",
+            "button@136",
+            "span@180",
+            "span@179",
+            "button@178",
+            "span@192",
+            "span@191",
+            "button@190"
+          ],
+          "evidence": [
+            {
+              "label": "The larger text baseline",
+              "value": 732.5,
+              "unit": "px"
+            },
+            {
+              "label": "The smaller text baseline",
+              "value": 724.9,
+              "unit": "px"
+            },
+            {
+              "label": "Offset",
+              "value": -7.6,
+              "unit": "px"
+            },
+            {
+              "label": "Copies with the same fault",
+              "value": 6,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-3"
+        },
+        {
+          "ruleId": "spacing/leading-edge-drift",
+          "state": "/store/food 390",
+          "severity": "serious",
+          "message": "2 stacked text blocks should start on one left edge, but a text block starts 6px right of it.",
+          "fix": "Start every block at x=80px: move the text block 6px left. Use the same padding token on each block's container.",
+          "elementIds": [
+            "span@14",
+            "h1@9"
+          ],
+          "evidence": [
+            {
+              "label": "Їжа й добавки left edge",
+              "value": 80,
+              "unit": "px"
+            },
+            {
+              "label": "Text block 2 left edge",
+              "value": 86,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-4"
+        },
+        {
+          "ruleId": "spacing/cramped-control-label",
+          "state": "/store/food 390",
+          "severity": "moderate",
+          "message": "Обладнання leaves its label 10px of side room against 10px above and below.",
+          "fix": "Give the label at least 12px side room (the button's own padding), shorten the label, or widen the control; never cut the padding to make a label fit.",
+          "elementIds": [
+            "a@11"
+          ],
+          "evidence": [
+            {
+              "label": "Side room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Top and bottom room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Least side room",
+              "value": 12,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-5"
+        },
+        {
+          "ruleId": "spacing/cramped-control-label",
+          "state": "/store/food 390",
+          "severity": "moderate",
+          "message": "Їжа й добавки leaves its label 10px of side room against 10px above and below.",
+          "fix": "Give the label at least 12px side room (the button's own padding), shorten the label, or widen the control; never cut the padding to make a label fit.",
+          "elementIds": [
+            "a@13"
+          ],
+          "evidence": [
+            {
+              "label": "Side room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Top and bottom room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Least side room",
+              "value": 12,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-6"
+        },
+        {
+          "ruleId": "spacing/cramped-control-label",
+          "state": "/store/food 390",
+          "severity": "moderate",
+          "message": "Мої замовлення leaves its label 10px of side room against 10px above and below.",
+          "fix": "Give the label at least 12px side room (the button's own padding), shorten the label, or widen the control; never cut the padding to make a label fit.",
+          "elementIds": [
+            "a@15"
+          ],
+          "evidence": [
+            {
+              "label": "Side room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Top and bottom room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Least side room",
+              "value": 12,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-7"
+        },
+        {
+          "ruleId": "spacing/cramped-control-label",
+          "state": "/store/food 390",
+          "severity": "moderate",
+          "message": "Кошик leaves its label 10px of side room against 10px above and below.",
+          "fix": "Give the label at least 12px side room (the button's own padding), shorten the label, or widen the control; never cut the padding to make a label fit.",
+          "elementIds": [
+            "a@17"
+          ],
+          "evidence": [
+            {
+              "label": "Side room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Top and bottom room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Least side room",
+              "value": 12,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-8"
+        },
+        {
+          "ruleId": "spacing/cramped-control-label",
+          "state": "/store/food 390",
+          "severity": "moderate",
+          "message": "Профіль leaves its label 10px of side room against 10px above and below.",
+          "fix": "Give the label at least 12px side room (the button's own padding), shorten the label, or widen the control; never cut the padding to make a label fit.",
+          "elementIds": [
+            "a@19"
+          ],
+          "evidence": [
+            {
+              "label": "Side room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Top and bottom room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Least side room",
+              "value": 12,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-9"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 390",
+          "severity": "moderate",
+          "message": "Li@27 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@27",
+            "button@38"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-10"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 390",
+          "severity": "moderate",
+          "message": "Li@41 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@41",
+            "button@52"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-11"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 390",
+          "severity": "moderate",
+          "message": "Li@55 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@55",
+            "button@66"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-12"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 390",
+          "severity": "moderate",
+          "message": "Li@69 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@69",
+            "button@80"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-13"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 390",
+          "severity": "moderate",
+          "message": "Li@83 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@83",
+            "button@94"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-14"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 390",
+          "severity": "moderate",
+          "message": "Li@97 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@97",
+            "button@108"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-15"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 390",
+          "severity": "moderate",
+          "message": "Li@111 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@111",
+            "button@122"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-16"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 390",
+          "severity": "moderate",
+          "message": "Li@125 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@125",
+            "button@136"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-17"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 390",
+          "severity": "moderate",
+          "message": "Li@139 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@139",
+            "button@150"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-18"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 390",
+          "severity": "moderate",
+          "message": "Li@153 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@153",
+            "button@164"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-19"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 390",
+          "severity": "moderate",
+          "message": "Li@167 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@167",
+            "button@178"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-20"
+        },
+        {
+          "ruleId": "spacing/text-over-layer",
+          "state": "/store/food 390",
+          "severity": "serious",
+          "message": "header@5 paints over the text span@12.",
+          "fix": "Give the text a solid or frosted backing, or keep the layer out of the text's box. Check it on a screenshot at the busiest state, with every moving layer where it covers the most text.",
+          "elementIds": [
+            "span@12",
+            "header@5"
+          ],
+          "evidence": [
+            {
+              "label": "Overlap width",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Overlap height",
+              "value": 17,
+              "unit": "px"
+            },
+            {
+              "label": "Layer paints",
+              "value": "over the text"
+            }
+          ],
+          "id": "spacing-21"
+        },
+        {
+          "ruleId": "spacing/text-over-layer",
+          "state": "/store/food 390",
+          "severity": "serious",
+          "message": "header@5 paints over the text span@14.",
+          "fix": "Give the text a solid or frosted backing, or keep the layer out of the text's box. Check it on a screenshot at the busiest state, with every moving layer where it covers the most text.",
+          "elementIds": [
+            "span@14",
+            "header@5"
+          ],
+          "evidence": [
+            {
+              "label": "Overlap width",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Overlap height",
+              "value": 17,
+              "unit": "px"
+            },
+            {
+              "label": "Layer paints",
+              "value": "over the text"
+            }
+          ],
+          "id": "spacing-22"
+        },
+        {
+          "ruleId": "spacing/text-over-layer",
+          "state": "/store/food 390",
+          "severity": "serious",
+          "message": "header@5 paints over the text span@16.",
+          "fix": "Give the text a solid or frosted backing, or keep the layer out of the text's box. Check it on a screenshot at the busiest state, with every moving layer where it covers the most text.",
+          "elementIds": [
+            "span@16",
+            "header@5"
+          ],
+          "evidence": [
+            {
+              "label": "Overlap width",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Overlap height",
+              "value": 17,
+              "unit": "px"
+            },
+            {
+              "label": "Layer paints",
+              "value": "over the text"
+            }
+          ],
+          "id": "spacing-23"
+        },
+        {
+          "ruleId": "spacing/text-over-layer",
+          "state": "/store/food 390",
+          "severity": "serious",
+          "message": "header@5 paints over the text span@18.",
+          "fix": "Give the text a solid or frosted backing, or keep the layer out of the text's box. Check it on a screenshot at the busiest state, with every moving layer where it covers the most text.",
+          "elementIds": [
+            "span@18",
+            "header@5"
+          ],
+          "evidence": [
+            {
+              "label": "Overlap width",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Overlap height",
+              "value": 17,
+              "unit": "px"
+            },
+            {
+              "label": "Layer paints",
+              "value": "over the text"
+            }
+          ],
+          "id": "spacing-24"
+        },
+        {
+          "ruleId": "spacing/text-over-layer",
+          "state": "/store/food 390",
+          "severity": "serious",
+          "message": "header@5 paints over the text span@20.",
+          "fix": "Give the text a solid or frosted backing, or keep the layer out of the text's box. Check it on a screenshot at the busiest state, with every moving layer where it covers the most text.",
+          "elementIds": [
+            "span@20",
+            "header@5"
+          ],
+          "evidence": [
+            {
+              "label": "Overlap width",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Overlap height",
+              "value": 17,
+              "unit": "px"
+            },
+            {
+              "label": "Layer paints",
+              "value": "over the text"
+            }
+          ],
+          "id": "spacing-25"
+        },
+        {
+          "ruleId": "surface/drop-shadow",
+          "state": "/store/food 390",
+          "severity": "serious",
+          "message": "26 boxes in the page carry a drop shadow.",
+          "fix": "Use a hairline edge or a tint; keep drop shadows for menus, popovers, dialogs and toasts.",
+          "elementIds": [
+            "li@27",
+            "button@38",
+            "li@41",
+            "button@52",
+            "li@55",
+            "button@66"
+          ],
+          "evidence": [
+            {
+              "label": "Boxes with a drop shadow",
+              "value": 26,
+              "unit": "count"
+            },
+            {
+              "label": "First shadow",
+              "value": "rgb(240, 223, 203) 0px 3px 0px 0px"
+            }
+          ],
+          "id": "spacing-26"
+        },
+        {
+          "ruleId": "spacing/off-scale-value",
+          "state": "/store/food 1440",
+          "severity": "moderate",
+          "message": "/store/food 1440 uses 4 off-scale spacing values across 19 elements: 2px, 6px, 17.6px, 112px.",
+          "fix": "Replace the measured values with the nearest project spacing token. Active scale: 4, 8, 12, 16, 24, 32, 48, 64, 96, 128px.",
+          "elementIds": [
+            "div@23",
+            "button@38",
+            "button@52",
+            "button@66",
+            "button@80",
+            "button@94",
+            "button@108",
+            "button@122",
+            "button@136",
+            "button@150",
+            "button@164",
+            "button@178",
+            "button@190",
+            "button@202",
+            "ul@206",
+            "a@208",
+            "a@212",
+            "a@216",
+            "a@220"
+          ],
+          "evidence": [
+            {
+              "label": "div@23 padding bottom",
+              "value": 112,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding right",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding left",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding right",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding left",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding right",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding left",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding right",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding left",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding right",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding left",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding right",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding left",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding right",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding left",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding right",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding left",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding right",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding left",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding right",
+              "value": 17.6,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-27"
+        },
+        {
+          "ruleId": "spacing/baseline-drift",
+          "state": "/store/food 1440",
+          "severity": "serious",
+          "message": "The smaller text sits 7.6px above the baseline of the larger text beside it. The same holds in 12 more copies of this row.",
+          "fix": "Set align-items: baseline on the row that holds the larger text and the smaller text. If the row also holds an icon, wrap the two in their own baseline row and centre that row with the icon. Otherwise move the smaller text 7.6px down.",
+          "elementIds": [
+            "span@40",
+            "span@39",
+            "button@38",
+            "span@54",
+            "span@53",
+            "button@52",
+            "span@68",
+            "span@67",
+            "button@66",
+            "span@82",
+            "span@81",
+            "button@80",
+            "span@96",
+            "span@95",
+            "button@94",
+            "span@110",
+            "span@109",
+            "button@108",
+            "span@124",
+            "span@123",
+            "button@122",
+            "span@138",
+            "span@137",
+            "button@136",
+            "span@152",
+            "span@151",
+            "button@150",
+            "span@166",
+            "span@165",
+            "button@164",
+            "span@180",
+            "span@179",
+            "button@178",
+            "span@192",
+            "span@191",
+            "button@190",
+            "span@204",
+            "span@203",
+            "button@202"
+          ],
+          "evidence": [
+            {
+              "label": "The larger text baseline",
+              "value": 452.5,
+              "unit": "px"
+            },
+            {
+              "label": "The smaller text baseline",
+              "value": 444.9,
+              "unit": "px"
+            },
+            {
+              "label": "Offset",
+              "value": -7.6,
+              "unit": "px"
+            },
+            {
+              "label": "Copies with the same fault",
+              "value": 13,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-28"
+        },
+        {
+          "ruleId": "spacing/cramped-control-label",
+          "state": "/store/food 1440",
+          "severity": "moderate",
+          "message": "Обладнання leaves its label 10px of side room against 10px above and below.",
+          "fix": "Give the label at least 12px side room (the button's own padding), shorten the label, or widen the control; never cut the padding to make a label fit.",
+          "elementIds": [
+            "a@11"
+          ],
+          "evidence": [
+            {
+              "label": "Side room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Top and bottom room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Least side room",
+              "value": 12,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-29"
+        },
+        {
+          "ruleId": "spacing/cramped-control-label",
+          "state": "/store/food 1440",
+          "severity": "moderate",
+          "message": "Їжа й добавки leaves its label 10px of side room against 10px above and below.",
+          "fix": "Give the label at least 12px side room (the button's own padding), shorten the label, or widen the control; never cut the padding to make a label fit.",
+          "elementIds": [
+            "a@13"
+          ],
+          "evidence": [
+            {
+              "label": "Side room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Top and bottom room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Least side room",
+              "value": 12,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-30"
+        },
+        {
+          "ruleId": "spacing/cramped-control-label",
+          "state": "/store/food 1440",
+          "severity": "moderate",
+          "message": "Мої замовлення leaves its label 10px of side room against 10px above and below.",
+          "fix": "Give the label at least 12px side room (the button's own padding), shorten the label, or widen the control; never cut the padding to make a label fit.",
+          "elementIds": [
+            "a@15"
+          ],
+          "evidence": [
+            {
+              "label": "Side room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Top and bottom room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Least side room",
+              "value": 12,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-31"
+        },
+        {
+          "ruleId": "spacing/cramped-control-label",
+          "state": "/store/food 1440",
+          "severity": "moderate",
+          "message": "Кошик leaves its label 10px of side room against 10px above and below.",
+          "fix": "Give the label at least 12px side room (the button's own padding), shorten the label, or widen the control; never cut the padding to make a label fit.",
+          "elementIds": [
+            "a@17"
+          ],
+          "evidence": [
+            {
+              "label": "Side room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Top and bottom room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Least side room",
+              "value": 12,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-32"
+        },
+        {
+          "ruleId": "spacing/cramped-control-label",
+          "state": "/store/food 1440",
+          "severity": "moderate",
+          "message": "Профіль leaves its label 10px of side room against 10px above and below.",
+          "fix": "Give the label at least 12px side room (the button's own padding), shorten the label, or widen the control; never cut the padding to make a label fit.",
+          "elementIds": [
+            "a@19"
+          ],
+          "evidence": [
+            {
+              "label": "Side room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Top and bottom room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Least side room",
+              "value": 12,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-33"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 1440",
+          "severity": "moderate",
+          "message": "Li@27 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@27",
+            "button@38"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-34"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 1440",
+          "severity": "moderate",
+          "message": "Li@41 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@41",
+            "button@52"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-35"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 1440",
+          "severity": "moderate",
+          "message": "Li@55 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@55",
+            "button@66"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-36"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 1440",
+          "severity": "moderate",
+          "message": "Li@69 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@69",
+            "button@80"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-37"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 1440",
+          "severity": "moderate",
+          "message": "Li@83 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@83",
+            "button@94"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-38"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 1440",
+          "severity": "moderate",
+          "message": "Li@97 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@97",
+            "button@108"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-39"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 1440",
+          "severity": "moderate",
+          "message": "Li@111 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@111",
+            "button@122"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-40"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 1440",
+          "severity": "moderate",
+          "message": "Li@125 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@125",
+            "button@136"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-41"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 1440",
+          "severity": "moderate",
+          "message": "Li@139 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@139",
+            "button@150"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-42"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 1440",
+          "severity": "moderate",
+          "message": "Li@153 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@153",
+            "button@164"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-43"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 1440",
+          "severity": "moderate",
+          "message": "Li@167 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@167",
+            "button@178"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-44"
+        },
+        {
+          "ruleId": "spacing/text-over-layer",
+          "state": "/store/food 1440",
+          "severity": "serious",
+          "message": "header@5 paints over the text span@12.",
+          "fix": "Give the text a solid or frosted backing, or keep the layer out of the text's box. Check it on a screenshot at the busiest state, with every moving layer where it covers the most text.",
+          "elementIds": [
+            "span@12",
+            "header@5"
+          ],
+          "evidence": [
+            {
+              "label": "Overlap width",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Overlap height",
+              "value": 17,
+              "unit": "px"
+            },
+            {
+              "label": "Layer paints",
+              "value": "over the text"
+            }
+          ],
+          "id": "spacing-45"
+        },
+        {
+          "ruleId": "spacing/text-over-layer",
+          "state": "/store/food 1440",
+          "severity": "serious",
+          "message": "header@5 paints over the text span@14.",
+          "fix": "Give the text a solid or frosted backing, or keep the layer out of the text's box. Check it on a screenshot at the busiest state, with every moving layer where it covers the most text.",
+          "elementIds": [
+            "span@14",
+            "header@5"
+          ],
+          "evidence": [
+            {
+              "label": "Overlap width",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Overlap height",
+              "value": 17,
+              "unit": "px"
+            },
+            {
+              "label": "Layer paints",
+              "value": "over the text"
+            }
+          ],
+          "id": "spacing-46"
+        },
+        {
+          "ruleId": "spacing/text-over-layer",
+          "state": "/store/food 1440",
+          "severity": "serious",
+          "message": "header@5 paints over the text span@16.",
+          "fix": "Give the text a solid or frosted backing, or keep the layer out of the text's box. Check it on a screenshot at the busiest state, with every moving layer where it covers the most text.",
+          "elementIds": [
+            "span@16",
+            "header@5"
+          ],
+          "evidence": [
+            {
+              "label": "Overlap width",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Overlap height",
+              "value": 17,
+              "unit": "px"
+            },
+            {
+              "label": "Layer paints",
+              "value": "over the text"
+            }
+          ],
+          "id": "spacing-47"
+        },
+        {
+          "ruleId": "spacing/text-over-layer",
+          "state": "/store/food 1440",
+          "severity": "serious",
+          "message": "header@5 paints over the text span@18.",
+          "fix": "Give the text a solid or frosted backing, or keep the layer out of the text's box. Check it on a screenshot at the busiest state, with every moving layer where it covers the most text.",
+          "elementIds": [
+            "span@18",
+            "header@5"
+          ],
+          "evidence": [
+            {
+              "label": "Overlap width",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Overlap height",
+              "value": 17,
+              "unit": "px"
+            },
+            {
+              "label": "Layer paints",
+              "value": "over the text"
+            }
+          ],
+          "id": "spacing-48"
+        },
+        {
+          "ruleId": "surface/drop-shadow",
+          "state": "/store/food 1440",
+          "severity": "serious",
+          "message": "26 boxes in the page carry a drop shadow.",
+          "fix": "Use a hairline edge or a tint; keep drop shadows for menus, popovers, dialogs and toasts.",
+          "elementIds": [
+            "li@27",
+            "button@38",
+            "li@41",
+            "button@52",
+            "li@55",
+            "button@66"
+          ],
+          "evidence": [
+            {
+              "label": "Boxes with a drop shadow",
+              "value": 26,
+              "unit": "count"
+            },
+            {
+              "label": "First shadow",
+              "value": "rgb(240, 223, 203) 0px 3px 0px 0px"
+            }
+          ],
+          "id": "spacing-49"
+        },
+        {
+          "ruleId": "spacing/off-scale-value",
+          "state": "/store/food 1728",
+          "severity": "moderate",
+          "message": "/store/food 1728 uses 4 off-scale spacing values across 19 elements: 2px, 6px, 17.6px, 112px.",
+          "fix": "Replace the measured values with the nearest project spacing token. Active scale: 4, 8, 12, 16, 24, 32, 48, 64, 96, 128px.",
+          "elementIds": [
+            "div@23",
+            "button@38",
+            "button@52",
+            "button@66",
+            "button@80",
+            "button@94",
+            "button@108",
+            "button@122",
+            "button@136",
+            "button@150",
+            "button@164",
+            "button@178",
+            "button@190",
+            "button@202",
+            "ul@206",
+            "a@208",
+            "a@212",
+            "a@216",
+            "a@220"
+          ],
+          "evidence": [
+            {
+              "label": "div@23 padding bottom",
+              "value": 112,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding right",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding left",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding right",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding left",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding right",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding left",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding right",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding left",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding right",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding left",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding right",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding left",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding right",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding left",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding right",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding left",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding right",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding left",
+              "value": 17.6,
+              "unit": "px"
+            },
+            {
+              "label": "add_shopping_cart У кошик padding right",
+              "value": 17.6,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-50"
+        },
+        {
+          "ruleId": "spacing/baseline-drift",
+          "state": "/store/food 1728",
+          "severity": "serious",
+          "message": "The smaller text sits 7.6px above the baseline of the larger text beside it. The same holds in 12 more copies of this row.",
+          "fix": "Set align-items: baseline on the row that holds the larger text and the smaller text. If the row also holds an icon, wrap the two in their own baseline row and centre that row with the icon. Otherwise move the smaller text 7.6px down.",
+          "elementIds": [
+            "span@40",
+            "span@39",
+            "button@38",
+            "span@54",
+            "span@53",
+            "button@52",
+            "span@68",
+            "span@67",
+            "button@66",
+            "span@82",
+            "span@81",
+            "button@80",
+            "span@96",
+            "span@95",
+            "button@94",
+            "span@110",
+            "span@109",
+            "button@108",
+            "span@124",
+            "span@123",
+            "button@122",
+            "span@138",
+            "span@137",
+            "button@136",
+            "span@152",
+            "span@151",
+            "button@150",
+            "span@166",
+            "span@165",
+            "button@164",
+            "span@180",
+            "span@179",
+            "button@178",
+            "span@192",
+            "span@191",
+            "button@190",
+            "span@204",
+            "span@203",
+            "button@202"
+          ],
+          "evidence": [
+            {
+              "label": "The larger text baseline",
+              "value": 452.5,
+              "unit": "px"
+            },
+            {
+              "label": "The smaller text baseline",
+              "value": 444.9,
+              "unit": "px"
+            },
+            {
+              "label": "Offset",
+              "value": -7.6,
+              "unit": "px"
+            },
+            {
+              "label": "Copies with the same fault",
+              "value": 13,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-51"
+        },
+        {
+          "ruleId": "spacing/cramped-control-label",
+          "state": "/store/food 1728",
+          "severity": "moderate",
+          "message": "Обладнання leaves its label 10px of side room against 10px above and below.",
+          "fix": "Give the label at least 12px side room (the button's own padding), shorten the label, or widen the control; never cut the padding to make a label fit.",
+          "elementIds": [
+            "a@11"
+          ],
+          "evidence": [
+            {
+              "label": "Side room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Top and bottom room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Least side room",
+              "value": 12,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-52"
+        },
+        {
+          "ruleId": "spacing/cramped-control-label",
+          "state": "/store/food 1728",
+          "severity": "moderate",
+          "message": "Їжа й добавки leaves its label 10px of side room against 10px above and below.",
+          "fix": "Give the label at least 12px side room (the button's own padding), shorten the label, or widen the control; never cut the padding to make a label fit.",
+          "elementIds": [
+            "a@13"
+          ],
+          "evidence": [
+            {
+              "label": "Side room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Top and bottom room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Least side room",
+              "value": 12,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-53"
+        },
+        {
+          "ruleId": "spacing/cramped-control-label",
+          "state": "/store/food 1728",
+          "severity": "moderate",
+          "message": "Мої замовлення leaves its label 10px of side room against 10px above and below.",
+          "fix": "Give the label at least 12px side room (the button's own padding), shorten the label, or widen the control; never cut the padding to make a label fit.",
+          "elementIds": [
+            "a@15"
+          ],
+          "evidence": [
+            {
+              "label": "Side room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Top and bottom room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Least side room",
+              "value": 12,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-54"
+        },
+        {
+          "ruleId": "spacing/cramped-control-label",
+          "state": "/store/food 1728",
+          "severity": "moderate",
+          "message": "Кошик leaves its label 10px of side room against 10px above and below.",
+          "fix": "Give the label at least 12px side room (the button's own padding), shorten the label, or widen the control; never cut the padding to make a label fit.",
+          "elementIds": [
+            "a@17"
+          ],
+          "evidence": [
+            {
+              "label": "Side room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Top and bottom room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Least side room",
+              "value": 12,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-55"
+        },
+        {
+          "ruleId": "spacing/cramped-control-label",
+          "state": "/store/food 1728",
+          "severity": "moderate",
+          "message": "Профіль leaves its label 10px of side room against 10px above and below.",
+          "fix": "Give the label at least 12px side room (the button's own padding), shorten the label, or widen the control; never cut the padding to make a label fit.",
+          "elementIds": [
+            "a@19"
+          ],
+          "evidence": [
+            {
+              "label": "Side room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Top and bottom room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Least side room",
+              "value": 12,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-56"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 1728",
+          "severity": "moderate",
+          "message": "Li@27 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@27",
+            "button@38"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-57"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 1728",
+          "severity": "moderate",
+          "message": "Li@41 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@41",
+            "button@52"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-58"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 1728",
+          "severity": "moderate",
+          "message": "Li@55 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@55",
+            "button@66"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-59"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 1728",
+          "severity": "moderate",
+          "message": "Li@69 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@69",
+            "button@80"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-60"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 1728",
+          "severity": "moderate",
+          "message": "Li@83 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@83",
+            "button@94"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-61"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 1728",
+          "severity": "moderate",
+          "message": "Li@97 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@97",
+            "button@108"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-62"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 1728",
+          "severity": "moderate",
+          "message": "Li@111 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@111",
+            "button@122"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-63"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 1728",
+          "severity": "moderate",
+          "message": "Li@125 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@125",
+            "button@136"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-64"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 1728",
+          "severity": "moderate",
+          "message": "Li@139 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@139",
+            "button@150"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-65"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 1728",
+          "severity": "moderate",
+          "message": "Li@153 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@153",
+            "button@164"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-66"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/food 1728",
+          "severity": "moderate",
+          "message": "Li@167 holds 5 type styles (14px 600, 18px 700, 12px 400, 24px 400, 14px 700), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "li@167",
+            "button@178"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 5,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 0,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-67"
+        },
+        {
+          "ruleId": "spacing/text-over-layer",
+          "state": "/store/food 1728",
+          "severity": "serious",
+          "message": "header@5 paints over the text span@12.",
+          "fix": "Give the text a solid or frosted backing, or keep the layer out of the text's box. Check it on a screenshot at the busiest state, with every moving layer where it covers the most text.",
+          "elementIds": [
+            "span@12",
+            "header@5"
+          ],
+          "evidence": [
+            {
+              "label": "Overlap width",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Overlap height",
+              "value": 17,
+              "unit": "px"
+            },
+            {
+              "label": "Layer paints",
+              "value": "over the text"
+            }
+          ],
+          "id": "spacing-68"
+        },
+        {
+          "ruleId": "spacing/text-over-layer",
+          "state": "/store/food 1728",
+          "severity": "serious",
+          "message": "header@5 paints over the text span@14.",
+          "fix": "Give the text a solid or frosted backing, or keep the layer out of the text's box. Check it on a screenshot at the busiest state, with every moving layer where it covers the most text.",
+          "elementIds": [
+            "span@14",
+            "header@5"
+          ],
+          "evidence": [
+            {
+              "label": "Overlap width",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Overlap height",
+              "value": 17,
+              "unit": "px"
+            },
+            {
+              "label": "Layer paints",
+              "value": "over the text"
+            }
+          ],
+          "id": "spacing-69"
+        },
+        {
+          "ruleId": "spacing/text-over-layer",
+          "state": "/store/food 1728",
+          "severity": "serious",
+          "message": "header@5 paints over the text span@16.",
+          "fix": "Give the text a solid or frosted backing, or keep the layer out of the text's box. Check it on a screenshot at the busiest state, with every moving layer where it covers the most text.",
+          "elementIds": [
+            "span@16",
+            "header@5"
+          ],
+          "evidence": [
+            {
+              "label": "Overlap width",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Overlap height",
+              "value": 17,
+              "unit": "px"
+            },
+            {
+              "label": "Layer paints",
+              "value": "over the text"
+            }
+          ],
+          "id": "spacing-70"
+        },
+        {
+          "ruleId": "spacing/text-over-layer",
+          "state": "/store/food 1728",
+          "severity": "serious",
+          "message": "header@5 paints over the text span@18.",
+          "fix": "Give the text a solid or frosted backing, or keep the layer out of the text's box. Check it on a screenshot at the busiest state, with every moving layer where it covers the most text.",
+          "elementIds": [
+            "span@18",
+            "header@5"
+          ],
+          "evidence": [
+            {
+              "label": "Overlap width",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Overlap height",
+              "value": 17,
+              "unit": "px"
+            },
+            {
+              "label": "Layer paints",
+              "value": "over the text"
+            }
+          ],
+          "id": "spacing-71"
+        },
+        {
+          "ruleId": "surface/drop-shadow",
+          "state": "/store/food 1728",
+          "severity": "serious",
+          "message": "26 boxes in the page carry a drop shadow.",
+          "fix": "Use a hairline edge or a tint; keep drop shadows for menus, popovers, dialogs and toasts.",
+          "elementIds": [
+            "li@27",
+            "button@38",
+            "li@41",
+            "button@52",
+            "li@55",
+            "button@66"
+          ],
+          "evidence": [
+            {
+              "label": "Boxes with a drop shadow",
+              "value": 26,
+              "unit": "count"
+            },
+            {
+              "label": "First shadow",
+              "value": "rgb(240, 223, 203) 0px 3px 0px 0px"
+            }
+          ],
+          "id": "spacing-72"
+        },
+        {
+          "ruleId": "spacing/density-role",
+          "state": "/store/food 1440",
+          "severity": "moderate",
+          "message": "Column gap is 12px; the comfortable density sets 16px (4 steps).",
+          "fix": "Use var(--layout-column-gap) or 1rem.",
+          "elementIds": [],
+          "evidence": [
+            {
+              "label": "Measured",
+              "value": 12,
+              "unit": "px"
+            },
+            {
+              "label": "Comfortable",
+              "value": 16,
+              "unit": "px"
+            },
+            {
+              "label": "Density source",
+              "value": "measured"
+            }
+          ],
+          "id": "spacing-73"
+        },
+        {
+          "ruleId": "spacing/density-role",
+          "state": "/store/food 1440",
+          "severity": "moderate",
+          "message": "Card padding is 2px; the comfortable density sets 20px (5 steps).",
+          "fix": "Use var(--layout-card-padding) or 1.25rem.",
+          "elementIds": [],
+          "evidence": [
+            {
+              "label": "Measured",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "Comfortable",
+              "value": 20,
+              "unit": "px"
+            },
+            {
+              "label": "Density source",
+              "value": "measured"
+            }
+          ],
+          "id": "spacing-74"
+        },
+        {
+          "ruleId": "spacing/density-role",
+          "state": "/store/food 1728",
+          "severity": "moderate",
+          "message": "Column gap is 12px; the comfortable density sets 16px (4 steps).",
+          "fix": "Use var(--layout-column-gap) or 1rem.",
+          "elementIds": [],
+          "evidence": [
+            {
+              "label": "Measured",
+              "value": 12,
+              "unit": "px"
+            },
+            {
+              "label": "Comfortable",
+              "value": 16,
+              "unit": "px"
+            },
+            {
+              "label": "Density source",
+              "value": "measured"
+            }
+          ],
+          "id": "spacing-75"
+        },
+        {
+          "ruleId": "spacing/density-role",
+          "state": "/store/food 1728",
+          "severity": "moderate",
+          "message": "Card padding is 2px; the comfortable density sets 20px (5 steps).",
+          "fix": "Use var(--layout-card-padding) or 1.25rem.",
+          "elementIds": [],
+          "evidence": [
+            {
+              "label": "Measured",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "Comfortable",
+              "value": 20,
+              "unit": "px"
+            },
+            {
+              "label": "Density source",
+              "value": "measured"
+            }
+          ],
+          "id": "spacing-76"
+        }
+      ],
+      "density": {
+        "mode": "comfortable",
+        "source": "measured",
+        "roles": [
+          {
+            "role": "pageInset",
+            "state": "/store/food 1440",
+            "measured": 24,
+            "expected": 24,
+            "matches": true
+          },
+          {
+            "role": "columnGap",
+            "state": "/store/food 1440",
+            "measured": 12,
+            "expected": 16,
+            "matches": false
+          },
+          {
+            "role": "cardPadding",
+            "state": "/store/food 1440",
+            "measured": 2,
+            "expected": 20,
+            "matches": false
+          },
+          {
+            "role": "pageInset",
+            "state": "/store/food 1728",
+            "measured": 24,
+            "expected": 24,
+            "matches": true
+          },
+          {
+            "role": "columnGap",
+            "state": "/store/food 1728",
+            "measured": 12,
+            "expected": 16,
+            "matches": false
+          },
+          {
+            "role": "cardPadding",
+            "state": "/store/food 1728",
+            "measured": 2,
+            "expected": 20,
+            "matches": false
+          }
+        ]
+      },
+      "capturedWidths": [
+        390,
+        1440,
+        1728
+      ],
+      "missingWidths": [],
+      "rubric": [
+        {
+          "id": "review-rules-visual-design",
+          "title": "Visual Design"
+        }
+      ],
+      "rubricStatus": "loaded",
+      "notChecked": "This measured geometry only. Not checked: hierarchy, behaviour, accessibility beyond target size, production readiness. A score of 100 is not visual approval.",
+      "nextStep": "Not finished: 21 critical or serious findings remain. Fix them with small edits to the lines each one names, rebuild after each file, and call inspect-spacing again. Never rewrite a working screen to fix a finding. Do not call this screen done. If one cannot be fixed, name it to the person. Before you finish this review, call `find-design-system` with the product's description and list its top matches in your report, so the person can pick a style. Restyle the screen only with the one they pick."
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "name": "final whey product",
+      "status": "completed",
+      "measured": true,
+      "score": 0,
+      "summary": {
+        "critical": 0,
+        "serious": 17,
+        "moderate": 8,
+        "total": 25
+      },
+      "findings": [
+        {
+          "ruleId": "spacing/non-concentric-radius",
+          "state": "/store/whey-protein-1kg 390",
+          "severity": "serious",
+          "message": "div@19 has 16.5 × 16.5px top-left corners inside article@18; the measured inset calls for about 4 × 4px.",
+          "fix": "Set each outer-facing radius axis to the parent axis minus its inset, with CSS radius scaling applied.",
+          "elementIds": [
+            "article@18",
+            "div@19"
+          ],
+          "evidence": [
+            {
+              "label": "Parent radius",
+              "value": 22,
+              "unit": "px"
+            },
+            {
+              "label": "Child radius",
+              "value": 16.5,
+              "unit": "px"
+            },
+            {
+              "label": "Inset",
+              "value": 18,
+              "unit": "px"
+            },
+            {
+              "label": "Expected radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Difference",
+              "value": 12.5,
+              "unit": "px"
+            },
+            {
+              "label": "Expected horizontal radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Expected vertical radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Horizontal difference",
+              "value": 12.5,
+              "unit": "px"
+            },
+            {
+              "label": "Vertical difference",
+              "value": 12.5,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-1"
+        },
+        {
+          "ruleId": "spacing/non-concentric-radius",
+          "state": "/store/whey-protein-1kg 390",
+          "severity": "serious",
+          "message": "add_shopping_cart У кошик has 28 × 28px bottom-right corners inside article@18; the measured inset calls for about 4 × 4px.",
+          "fix": "Set each outer-facing radius axis to the parent axis minus its inset, with CSS radius scaling applied.",
+          "elementIds": [
+            "article@18",
+            "button@42"
+          ],
+          "evidence": [
+            {
+              "label": "Parent radius",
+              "value": 22,
+              "unit": "px"
+            },
+            {
+              "label": "Child radius",
+              "value": 28,
+              "unit": "px"
+            },
+            {
+              "label": "Inset",
+              "value": 18,
+              "unit": "px"
+            },
+            {
+              "label": "Expected radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Difference",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Expected horizontal radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Expected vertical radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Horizontal difference",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Vertical difference",
+              "value": 24,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-2"
+        },
+        {
+          "ruleId": "spacing/off-scale-value",
+          "state": "/store/whey-protein-1kg 390",
+          "severity": "moderate",
+          "message": "/store/whey-protein-1kg 390 uses 3 off-scale spacing values across 6 elements: 2px, 6px, 112px.",
+          "fix": "Replace the measured values with the nearest project spacing token. Active scale: 4, 8, 12, 16, 24, 32, 48, 64, 96, 128px.",
+          "elementIds": [
+            "div@15",
+            "ul@46",
+            "a@48",
+            "a@52",
+            "a@56",
+            "a@60"
+          ],
+          "evidence": [
+            {
+              "label": "div@15 padding bottom",
+              "value": 112,
+              "unit": "px"
+            },
+            {
+              "label": "ul@46 padding top",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "ul@46 padding right",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "ul@46 padding bottom",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "ul@46 padding left",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "menu_book Теорії row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "menu_book Теорії column gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "storefront Магазин row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "storefront Магазин column gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "restaurant Харчування row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "restaurant Харчування column gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "exercise Тренування row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "exercise Тренування column gap",
+              "value": 2,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-3"
+        },
+        {
+          "ruleId": "spacing/baseline-drift",
+          "state": "/store/whey-protein-1kg 390",
+          "severity": "serious",
+          "message": "The smaller text sits 6.6px above the baseline of the larger text beside it.",
+          "fix": "Set align-items: baseline on the row that holds the larger text and the smaller text. If the row also holds an icon, wrap the two in their own baseline row and centre that row with the icon. Otherwise move the smaller text 6.6px down.",
+          "elementIds": [
+            "span@44",
+            "span@43",
+            "button@42"
+          ],
+          "evidence": [
+            {
+              "label": "The larger text baseline",
+              "value": 757.5,
+              "unit": "px"
+            },
+            {
+              "label": "The smaller text baseline",
+              "value": 750.9,
+              "unit": "px"
+            },
+            {
+              "label": "Offset",
+              "value": -6.6,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-4"
+        },
+        {
+          "ruleId": "spacing/stacked-control-edge-drift",
+          "state": "/store/whey-protein-1kg 390",
+          "severity": "serious",
+          "message": "In the group holding “Основна навігація”, 5 stacked controls do not share one column: 3 items such as “the group holding “Сироватковий протеїн 1 кг (ваніль)”” run from x=42 at 306px wide, while “the header holding “Перейти на головну сторінку”” runs from x=0 at 390px wide and “the list holding “menu_book Теорії”, “storefront Магазин” and 2 more” runs from x=12 at 366px wide.",
+          "fix": "Give the column one inset and let each control fill it: start every control at x=42 and make it 306px wide, with one horizontal padding on the group holding “Основна навігація” and no side margin or padding of its own on each control.",
+          "elementIds": [
+            "header@5",
+            "ul@46",
+            "div@19",
+            "section@26",
+            "button@42"
+          ],
+          "evidence": [
+            {
+              "label": "Column left edge",
+              "value": 42,
+              "unit": "px"
+            },
+            {
+              "label": "Column width",
+              "value": 306,
+              "unit": "px"
+            },
+            {
+              "label": "the header holding “Перейти на головну сторінку” x",
+              "value": 0,
+              "unit": "px"
+            },
+            {
+              "label": "the header holding “Перейти на головну сторінку” width",
+              "value": 390,
+              "unit": "px"
+            },
+            {
+              "label": "the list holding “menu_book Теорії”, “storefront Магазин” and 2 more x",
+              "value": 12,
+              "unit": "px"
+            },
+            {
+              "label": "the list holding “menu_book Теорії”, “storefront Магазин” and 2 more width",
+              "value": 366,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-5"
+        },
+        {
+          "ruleId": "spacing/ragged-text-row",
+          "state": "/store/whey-protein-1kg 390",
+          "severity": "serious",
+          "message": "4 text blocks share a row but wrap to 1, 1, 2, 1 lines, so dt@31 ends short, leaves a gap under it, and the row's bottom edge is ragged.",
+          "fix": "Give every block in the row the tallest block's height, or shorten the copy so they all wrap alike.",
+          "elementIds": [
+            "dt@31",
+            "dt@34",
+            "dt@37",
+            "dt@40"
+          ],
+          "evidence": [
+            {
+              "label": "dt@31",
+              "value": 16,
+              "unit": "px"
+            },
+            {
+              "label": "dt@34",
+              "value": 16,
+              "unit": "px"
+            },
+            {
+              "label": "dt@37",
+              "value": 32,
+              "unit": "px"
+            },
+            {
+              "label": "dt@40",
+              "value": 16,
+              "unit": "px"
+            },
+            {
+              "label": "dt@31 lines",
+              "value": 1,
+              "unit": "count"
+            },
+            {
+              "label": "dt@34 lines",
+              "value": 1,
+              "unit": "count"
+            },
+            {
+              "label": "dt@37 lines",
+              "value": 2,
+              "unit": "count"
+            },
+            {
+              "label": "dt@40 lines",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-6"
+        },
+        {
+          "ruleId": "spacing/cramped-control-label",
+          "state": "/store/whey-protein-1kg 390",
+          "severity": "moderate",
+          "message": "Профіль leaves its label 10px of side room against 10px above and below.",
+          "fix": "Give the label at least 12px side room (the button's own padding), shorten the label, or widen the control; never cut the padding to make a label fit.",
+          "elementIds": [
+            "a@11"
+          ],
+          "evidence": [
+            {
+              "label": "Side room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Top and bottom room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Least side room",
+              "value": 12,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-7"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/whey-protein-1kg 390",
+          "severity": "serious",
+          "message": "The block “Поживна цінність · 30 г” holds 4 large prices or numbers (“120”, “24”, “3”, “2”), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "section@26",
+            "dd@32",
+            "dd@35",
+            "dd@38",
+            "dd@41"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 3,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 4,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 0,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-8"
+        },
+        {
+          "ruleId": "surface/drop-shadow",
+          "state": "/store/whey-protein-1kg 390",
+          "severity": "serious",
+          "message": "2 boxes in the page carry a drop shadow.",
+          "fix": "Use a hairline edge or a tint; keep drop shadows for menus, popovers, dialogs and toasts.",
+          "elementIds": [
+            "article@18",
+            "button@42"
+          ],
+          "evidence": [
+            {
+              "label": "Boxes with a drop shadow",
+              "value": 2,
+              "unit": "count"
+            },
+            {
+              "label": "First shadow",
+              "value": "rgb(240, 223, 203) 0px 3px 0px 0px"
+            }
+          ],
+          "id": "spacing-9"
+        },
+        {
+          "ruleId": "spacing/non-concentric-radius",
+          "state": "/store/whey-protein-1kg 1440",
+          "severity": "serious",
+          "message": "div@19 has 16.5 × 16.5px top-left corners inside article@18; the measured inset calls for about 4 × 4px.",
+          "fix": "Set each outer-facing radius axis to the parent axis minus its inset, with CSS radius scaling applied.",
+          "elementIds": [
+            "article@18",
+            "div@19"
+          ],
+          "evidence": [
+            {
+              "label": "Parent radius",
+              "value": 22,
+              "unit": "px"
+            },
+            {
+              "label": "Child radius",
+              "value": 16.5,
+              "unit": "px"
+            },
+            {
+              "label": "Inset",
+              "value": 18,
+              "unit": "px"
+            },
+            {
+              "label": "Expected radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Difference",
+              "value": 12.5,
+              "unit": "px"
+            },
+            {
+              "label": "Expected horizontal radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Expected vertical radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Horizontal difference",
+              "value": 12.5,
+              "unit": "px"
+            },
+            {
+              "label": "Vertical difference",
+              "value": 12.5,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-10"
+        },
+        {
+          "ruleId": "spacing/non-concentric-radius",
+          "state": "/store/whey-protein-1kg 1440",
+          "severity": "serious",
+          "message": "add_shopping_cart У кошик has 28 × 28px bottom-right corners inside article@18; the measured inset calls for about 4 × 4px.",
+          "fix": "Set each outer-facing radius axis to the parent axis minus its inset, with CSS radius scaling applied.",
+          "elementIds": [
+            "article@18",
+            "button@42"
+          ],
+          "evidence": [
+            {
+              "label": "Parent radius",
+              "value": 22,
+              "unit": "px"
+            },
+            {
+              "label": "Child radius",
+              "value": 28,
+              "unit": "px"
+            },
+            {
+              "label": "Inset",
+              "value": 18,
+              "unit": "px"
+            },
+            {
+              "label": "Expected radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Difference",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Expected horizontal radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Expected vertical radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Horizontal difference",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Vertical difference",
+              "value": 24,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-11"
+        },
+        {
+          "ruleId": "spacing/off-scale-value",
+          "state": "/store/whey-protein-1kg 1440",
+          "severity": "moderate",
+          "message": "/store/whey-protein-1kg 1440 uses 3 off-scale spacing values across 6 elements: 2px, 6px, 112px.",
+          "fix": "Replace the measured values with the nearest project spacing token. Active scale: 4, 8, 12, 16, 24, 32, 48, 64, 96, 128px.",
+          "elementIds": [
+            "div@15",
+            "ul@46",
+            "a@48",
+            "a@52",
+            "a@56",
+            "a@60"
+          ],
+          "evidence": [
+            {
+              "label": "div@15 padding bottom",
+              "value": 112,
+              "unit": "px"
+            },
+            {
+              "label": "ul@46 padding top",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "ul@46 padding right",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "ul@46 padding bottom",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "ul@46 padding left",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "menu_book Теорії row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "menu_book Теорії column gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "storefront Магазин row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "storefront Магазин column gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "restaurant Харчування row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "restaurant Харчування column gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "exercise Тренування row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "exercise Тренування column gap",
+              "value": 2,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-12"
+        },
+        {
+          "ruleId": "spacing/baseline-drift",
+          "state": "/store/whey-protein-1kg 1440",
+          "severity": "serious",
+          "message": "The smaller text sits 6.6px above the baseline of the larger text beside it.",
+          "fix": "Set align-items: baseline on the row that holds the larger text and the smaller text. If the row also holds an icon, wrap the two in their own baseline row and centre that row with the icon. Otherwise move the smaller text 6.6px down.",
+          "elementIds": [
+            "span@44",
+            "span@43",
+            "button@42"
+          ],
+          "evidence": [
+            {
+              "label": "The larger text baseline",
+              "value": 905,
+              "unit": "px"
+            },
+            {
+              "label": "The smaller text baseline",
+              "value": 898.4,
+              "unit": "px"
+            },
+            {
+              "label": "Offset",
+              "value": -6.6,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-13"
+        },
+        {
+          "ruleId": "spacing/cramped-control-label",
+          "state": "/store/whey-protein-1kg 1440",
+          "severity": "moderate",
+          "message": "Профіль leaves its label 10px of side room against 10px above and below.",
+          "fix": "Give the label at least 12px side room (the button's own padding), shorten the label, or widen the control; never cut the padding to make a label fit.",
+          "elementIds": [
+            "a@11"
+          ],
+          "evidence": [
+            {
+              "label": "Side room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Top and bottom room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Least side room",
+              "value": 12,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-14"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/whey-protein-1kg 1440",
+          "severity": "serious",
+          "message": "The block “Поживна цінність · 30 г” holds 4 large prices or numbers (“120”, “24”, “3”, “2”), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "section@26",
+            "dd@32",
+            "dd@35",
+            "dd@38",
+            "dd@41"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 3,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 4,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 0,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-15"
+        },
+        {
+          "ruleId": "surface/drop-shadow",
+          "state": "/store/whey-protein-1kg 1440",
+          "severity": "serious",
+          "message": "2 boxes in the page carry a drop shadow.",
+          "fix": "Use a hairline edge or a tint; keep drop shadows for menus, popovers, dialogs and toasts.",
+          "elementIds": [
+            "article@18",
+            "button@42"
+          ],
+          "evidence": [
+            {
+              "label": "Boxes with a drop shadow",
+              "value": 2,
+              "unit": "count"
+            },
+            {
+              "label": "First shadow",
+              "value": "rgb(240, 223, 203) 0px 3px 0px 0px"
+            }
+          ],
+          "id": "spacing-16"
+        },
+        {
+          "ruleId": "spacing/non-concentric-radius",
+          "state": "/store/whey-protein-1kg 1728",
+          "severity": "serious",
+          "message": "div@19 has 16.5 × 16.5px top-left corners inside article@18; the measured inset calls for about 4 × 4px.",
+          "fix": "Set each outer-facing radius axis to the parent axis minus its inset, with CSS radius scaling applied.",
+          "elementIds": [
+            "article@18",
+            "div@19"
+          ],
+          "evidence": [
+            {
+              "label": "Parent radius",
+              "value": 22,
+              "unit": "px"
+            },
+            {
+              "label": "Child radius",
+              "value": 16.5,
+              "unit": "px"
+            },
+            {
+              "label": "Inset",
+              "value": 18,
+              "unit": "px"
+            },
+            {
+              "label": "Expected radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Difference",
+              "value": 12.5,
+              "unit": "px"
+            },
+            {
+              "label": "Expected horizontal radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Expected vertical radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Horizontal difference",
+              "value": 12.5,
+              "unit": "px"
+            },
+            {
+              "label": "Vertical difference",
+              "value": 12.5,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-17"
+        },
+        {
+          "ruleId": "spacing/non-concentric-radius",
+          "state": "/store/whey-protein-1kg 1728",
+          "severity": "serious",
+          "message": "add_shopping_cart У кошик has 28 × 28px bottom-right corners inside article@18; the measured inset calls for about 4 × 4px.",
+          "fix": "Set each outer-facing radius axis to the parent axis minus its inset, with CSS radius scaling applied.",
+          "elementIds": [
+            "article@18",
+            "button@42"
+          ],
+          "evidence": [
+            {
+              "label": "Parent radius",
+              "value": 22,
+              "unit": "px"
+            },
+            {
+              "label": "Child radius",
+              "value": 28,
+              "unit": "px"
+            },
+            {
+              "label": "Inset",
+              "value": 18,
+              "unit": "px"
+            },
+            {
+              "label": "Expected radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Difference",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Expected horizontal radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Expected vertical radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Horizontal difference",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Vertical difference",
+              "value": 24,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-18"
+        },
+        {
+          "ruleId": "spacing/off-scale-value",
+          "state": "/store/whey-protein-1kg 1728",
+          "severity": "moderate",
+          "message": "/store/whey-protein-1kg 1728 uses 3 off-scale spacing values across 6 elements: 2px, 6px, 112px.",
+          "fix": "Replace the measured values with the nearest project spacing token. Active scale: 4, 8, 12, 16, 24, 32, 48, 64, 96, 128px.",
+          "elementIds": [
+            "div@15",
+            "ul@46",
+            "a@48",
+            "a@52",
+            "a@56",
+            "a@60"
+          ],
+          "evidence": [
+            {
+              "label": "div@15 padding bottom",
+              "value": 112,
+              "unit": "px"
+            },
+            {
+              "label": "ul@46 padding top",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "ul@46 padding right",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "ul@46 padding bottom",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "ul@46 padding left",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "menu_book Теорії row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "menu_book Теорії column gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "storefront Магазин row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "storefront Магазин column gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "restaurant Харчування row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "restaurant Харчування column gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "exercise Тренування row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "exercise Тренування column gap",
+              "value": 2,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-19"
+        },
+        {
+          "ruleId": "spacing/baseline-drift",
+          "state": "/store/whey-protein-1kg 1728",
+          "severity": "serious",
+          "message": "The smaller text sits 6.6px above the baseline of the larger text beside it.",
+          "fix": "Set align-items: baseline on the row that holds the larger text and the smaller text. If the row also holds an icon, wrap the two in their own baseline row and centre that row with the icon. Otherwise move the smaller text 6.6px down.",
+          "elementIds": [
+            "span@44",
+            "span@43",
+            "button@42"
+          ],
+          "evidence": [
+            {
+              "label": "The larger text baseline",
+              "value": 905,
+              "unit": "px"
+            },
+            {
+              "label": "The smaller text baseline",
+              "value": 898.4,
+              "unit": "px"
+            },
+            {
+              "label": "Offset",
+              "value": -6.6,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-20"
+        },
+        {
+          "ruleId": "spacing/cramped-control-label",
+          "state": "/store/whey-protein-1kg 1728",
+          "severity": "moderate",
+          "message": "Профіль leaves its label 10px of side room against 10px above and below.",
+          "fix": "Give the label at least 12px side room (the button's own padding), shorten the label, or widen the control; never cut the padding to make a label fit.",
+          "elementIds": [
+            "a@11"
+          ],
+          "evidence": [
+            {
+              "label": "Side room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Top and bottom room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Least side room",
+              "value": 12,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-21"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/whey-protein-1kg 1728",
+          "severity": "serious",
+          "message": "The block “Поживна цінність · 30 г” holds 4 large prices or numbers (“120”, “24”, “3”, “2”), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "section@26",
+            "dd@32",
+            "dd@35",
+            "dd@38",
+            "dd@41"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 3,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 4,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 0,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-22"
+        },
+        {
+          "ruleId": "surface/drop-shadow",
+          "state": "/store/whey-protein-1kg 1728",
+          "severity": "serious",
+          "message": "2 boxes in the page carry a drop shadow.",
+          "fix": "Use a hairline edge or a tint; keep drop shadows for menus, popovers, dialogs and toasts.",
+          "elementIds": [
+            "article@18",
+            "button@42"
+          ],
+          "evidence": [
+            {
+              "label": "Boxes with a drop shadow",
+              "value": 2,
+              "unit": "count"
+            },
+            {
+              "label": "First shadow",
+              "value": "rgb(240, 223, 203) 0px 3px 0px 0px"
+            }
+          ],
+          "id": "spacing-23"
+        },
+        {
+          "ruleId": "spacing/density-role",
+          "state": "/store/whey-protein-1kg 1440",
+          "severity": "moderate",
+          "message": "Card padding is 16px; the comfortable density sets 20px (5 steps).",
+          "fix": "Use var(--layout-card-padding) or 1.25rem.",
+          "elementIds": [],
+          "evidence": [
+            {
+              "label": "Measured",
+              "value": 16,
+              "unit": "px"
+            },
+            {
+              "label": "Comfortable",
+              "value": 20,
+              "unit": "px"
+            },
+            {
+              "label": "Density source",
+              "value": "measured"
+            }
+          ],
+          "id": "spacing-24"
+        },
+        {
+          "ruleId": "spacing/density-role",
+          "state": "/store/whey-protein-1kg 1728",
+          "severity": "moderate",
+          "message": "Card padding is 16px; the comfortable density sets 20px (5 steps).",
+          "fix": "Use var(--layout-card-padding) or 1.25rem.",
+          "elementIds": [],
+          "evidence": [
+            {
+              "label": "Measured",
+              "value": 16,
+              "unit": "px"
+            },
+            {
+              "label": "Comfortable",
+              "value": 20,
+              "unit": "px"
+            },
+            {
+              "label": "Density source",
+              "value": "measured"
+            }
+          ],
+          "id": "spacing-25"
+        }
+      ],
+      "density": {
+        "mode": "comfortable",
+        "source": "measured",
+        "roles": [
+          {
+            "role": "pageInset",
+            "state": "/store/whey-protein-1kg 1440",
+            "measured": 24,
+            "expected": 24,
+            "matches": true
+          },
+          {
+            "role": "cardPadding",
+            "state": "/store/whey-protein-1kg 1440",
+            "measured": 16,
+            "expected": 20,
+            "matches": false
+          },
+          {
+            "role": "pageInset",
+            "state": "/store/whey-protein-1kg 1728",
+            "measured": 24,
+            "expected": 24,
+            "matches": true
+          },
+          {
+            "role": "cardPadding",
+            "state": "/store/whey-protein-1kg 1728",
+            "measured": 16,
+            "expected": 20,
+            "matches": false
+          }
+        ]
+      },
+      "capturedWidths": [
+        390,
+        1440,
+        1728
+      ],
+      "missingWidths": [],
+      "rubric": [
+        {
+          "id": "review-rules-visual-design",
+          "title": "Visual Design"
+        }
+      ],
+      "rubricStatus": "loaded",
+      "notChecked": "This measured geometry only. Not checked: hierarchy, behaviour, accessibility beyond target size, production readiness. A score of 100 is not visual approval.",
+      "nextStep": "Not finished: 17 critical or serious findings remain. Fix them with small edits to the lines each one names, rebuild after each file, and call inspect-spacing again. Never rewrite a working screen to fix a finding. Do not call this screen done. If one cannot be fixed, name it to the person. Before you finish this review, call `find-design-system` with the product's description and list its top matches in your report, so the person can pick a style. Restyle the screen only with the one they pick."
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "name": "final creatine product",
+      "status": "completed",
+      "measured": true,
+      "score": 0,
+      "summary": {
+        "critical": 0,
+        "serious": 17,
+        "moderate": 8,
+        "total": 25
+      },
+      "findings": [
+        {
+          "ruleId": "spacing/non-concentric-radius",
+          "state": "/store/creatine-300g 390",
+          "severity": "serious",
+          "message": "div@19 has 16.5 × 16.5px top-left corners inside article@18; the measured inset calls for about 4 × 4px.",
+          "fix": "Set each outer-facing radius axis to the parent axis minus its inset, with CSS radius scaling applied.",
+          "elementIds": [
+            "article@18",
+            "div@19"
+          ],
+          "evidence": [
+            {
+              "label": "Parent radius",
+              "value": 22,
+              "unit": "px"
+            },
+            {
+              "label": "Child radius",
+              "value": 16.5,
+              "unit": "px"
+            },
+            {
+              "label": "Inset",
+              "value": 18,
+              "unit": "px"
+            },
+            {
+              "label": "Expected radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Difference",
+              "value": 12.5,
+              "unit": "px"
+            },
+            {
+              "label": "Expected horizontal radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Expected vertical radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Horizontal difference",
+              "value": 12.5,
+              "unit": "px"
+            },
+            {
+              "label": "Vertical difference",
+              "value": 12.5,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-1"
+        },
+        {
+          "ruleId": "spacing/non-concentric-radius",
+          "state": "/store/creatine-300g 390",
+          "severity": "serious",
+          "message": "add_shopping_cart У кошик has 28 × 28px bottom-right corners inside article@18; the measured inset calls for about 4 × 4px.",
+          "fix": "Set each outer-facing radius axis to the parent axis minus its inset, with CSS radius scaling applied.",
+          "elementIds": [
+            "article@18",
+            "button@42"
+          ],
+          "evidence": [
+            {
+              "label": "Parent radius",
+              "value": 22,
+              "unit": "px"
+            },
+            {
+              "label": "Child radius",
+              "value": 28,
+              "unit": "px"
+            },
+            {
+              "label": "Inset",
+              "value": 18,
+              "unit": "px"
+            },
+            {
+              "label": "Expected radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Difference",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Expected horizontal radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Expected vertical radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Horizontal difference",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Vertical difference",
+              "value": 24,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-2"
+        },
+        {
+          "ruleId": "spacing/off-scale-value",
+          "state": "/store/creatine-300g 390",
+          "severity": "moderate",
+          "message": "/store/creatine-300g 390 uses 3 off-scale spacing values across 6 elements: 2px, 6px, 112px.",
+          "fix": "Replace the measured values with the nearest project spacing token. Active scale: 4, 8, 12, 16, 24, 32, 48, 64, 96, 128px.",
+          "elementIds": [
+            "div@15",
+            "ul@46",
+            "a@48",
+            "a@52",
+            "a@56",
+            "a@60"
+          ],
+          "evidence": [
+            {
+              "label": "div@15 padding bottom",
+              "value": 112,
+              "unit": "px"
+            },
+            {
+              "label": "ul@46 padding top",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "ul@46 padding right",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "ul@46 padding bottom",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "ul@46 padding left",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "menu_book Теорії row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "menu_book Теорії column gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "storefront Магазин row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "storefront Магазин column gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "restaurant Харчування row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "restaurant Харчування column gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "exercise Тренування row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "exercise Тренування column gap",
+              "value": 2,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-3"
+        },
+        {
+          "ruleId": "spacing/baseline-drift",
+          "state": "/store/creatine-300g 390",
+          "severity": "serious",
+          "message": "The smaller text sits 6.6px above the baseline of the larger text beside it.",
+          "fix": "Set align-items: baseline on the row that holds the larger text and the smaller text. If the row also holds an icon, wrap the two in their own baseline row and centre that row with the icon. Otherwise move the smaller text 6.6px down.",
+          "elementIds": [
+            "span@44",
+            "span@43",
+            "button@42"
+          ],
+          "evidence": [
+            {
+              "label": "The larger text baseline",
+              "value": 725.5,
+              "unit": "px"
+            },
+            {
+              "label": "The smaller text baseline",
+              "value": 718.9,
+              "unit": "px"
+            },
+            {
+              "label": "Offset",
+              "value": -6.6,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-4"
+        },
+        {
+          "ruleId": "spacing/stacked-control-edge-drift",
+          "state": "/store/creatine-300g 390",
+          "severity": "serious",
+          "message": "In the group holding “Основна навігація”, 5 stacked controls do not share one column: 3 items such as “the group holding “Креатин моногідрат 300 г”” run from x=42 at 306px wide, while “the header holding “Перейти на головну сторінку”” runs from x=0 at 390px wide and “the list holding “menu_book Теорії”, “storefront Магазин” and 2 more” runs from x=12 at 366px wide.",
+          "fix": "Give the column one inset and let each control fill it: start every control at x=42 and make it 306px wide, with one horizontal padding on the group holding “Основна навігація” and no side margin or padding of its own on each control.",
+          "elementIds": [
+            "header@5",
+            "ul@46",
+            "div@19",
+            "section@26",
+            "button@42"
+          ],
+          "evidence": [
+            {
+              "label": "Column left edge",
+              "value": 42,
+              "unit": "px"
+            },
+            {
+              "label": "Column width",
+              "value": 306,
+              "unit": "px"
+            },
+            {
+              "label": "the header holding “Перейти на головну сторінку” x",
+              "value": 0,
+              "unit": "px"
+            },
+            {
+              "label": "the header holding “Перейти на головну сторінку” width",
+              "value": 390,
+              "unit": "px"
+            },
+            {
+              "label": "the list holding “menu_book Теорії”, “storefront Магазин” and 2 more x",
+              "value": 12,
+              "unit": "px"
+            },
+            {
+              "label": "the list holding “menu_book Теорії”, “storefront Магазин” and 2 more width",
+              "value": 366,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-5"
+        },
+        {
+          "ruleId": "spacing/ragged-text-row",
+          "state": "/store/creatine-300g 390",
+          "severity": "serious",
+          "message": "4 text blocks share a row but wrap to 1, 1, 2, 1 lines, so dt@31 ends short, leaves a gap under it, and the row's bottom edge is ragged.",
+          "fix": "Give every block in the row the tallest block's height, or shorten the copy so they all wrap alike.",
+          "elementIds": [
+            "dt@31",
+            "dt@34",
+            "dt@37",
+            "dt@40"
+          ],
+          "evidence": [
+            {
+              "label": "dt@31",
+              "value": 16,
+              "unit": "px"
+            },
+            {
+              "label": "dt@34",
+              "value": 16,
+              "unit": "px"
+            },
+            {
+              "label": "dt@37",
+              "value": 32,
+              "unit": "px"
+            },
+            {
+              "label": "dt@40",
+              "value": 16,
+              "unit": "px"
+            },
+            {
+              "label": "dt@31 lines",
+              "value": 1,
+              "unit": "count"
+            },
+            {
+              "label": "dt@34 lines",
+              "value": 1,
+              "unit": "count"
+            },
+            {
+              "label": "dt@37 lines",
+              "value": 2,
+              "unit": "count"
+            },
+            {
+              "label": "dt@40 lines",
+              "value": 1,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-6"
+        },
+        {
+          "ruleId": "spacing/cramped-control-label",
+          "state": "/store/creatine-300g 390",
+          "severity": "moderate",
+          "message": "Профіль leaves its label 10px of side room against 10px above and below.",
+          "fix": "Give the label at least 12px side room (the button's own padding), shorten the label, or widen the control; never cut the padding to make a label fit.",
+          "elementIds": [
+            "a@11"
+          ],
+          "evidence": [
+            {
+              "label": "Side room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Top and bottom room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Least side room",
+              "value": 12,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-7"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/creatine-300g 390",
+          "severity": "serious",
+          "message": "The block “Поживна цінність · 5 г” holds 4 large prices or numbers (“0”, “0”, “0”, “0”), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "section@26",
+            "dd@32",
+            "dd@35",
+            "dd@38",
+            "dd@41"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 3,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 4,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 0,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-8"
+        },
+        {
+          "ruleId": "surface/drop-shadow",
+          "state": "/store/creatine-300g 390",
+          "severity": "serious",
+          "message": "2 boxes in the page carry a drop shadow.",
+          "fix": "Use a hairline edge or a tint; keep drop shadows for menus, popovers, dialogs and toasts.",
+          "elementIds": [
+            "article@18",
+            "button@42"
+          ],
+          "evidence": [
+            {
+              "label": "Boxes with a drop shadow",
+              "value": 2,
+              "unit": "count"
+            },
+            {
+              "label": "First shadow",
+              "value": "rgb(240, 223, 203) 0px 3px 0px 0px"
+            }
+          ],
+          "id": "spacing-9"
+        },
+        {
+          "ruleId": "spacing/non-concentric-radius",
+          "state": "/store/creatine-300g 1440",
+          "severity": "serious",
+          "message": "div@19 has 16.5 × 16.5px top-left corners inside article@18; the measured inset calls for about 4 × 4px.",
+          "fix": "Set each outer-facing radius axis to the parent axis minus its inset, with CSS radius scaling applied.",
+          "elementIds": [
+            "article@18",
+            "div@19"
+          ],
+          "evidence": [
+            {
+              "label": "Parent radius",
+              "value": 22,
+              "unit": "px"
+            },
+            {
+              "label": "Child radius",
+              "value": 16.5,
+              "unit": "px"
+            },
+            {
+              "label": "Inset",
+              "value": 18,
+              "unit": "px"
+            },
+            {
+              "label": "Expected radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Difference",
+              "value": 12.5,
+              "unit": "px"
+            },
+            {
+              "label": "Expected horizontal radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Expected vertical radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Horizontal difference",
+              "value": 12.5,
+              "unit": "px"
+            },
+            {
+              "label": "Vertical difference",
+              "value": 12.5,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-10"
+        },
+        {
+          "ruleId": "spacing/non-concentric-radius",
+          "state": "/store/creatine-300g 1440",
+          "severity": "serious",
+          "message": "add_shopping_cart У кошик has 28 × 28px bottom-right corners inside article@18; the measured inset calls for about 4 × 4px.",
+          "fix": "Set each outer-facing radius axis to the parent axis minus its inset, with CSS radius scaling applied.",
+          "elementIds": [
+            "article@18",
+            "button@42"
+          ],
+          "evidence": [
+            {
+              "label": "Parent radius",
+              "value": 22,
+              "unit": "px"
+            },
+            {
+              "label": "Child radius",
+              "value": 28,
+              "unit": "px"
+            },
+            {
+              "label": "Inset",
+              "value": 18,
+              "unit": "px"
+            },
+            {
+              "label": "Expected radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Difference",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Expected horizontal radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Expected vertical radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Horizontal difference",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Vertical difference",
+              "value": 24,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-11"
+        },
+        {
+          "ruleId": "spacing/off-scale-value",
+          "state": "/store/creatine-300g 1440",
+          "severity": "moderate",
+          "message": "/store/creatine-300g 1440 uses 3 off-scale spacing values across 6 elements: 2px, 6px, 112px.",
+          "fix": "Replace the measured values with the nearest project spacing token. Active scale: 4, 8, 12, 16, 24, 32, 48, 64, 96, 128px.",
+          "elementIds": [
+            "div@15",
+            "ul@46",
+            "a@48",
+            "a@52",
+            "a@56",
+            "a@60"
+          ],
+          "evidence": [
+            {
+              "label": "div@15 padding bottom",
+              "value": 112,
+              "unit": "px"
+            },
+            {
+              "label": "ul@46 padding top",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "ul@46 padding right",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "ul@46 padding bottom",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "ul@46 padding left",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "menu_book Теорії row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "menu_book Теорії column gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "storefront Магазин row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "storefront Магазин column gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "restaurant Харчування row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "restaurant Харчування column gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "exercise Тренування row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "exercise Тренування column gap",
+              "value": 2,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-12"
+        },
+        {
+          "ruleId": "spacing/baseline-drift",
+          "state": "/store/creatine-300g 1440",
+          "severity": "serious",
+          "message": "The smaller text sits 6.6px above the baseline of the larger text beside it.",
+          "fix": "Set align-items: baseline on the row that holds the larger text and the smaller text. If the row also holds an icon, wrap the two in their own baseline row and centre that row with the icon. Otherwise move the smaller text 6.6px down.",
+          "elementIds": [
+            "span@44",
+            "span@43",
+            "button@42"
+          ],
+          "evidence": [
+            {
+              "label": "The larger text baseline",
+              "value": 881,
+              "unit": "px"
+            },
+            {
+              "label": "The smaller text baseline",
+              "value": 874.4,
+              "unit": "px"
+            },
+            {
+              "label": "Offset",
+              "value": -6.6,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-13"
+        },
+        {
+          "ruleId": "spacing/cramped-control-label",
+          "state": "/store/creatine-300g 1440",
+          "severity": "moderate",
+          "message": "Профіль leaves its label 10px of side room against 10px above and below.",
+          "fix": "Give the label at least 12px side room (the button's own padding), shorten the label, or widen the control; never cut the padding to make a label fit.",
+          "elementIds": [
+            "a@11"
+          ],
+          "evidence": [
+            {
+              "label": "Side room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Top and bottom room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Least side room",
+              "value": 12,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-14"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/creatine-300g 1440",
+          "severity": "serious",
+          "message": "The block “Поживна цінність · 5 г” holds 4 large prices or numbers (“0”, “0”, “0”, “0”), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "section@26",
+            "dd@32",
+            "dd@35",
+            "dd@38",
+            "dd@41"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 3,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 4,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 0,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-15"
+        },
+        {
+          "ruleId": "surface/drop-shadow",
+          "state": "/store/creatine-300g 1440",
+          "severity": "serious",
+          "message": "2 boxes in the page carry a drop shadow.",
+          "fix": "Use a hairline edge or a tint; keep drop shadows for menus, popovers, dialogs and toasts.",
+          "elementIds": [
+            "article@18",
+            "button@42"
+          ],
+          "evidence": [
+            {
+              "label": "Boxes with a drop shadow",
+              "value": 2,
+              "unit": "count"
+            },
+            {
+              "label": "First shadow",
+              "value": "rgb(240, 223, 203) 0px 3px 0px 0px"
+            }
+          ],
+          "id": "spacing-16"
+        },
+        {
+          "ruleId": "spacing/non-concentric-radius",
+          "state": "/store/creatine-300g 1728",
+          "severity": "serious",
+          "message": "div@19 has 16.5 × 16.5px top-left corners inside article@18; the measured inset calls for about 4 × 4px.",
+          "fix": "Set each outer-facing radius axis to the parent axis minus its inset, with CSS radius scaling applied.",
+          "elementIds": [
+            "article@18",
+            "div@19"
+          ],
+          "evidence": [
+            {
+              "label": "Parent radius",
+              "value": 22,
+              "unit": "px"
+            },
+            {
+              "label": "Child radius",
+              "value": 16.5,
+              "unit": "px"
+            },
+            {
+              "label": "Inset",
+              "value": 18,
+              "unit": "px"
+            },
+            {
+              "label": "Expected radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Difference",
+              "value": 12.5,
+              "unit": "px"
+            },
+            {
+              "label": "Expected horizontal radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Expected vertical radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Horizontal difference",
+              "value": 12.5,
+              "unit": "px"
+            },
+            {
+              "label": "Vertical difference",
+              "value": 12.5,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-17"
+        },
+        {
+          "ruleId": "spacing/non-concentric-radius",
+          "state": "/store/creatine-300g 1728",
+          "severity": "serious",
+          "message": "add_shopping_cart У кошик has 28 × 28px bottom-right corners inside article@18; the measured inset calls for about 4 × 4px.",
+          "fix": "Set each outer-facing radius axis to the parent axis minus its inset, with CSS radius scaling applied.",
+          "elementIds": [
+            "article@18",
+            "button@42"
+          ],
+          "evidence": [
+            {
+              "label": "Parent radius",
+              "value": 22,
+              "unit": "px"
+            },
+            {
+              "label": "Child radius",
+              "value": 28,
+              "unit": "px"
+            },
+            {
+              "label": "Inset",
+              "value": 18,
+              "unit": "px"
+            },
+            {
+              "label": "Expected radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Difference",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Expected horizontal radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Expected vertical radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Horizontal difference",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Vertical difference",
+              "value": 24,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-18"
+        },
+        {
+          "ruleId": "spacing/off-scale-value",
+          "state": "/store/creatine-300g 1728",
+          "severity": "moderate",
+          "message": "/store/creatine-300g 1728 uses 3 off-scale spacing values across 6 elements: 2px, 6px, 112px.",
+          "fix": "Replace the measured values with the nearest project spacing token. Active scale: 4, 8, 12, 16, 24, 32, 48, 64, 96, 128px.",
+          "elementIds": [
+            "div@15",
+            "ul@46",
+            "a@48",
+            "a@52",
+            "a@56",
+            "a@60"
+          ],
+          "evidence": [
+            {
+              "label": "div@15 padding bottom",
+              "value": 112,
+              "unit": "px"
+            },
+            {
+              "label": "ul@46 padding top",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "ul@46 padding right",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "ul@46 padding bottom",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "ul@46 padding left",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "menu_book Теорії row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "menu_book Теорії column gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "storefront Магазин row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "storefront Магазин column gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "restaurant Харчування row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "restaurant Харчування column gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "exercise Тренування row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "exercise Тренування column gap",
+              "value": 2,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-19"
+        },
+        {
+          "ruleId": "spacing/baseline-drift",
+          "state": "/store/creatine-300g 1728",
+          "severity": "serious",
+          "message": "The smaller text sits 6.6px above the baseline of the larger text beside it.",
+          "fix": "Set align-items: baseline on the row that holds the larger text and the smaller text. If the row also holds an icon, wrap the two in their own baseline row and centre that row with the icon. Otherwise move the smaller text 6.6px down.",
+          "elementIds": [
+            "span@44",
+            "span@43",
+            "button@42"
+          ],
+          "evidence": [
+            {
+              "label": "The larger text baseline",
+              "value": 881,
+              "unit": "px"
+            },
+            {
+              "label": "The smaller text baseline",
+              "value": 874.4,
+              "unit": "px"
+            },
+            {
+              "label": "Offset",
+              "value": -6.6,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-20"
+        },
+        {
+          "ruleId": "spacing/cramped-control-label",
+          "state": "/store/creatine-300g 1728",
+          "severity": "moderate",
+          "message": "Профіль leaves its label 10px of side room against 10px above and below.",
+          "fix": "Give the label at least 12px side room (the button's own padding), shorten the label, or widen the control; never cut the padding to make a label fit.",
+          "elementIds": [
+            "a@11"
+          ],
+          "evidence": [
+            {
+              "label": "Side room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Top and bottom room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Least side room",
+              "value": 12,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-21"
+        },
+        {
+          "ruleId": "typography/crowded-block",
+          "state": "/store/creatine-300g 1728",
+          "severity": "serious",
+          "message": "The block “Поживна цінність · 5 г” holds 4 large prices or numbers (“0”, “0”, “0”, “0”), so nothing in it leads.",
+          "fix": "Give the block one headline, one supporting line and one action, set in 2 to 3 sizes and 2 weights. Move the other prices to their own cards or a comparison table, and make a second action a text link.",
+          "elementIds": [
+            "section@26",
+            "dd@32",
+            "dd@35",
+            "dd@38",
+            "dd@41"
+          ],
+          "evidence": [
+            {
+              "label": "Type styles",
+              "value": 3,
+              "unit": "count"
+            },
+            {
+              "label": "Large prices or numbers",
+              "value": 4,
+              "unit": "count"
+            },
+            {
+              "label": "Filled actions",
+              "value": 0,
+              "unit": "count"
+            }
+          ],
+          "id": "spacing-22"
+        },
+        {
+          "ruleId": "surface/drop-shadow",
+          "state": "/store/creatine-300g 1728",
+          "severity": "serious",
+          "message": "2 boxes in the page carry a drop shadow.",
+          "fix": "Use a hairline edge or a tint; keep drop shadows for menus, popovers, dialogs and toasts.",
+          "elementIds": [
+            "article@18",
+            "button@42"
+          ],
+          "evidence": [
+            {
+              "label": "Boxes with a drop shadow",
+              "value": 2,
+              "unit": "count"
+            },
+            {
+              "label": "First shadow",
+              "value": "rgb(240, 223, 203) 0px 3px 0px 0px"
+            }
+          ],
+          "id": "spacing-23"
+        },
+        {
+          "ruleId": "spacing/density-role",
+          "state": "/store/creatine-300g 1440",
+          "severity": "moderate",
+          "message": "Card padding is 16px; the comfortable density sets 20px (5 steps).",
+          "fix": "Use var(--layout-card-padding) or 1.25rem.",
+          "elementIds": [],
+          "evidence": [
+            {
+              "label": "Measured",
+              "value": 16,
+              "unit": "px"
+            },
+            {
+              "label": "Comfortable",
+              "value": 20,
+              "unit": "px"
+            },
+            {
+              "label": "Density source",
+              "value": "measured"
+            }
+          ],
+          "id": "spacing-24"
+        },
+        {
+          "ruleId": "spacing/density-role",
+          "state": "/store/creatine-300g 1728",
+          "severity": "moderate",
+          "message": "Card padding is 16px; the comfortable density sets 20px (5 steps).",
+          "fix": "Use var(--layout-card-padding) or 1.25rem.",
+          "elementIds": [],
+          "evidence": [
+            {
+              "label": "Measured",
+              "value": 16,
+              "unit": "px"
+            },
+            {
+              "label": "Comfortable",
+              "value": 20,
+              "unit": "px"
+            },
+            {
+              "label": "Density source",
+              "value": "measured"
+            }
+          ],
+          "id": "spacing-25"
+        }
+      ],
+      "density": {
+        "mode": "comfortable",
+        "source": "measured",
+        "roles": [
+          {
+            "role": "pageInset",
+            "state": "/store/creatine-300g 1440",
+            "measured": 24,
+            "expected": 24,
+            "matches": true
+          },
+          {
+            "role": "cardPadding",
+            "state": "/store/creatine-300g 1440",
+            "measured": 16,
+            "expected": 20,
+            "matches": false
+          },
+          {
+            "role": "pageInset",
+            "state": "/store/creatine-300g 1728",
+            "measured": 24,
+            "expected": 24,
+            "matches": true
+          },
+          {
+            "role": "cardPadding",
+            "state": "/store/creatine-300g 1728",
+            "measured": 16,
+            "expected": 20,
+            "matches": false
+          }
+        ]
+      },
+      "capturedWidths": [
+        390,
+        1440,
+        1728
+      ],
+      "missingWidths": [],
+      "rubric": [
+        {
+          "id": "review-rules-visual-design",
+          "title": "Visual Design"
+        }
+      ],
+      "rubricStatus": "loaded",
+      "notChecked": "This measured geometry only. Not checked: hierarchy, behaviour, accessibility beyond target size, production readiness. A score of 100 is not visual approval.",
+      "nextStep": "Not finished: 17 critical or serious findings remain. Fix them with small edits to the lines each one names, rebuild after each file, and call inspect-spacing again. Never rewrite a working screen to fix a finding. Do not call this screen done. If one cannot be fixed, name it to the person. Before you finish this review, call `find-design-system` with the product's description and list its top matches in your report, so the person can pick a style. Restyle the screen only with the one they pick."
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "name": "final equipment product",
+      "status": "completed",
+      "measured": true,
+      "score": 0,
+      "summary": {
+        "critical": 0,
+        "serious": 13,
+        "moderate": 8,
+        "total": 21
+      },
+      "findings": [
+        {
+          "ruleId": "spacing/non-concentric-radius",
+          "state": "/store/dumbbells-5kg 390",
+          "severity": "serious",
+          "message": "div@19 has 16.5 × 16.5px top-left corners inside article@18; the measured inset calls for about 4 × 4px.",
+          "fix": "Set each outer-facing radius axis to the parent axis minus its inset, with CSS radius scaling applied.",
+          "elementIds": [
+            "article@18",
+            "div@19"
+          ],
+          "evidence": [
+            {
+              "label": "Parent radius",
+              "value": 22,
+              "unit": "px"
+            },
+            {
+              "label": "Child radius",
+              "value": 16.5,
+              "unit": "px"
+            },
+            {
+              "label": "Inset",
+              "value": 18,
+              "unit": "px"
+            },
+            {
+              "label": "Expected radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Difference",
+              "value": 12.5,
+              "unit": "px"
+            },
+            {
+              "label": "Expected horizontal radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Expected vertical radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Horizontal difference",
+              "value": 12.5,
+              "unit": "px"
+            },
+            {
+              "label": "Vertical difference",
+              "value": 12.5,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-1"
+        },
+        {
+          "ruleId": "spacing/non-concentric-radius",
+          "state": "/store/dumbbells-5kg 390",
+          "severity": "serious",
+          "message": "add_shopping_cart У кошик has 28 × 28px bottom-right corners inside article@18; the measured inset calls for about 4 × 4px.",
+          "fix": "Set each outer-facing radius axis to the parent axis minus its inset, with CSS radius scaling applied.",
+          "elementIds": [
+            "article@18",
+            "button@33"
+          ],
+          "evidence": [
+            {
+              "label": "Parent radius",
+              "value": 22,
+              "unit": "px"
+            },
+            {
+              "label": "Child radius",
+              "value": 28,
+              "unit": "px"
+            },
+            {
+              "label": "Inset",
+              "value": 18,
+              "unit": "px"
+            },
+            {
+              "label": "Expected radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Difference",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Expected horizontal radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Expected vertical radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Horizontal difference",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Vertical difference",
+              "value": 24,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-2"
+        },
+        {
+          "ruleId": "spacing/off-scale-value",
+          "state": "/store/dumbbells-5kg 390",
+          "severity": "moderate",
+          "message": "/store/dumbbells-5kg 390 uses 4 off-scale spacing values across 7 elements: 2px, 6px, 13.6px, 112px.",
+          "fix": "Replace the measured values with the nearest project spacing token. Active scale: 4, 8, 12, 16, 24, 32, 48, 64, 96, 128px.",
+          "elementIds": [
+            "div@15",
+            "span@32",
+            "ul@37",
+            "a@39",
+            "a@43",
+            "a@47",
+            "a@51"
+          ],
+          "evidence": [
+            {
+              "label": "div@15 padding bottom",
+              "value": 112,
+              "unit": "px"
+            },
+            {
+              "label": "span@32 padding right",
+              "value": 13.6,
+              "unit": "px"
+            },
+            {
+              "label": "span@32 padding left",
+              "value": 13.6,
+              "unit": "px"
+            },
+            {
+              "label": "span@32 row gap",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "span@32 column gap",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "ul@37 padding top",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "ul@37 padding right",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "ul@37 padding bottom",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "ul@37 padding left",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "menu_book Теорії row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "menu_book Теорії column gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "storefront Магазин row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "storefront Магазин column gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "restaurant Харчування row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "restaurant Харчування column gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "exercise Тренування row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "exercise Тренування column gap",
+              "value": 2,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-3"
+        },
+        {
+          "ruleId": "spacing/baseline-drift",
+          "state": "/store/dumbbells-5kg 390",
+          "severity": "serious",
+          "message": "The smaller text sits 6.6px above the baseline of the larger text beside it.",
+          "fix": "Set align-items: baseline on the row that holds the larger text and the smaller text. If the row also holds an icon, wrap the two in their own baseline row and centre that row with the icon. Otherwise move the smaller text 6.6px down.",
+          "elementIds": [
+            "span@35",
+            "span@34",
+            "button@33"
+          ],
+          "evidence": [
+            {
+              "label": "The larger text baseline",
+              "value": 697.5,
+              "unit": "px"
+            },
+            {
+              "label": "The smaller text baseline",
+              "value": 690.9,
+              "unit": "px"
+            },
+            {
+              "label": "Offset",
+              "value": -6.6,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-4"
+        },
+        {
+          "ruleId": "spacing/stacked-control-edge-drift",
+          "state": "/store/dumbbells-5kg 390",
+          "severity": "serious",
+          "message": "In the group holding “Основна навігація”, 5 stacked controls do not share one column: 3 items such as “the group holding “Гантелі 5 кг (пара)”” run from x=42 at 306px wide, while “the header holding “Перейти на головну сторінку”” runs from x=0 at 390px wide and “the list holding “menu_book Теорії”, “storefront Магазин” and 2 more” runs from x=12 at 366px wide.",
+          "fix": "Give the column one inset and let each control fill it: start every control at x=42 and make it 306px wide, with one horizontal padding on the group holding “Основна навігація” and no side margin or padding of its own on each control.",
+          "elementIds": [
+            "header@5",
+            "ul@37",
+            "div@19",
+            "div@26",
+            "button@33"
+          ],
+          "evidence": [
+            {
+              "label": "Column left edge",
+              "value": 42,
+              "unit": "px"
+            },
+            {
+              "label": "Column width",
+              "value": 306,
+              "unit": "px"
+            },
+            {
+              "label": "the header holding “Перейти на головну сторінку” x",
+              "value": 0,
+              "unit": "px"
+            },
+            {
+              "label": "the header holding “Перейти на головну сторінку” width",
+              "value": 390,
+              "unit": "px"
+            },
+            {
+              "label": "the list holding “menu_book Теорії”, “storefront Магазин” and 2 more x",
+              "value": 12,
+              "unit": "px"
+            },
+            {
+              "label": "the list holding “menu_book Теорії”, “storefront Магазин” and 2 more width",
+              "value": 366,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-5"
+        },
+        {
+          "ruleId": "spacing/cramped-control-label",
+          "state": "/store/dumbbells-5kg 390",
+          "severity": "moderate",
+          "message": "Профіль leaves its label 10px of side room against 10px above and below.",
+          "fix": "Give the label at least 12px side room (the button's own padding), shorten the label, or widen the control; never cut the padding to make a label fit.",
+          "elementIds": [
+            "a@11"
+          ],
+          "evidence": [
+            {
+              "label": "Side room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Top and bottom room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Least side room",
+              "value": 12,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-6"
+        },
+        {
+          "ruleId": "surface/drop-shadow",
+          "state": "/store/dumbbells-5kg 390",
+          "severity": "serious",
+          "message": "2 boxes in the page carry a drop shadow.",
+          "fix": "Use a hairline edge or a tint; keep drop shadows for menus, popovers, dialogs and toasts.",
+          "elementIds": [
+            "article@18",
+            "button@33"
+          ],
+          "evidence": [
+            {
+              "label": "Boxes with a drop shadow",
+              "value": 2,
+              "unit": "count"
+            },
+            {
+              "label": "First shadow",
+              "value": "rgb(240, 223, 203) 0px 3px 0px 0px"
+            }
+          ],
+          "id": "spacing-7"
+        },
+        {
+          "ruleId": "spacing/non-concentric-radius",
+          "state": "/store/dumbbells-5kg 1440",
+          "severity": "serious",
+          "message": "div@19 has 16.5 × 16.5px top-left corners inside article@18; the measured inset calls for about 4 × 4px.",
+          "fix": "Set each outer-facing radius axis to the parent axis minus its inset, with CSS radius scaling applied.",
+          "elementIds": [
+            "article@18",
+            "div@19"
+          ],
+          "evidence": [
+            {
+              "label": "Parent radius",
+              "value": 22,
+              "unit": "px"
+            },
+            {
+              "label": "Child radius",
+              "value": 16.5,
+              "unit": "px"
+            },
+            {
+              "label": "Inset",
+              "value": 18,
+              "unit": "px"
+            },
+            {
+              "label": "Expected radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Difference",
+              "value": 12.5,
+              "unit": "px"
+            },
+            {
+              "label": "Expected horizontal radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Expected vertical radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Horizontal difference",
+              "value": 12.5,
+              "unit": "px"
+            },
+            {
+              "label": "Vertical difference",
+              "value": 12.5,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-8"
+        },
+        {
+          "ruleId": "spacing/non-concentric-radius",
+          "state": "/store/dumbbells-5kg 1440",
+          "severity": "serious",
+          "message": "add_shopping_cart У кошик has 28 × 28px bottom-right corners inside article@18; the measured inset calls for about 4 × 4px.",
+          "fix": "Set each outer-facing radius axis to the parent axis minus its inset, with CSS radius scaling applied.",
+          "elementIds": [
+            "article@18",
+            "button@33"
+          ],
+          "evidence": [
+            {
+              "label": "Parent radius",
+              "value": 22,
+              "unit": "px"
+            },
+            {
+              "label": "Child radius",
+              "value": 28,
+              "unit": "px"
+            },
+            {
+              "label": "Inset",
+              "value": 18,
+              "unit": "px"
+            },
+            {
+              "label": "Expected radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Difference",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Expected horizontal radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Expected vertical radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Horizontal difference",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Vertical difference",
+              "value": 24,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-9"
+        },
+        {
+          "ruleId": "spacing/off-scale-value",
+          "state": "/store/dumbbells-5kg 1440",
+          "severity": "moderate",
+          "message": "/store/dumbbells-5kg 1440 uses 4 off-scale spacing values across 7 elements: 2px, 6px, 13.6px, 112px.",
+          "fix": "Replace the measured values with the nearest project spacing token. Active scale: 4, 8, 12, 16, 24, 32, 48, 64, 96, 128px.",
+          "elementIds": [
+            "div@15",
+            "span@32",
+            "ul@37",
+            "a@39",
+            "a@43",
+            "a@47",
+            "a@51"
+          ],
+          "evidence": [
+            {
+              "label": "div@15 padding bottom",
+              "value": 112,
+              "unit": "px"
+            },
+            {
+              "label": "span@32 padding right",
+              "value": 13.6,
+              "unit": "px"
+            },
+            {
+              "label": "span@32 padding left",
+              "value": 13.6,
+              "unit": "px"
+            },
+            {
+              "label": "span@32 row gap",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "span@32 column gap",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "ul@37 padding top",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "ul@37 padding right",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "ul@37 padding bottom",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "ul@37 padding left",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "menu_book Теорії row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "menu_book Теорії column gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "storefront Магазин row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "storefront Магазин column gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "restaurant Харчування row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "restaurant Харчування column gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "exercise Тренування row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "exercise Тренування column gap",
+              "value": 2,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-10"
+        },
+        {
+          "ruleId": "spacing/baseline-drift",
+          "state": "/store/dumbbells-5kg 1440",
+          "severity": "serious",
+          "message": "The smaller text sits 6.6px above the baseline of the larger text beside it.",
+          "fix": "Set align-items: baseline on the row that holds the larger text and the smaller text. If the row also holds an icon, wrap the two in their own baseline row and centre that row with the icon. Otherwise move the smaller text 6.6px down.",
+          "elementIds": [
+            "span@35",
+            "span@34",
+            "button@33"
+          ],
+          "evidence": [
+            {
+              "label": "The larger text baseline",
+              "value": 869,
+              "unit": "px"
+            },
+            {
+              "label": "The smaller text baseline",
+              "value": 862.4,
+              "unit": "px"
+            },
+            {
+              "label": "Offset",
+              "value": -6.6,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-11"
+        },
+        {
+          "ruleId": "spacing/cramped-control-label",
+          "state": "/store/dumbbells-5kg 1440",
+          "severity": "moderate",
+          "message": "Профіль leaves its label 10px of side room against 10px above and below.",
+          "fix": "Give the label at least 12px side room (the button's own padding), shorten the label, or widen the control; never cut the padding to make a label fit.",
+          "elementIds": [
+            "a@11"
+          ],
+          "evidence": [
+            {
+              "label": "Side room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Top and bottom room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Least side room",
+              "value": 12,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-12"
+        },
+        {
+          "ruleId": "surface/drop-shadow",
+          "state": "/store/dumbbells-5kg 1440",
+          "severity": "serious",
+          "message": "2 boxes in the page carry a drop shadow.",
+          "fix": "Use a hairline edge or a tint; keep drop shadows for menus, popovers, dialogs and toasts.",
+          "elementIds": [
+            "article@18",
+            "button@33"
+          ],
+          "evidence": [
+            {
+              "label": "Boxes with a drop shadow",
+              "value": 2,
+              "unit": "count"
+            },
+            {
+              "label": "First shadow",
+              "value": "rgb(240, 223, 203) 0px 3px 0px 0px"
+            }
+          ],
+          "id": "spacing-13"
+        },
+        {
+          "ruleId": "spacing/non-concentric-radius",
+          "state": "/store/dumbbells-5kg 1728",
+          "severity": "serious",
+          "message": "div@19 has 16.5 × 16.5px top-left corners inside article@18; the measured inset calls for about 4 × 4px.",
+          "fix": "Set each outer-facing radius axis to the parent axis minus its inset, with CSS radius scaling applied.",
+          "elementIds": [
+            "article@18",
+            "div@19"
+          ],
+          "evidence": [
+            {
+              "label": "Parent radius",
+              "value": 22,
+              "unit": "px"
+            },
+            {
+              "label": "Child radius",
+              "value": 16.5,
+              "unit": "px"
+            },
+            {
+              "label": "Inset",
+              "value": 18,
+              "unit": "px"
+            },
+            {
+              "label": "Expected radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Difference",
+              "value": 12.5,
+              "unit": "px"
+            },
+            {
+              "label": "Expected horizontal radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Expected vertical radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Horizontal difference",
+              "value": 12.5,
+              "unit": "px"
+            },
+            {
+              "label": "Vertical difference",
+              "value": 12.5,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-14"
+        },
+        {
+          "ruleId": "spacing/non-concentric-radius",
+          "state": "/store/dumbbells-5kg 1728",
+          "severity": "serious",
+          "message": "add_shopping_cart У кошик has 28 × 28px bottom-right corners inside article@18; the measured inset calls for about 4 × 4px.",
+          "fix": "Set each outer-facing radius axis to the parent axis minus its inset, with CSS radius scaling applied.",
+          "elementIds": [
+            "article@18",
+            "button@33"
+          ],
+          "evidence": [
+            {
+              "label": "Parent radius",
+              "value": 22,
+              "unit": "px"
+            },
+            {
+              "label": "Child radius",
+              "value": 28,
+              "unit": "px"
+            },
+            {
+              "label": "Inset",
+              "value": 18,
+              "unit": "px"
+            },
+            {
+              "label": "Expected radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Difference",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Expected horizontal radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Expected vertical radius",
+              "value": 4,
+              "unit": "px"
+            },
+            {
+              "label": "Horizontal difference",
+              "value": 24,
+              "unit": "px"
+            },
+            {
+              "label": "Vertical difference",
+              "value": 24,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-15"
+        },
+        {
+          "ruleId": "spacing/off-scale-value",
+          "state": "/store/dumbbells-5kg 1728",
+          "severity": "moderate",
+          "message": "/store/dumbbells-5kg 1728 uses 4 off-scale spacing values across 7 elements: 2px, 6px, 13.6px, 112px.",
+          "fix": "Replace the measured values with the nearest project spacing token. Active scale: 4, 8, 12, 16, 24, 32, 48, 64, 96, 128px.",
+          "elementIds": [
+            "div@15",
+            "span@32",
+            "ul@37",
+            "a@39",
+            "a@43",
+            "a@47",
+            "a@51"
+          ],
+          "evidence": [
+            {
+              "label": "div@15 padding bottom",
+              "value": 112,
+              "unit": "px"
+            },
+            {
+              "label": "span@32 padding right",
+              "value": 13.6,
+              "unit": "px"
+            },
+            {
+              "label": "span@32 padding left",
+              "value": 13.6,
+              "unit": "px"
+            },
+            {
+              "label": "span@32 row gap",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "span@32 column gap",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "ul@37 padding top",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "ul@37 padding right",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "ul@37 padding bottom",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "ul@37 padding left",
+              "value": 6,
+              "unit": "px"
+            },
+            {
+              "label": "menu_book Теорії row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "menu_book Теорії column gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "storefront Магазин row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "storefront Магазин column gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "restaurant Харчування row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "restaurant Харчування column gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "exercise Тренування row gap",
+              "value": 2,
+              "unit": "px"
+            },
+            {
+              "label": "exercise Тренування column gap",
+              "value": 2,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-16"
+        },
+        {
+          "ruleId": "spacing/baseline-drift",
+          "state": "/store/dumbbells-5kg 1728",
+          "severity": "serious",
+          "message": "The smaller text sits 6.6px above the baseline of the larger text beside it.",
+          "fix": "Set align-items: baseline on the row that holds the larger text and the smaller text. If the row also holds an icon, wrap the two in their own baseline row and centre that row with the icon. Otherwise move the smaller text 6.6px down.",
+          "elementIds": [
+            "span@35",
+            "span@34",
+            "button@33"
+          ],
+          "evidence": [
+            {
+              "label": "The larger text baseline",
+              "value": 869,
+              "unit": "px"
+            },
+            {
+              "label": "The smaller text baseline",
+              "value": 862.4,
+              "unit": "px"
+            },
+            {
+              "label": "Offset",
+              "value": -6.6,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-17"
+        },
+        {
+          "ruleId": "spacing/cramped-control-label",
+          "state": "/store/dumbbells-5kg 1728",
+          "severity": "moderate",
+          "message": "Профіль leaves its label 10px of side room against 10px above and below.",
+          "fix": "Give the label at least 12px side room (the button's own padding), shorten the label, or widen the control; never cut the padding to make a label fit.",
+          "elementIds": [
+            "a@11"
+          ],
+          "evidence": [
+            {
+              "label": "Side room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Top and bottom room",
+              "value": 10,
+              "unit": "px"
+            },
+            {
+              "label": "Least side room",
+              "value": 12,
+              "unit": "px"
+            }
+          ],
+          "id": "spacing-18"
+        },
+        {
+          "ruleId": "surface/drop-shadow",
+          "state": "/store/dumbbells-5kg 1728",
+          "severity": "serious",
+          "message": "2 boxes in the page carry a drop shadow.",
+          "fix": "Use a hairline edge or a tint; keep drop shadows for menus, popovers, dialogs and toasts.",
+          "elementIds": [
+            "article@18",
+            "button@33"
+          ],
+          "evidence": [
+            {
+              "label": "Boxes with a drop shadow",
+              "value": 2,
+              "unit": "count"
+            },
+            {
+              "label": "First shadow",
+              "value": "rgb(240, 223, 203) 0px 3px 0px 0px"
+            }
+          ],
+          "id": "spacing-19"
+        },
+        {
+          "ruleId": "spacing/density-role",
+          "state": "/store/dumbbells-5kg 1440",
+          "severity": "moderate",
+          "message": "Card padding is 16px; the comfortable density sets 20px (5 steps).",
+          "fix": "Use var(--layout-card-padding) or 1.25rem.",
+          "elementIds": [],
+          "evidence": [
+            {
+              "label": "Measured",
+              "value": 16,
+              "unit": "px"
+            },
+            {
+              "label": "Comfortable",
+              "value": 20,
+              "unit": "px"
+            },
+            {
+              "label": "Density source",
+              "value": "measured"
+            }
+          ],
+          "id": "spacing-20"
+        },
+        {
+          "ruleId": "spacing/density-role",
+          "state": "/store/dumbbells-5kg 1728",
+          "severity": "moderate",
+          "message": "Card padding is 16px; the comfortable density sets 20px (5 steps).",
+          "fix": "Use var(--layout-card-padding) or 1.25rem.",
+          "elementIds": [],
+          "evidence": [
+            {
+              "label": "Measured",
+              "value": 16,
+              "unit": "px"
+            },
+            {
+              "label": "Comfortable",
+              "value": 20,
+              "unit": "px"
+            },
+            {
+              "label": "Density source",
+              "value": "measured"
+            }
+          ],
+          "id": "spacing-21"
+        }
+      ],
+      "density": {
+        "mode": "comfortable",
+        "source": "measured",
+        "roles": [
+          {
+            "role": "pageInset",
+            "state": "/store/dumbbells-5kg 1440",
+            "measured": 24,
+            "expected": 24,
+            "matches": true
+          },
+          {
+            "role": "cardPadding",
+            "state": "/store/dumbbells-5kg 1440",
+            "measured": 16,
+            "expected": 20,
+            "matches": false
+          },
+          {
+            "role": "pageInset",
+            "state": "/store/dumbbells-5kg 1728",
+            "measured": 24,
+            "expected": 24,
+            "matches": true
+          },
+          {
+            "role": "cardPadding",
+            "state": "/store/dumbbells-5kg 1728",
+            "measured": 16,
+            "expected": 20,
+            "matches": false
+          }
+        ]
+      },
+      "capturedWidths": [
+        390,
+        1440,
+        1728
+      ],
+      "missingWidths": [],
+      "rubric": [
+        {
+          "id": "review-rules-visual-design",
+          "title": "Visual Design"
+        }
+      ],
+      "rubricStatus": "loaded",
+      "notChecked": "This measured geometry only. Not checked: hierarchy, behaviour, accessibility beyond target size, production readiness. A score of 100 is not visual approval.",
+      "nextStep": "Not finished: 13 critical or serious findings remain. Fix them with small edits to the lines each one names, rebuild after each file, and call inspect-spacing again. Never rewrite a working screen to fix a finding. Do not call this screen done. If one cannot be fixed, name it to the person. Before you finish this review, call `find-design-system` with the product's description and list its top matches in your report, so the person can pick a style. Restyle the screen only with the one they pick."
+    }
+  }
+]

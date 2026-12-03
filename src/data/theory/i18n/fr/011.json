@@ -1,33 +1,33 @@
 {
 	"sections": [
 		{
-			"title": "Волокна типу I",
-			"text": "Їх часто називають повільними, вони, як правило, скорочуються повільніше, створюють менший пік сили на волокно та добре протистоять втомі. Вони ефективно використовують аеробний метаболізм і виконують значну частину роботи в тривалій чи повторюваній активності низької інтенсивності, як-от ходьба та їзда в рівному темпі."
+			"title": "Fibres de type I",
+			"text": "On les appelle souvent fibres lentes. Elles ont tendance à se contracter plus lentement, à produire moins de force maximale par fibre et à bien résister à la fatigue. Elles utilisent efficacement le métabolisme aérobie et font une grande partie du travail dans les activités longues ou répétées de faible intensité, comme la marche et le vélo régulier."
 		},
 		{
-			"title": "Волокна типу II",
-			"text": "Їх загалом називають швидкими, вони можуть створювати силу швидше й потужніше. У людей волокна типу IIa мають велику здатність як до окисного, так і до гліколітичного виробництва енергії, а волокна типу IIx зазвичай швидші й втомлюються легше. Співвідношення типів волокон різниться залежно від м’яза та людини."
+			"title": "Fibres de type II",
+			"text": "On les appelle en général fibres rapides, et elles peuvent produire de la force plus vite et plus puissamment. Chez l’humain, les fibres de type IIa ont une grande capacité de production d’énergie à la fois oxydative et glycolytique, tandis que les fibres de type IIx ont tendance à être plus rapides et à se fatiguer plus vite. Le mélange des types de fibres varie selon le muscle et selon la personne."
 		},
 		{
-			"title": "Залучення йде за вимогою",
-			"text": "Принцип розміру описує, як нервова система загалом спершу залучає менші рухові одиниці з нижчим порогом, а потім додає одиниці з вищим порогом, коли потрібна сила зростає. Важкі підйоми залучають високопорогові рухові одиниці одразу. Легші ваги теж можуть їх залучити з наростанням втоми, якщо зусилля стає достатньо високим. Це допомагає пояснити, чому м’язи можуть рости в досить широкому діапазоні ваг."
+			"title": "Le recrutement suit la demande",
+			"text": "Le principe de la taille décrit comment votre système nerveux recrute en général d’abord les unités motrices plus petites, à seuil plus bas, puis ajoute des unités à seuil plus élevé quand la force nécessaire augmente. Les charges lourdes recrutent tôt les unités motrices à seuil élevé. Des charges plus légères peuvent aussi les recruter quand la fatigue s’installe, si l’effort devient assez élevé. Cela aide à expliquer pourquoi les muscles peuvent grossir sur une assez large plage de charges."
 		},
 		{
-			"title": "Що змінює тренування",
-			"text": "Тренування на витривалість покращує вашу аеробну «машинерію» та стійкість до втоми. Силові та потужнісні тренування покращують створення сили й можуть нарощувати м’язи. Деякі риси волокон змінюються з тренуванням, але генетика, тренувальна історія та вік впливають на результат, тож називати когось «людиною зі швидкими волокнами» чи «з повільними волокнами» оманливо."
+			"title": "Ce que l’entraînement change",
+			"text": "L’entraînement d’endurance améliore votre machinerie aérobie et la résistance à la fatigue. L’entraînement en force et en puissance améliore la production de force et peut construire du muscle. Certaines caractéristiques des fibres changent avec l’entraînement, mais la génétique, l’historique d’entraînement et l’âge influencent les résultats : qualifier quelqu’un de « personne à fibres rapides » ou de « personne à fibres lentes » est trompeur."
 		},
 		{
-			"title": "Приклад",
-			"text": "40-секундний підхід присідань із власною вагою та важкий присід із вагою на п’ять повторень по-різному навантажують нервово-м’язову систему. Обидва можуть бути корисними, але підхід із вагою специфічніше відпрацьовує створення великої сили. Вам не потрібно тестувати склад своїх волокон, щоб побудувати повну програму. Обирайте повторення, відпочинок і роботу на витривалість для адаптації, яку хочете, і для того, як ви рухаєтеся, а не за міткою типу волокон, яку ніхто не перевіряв."
+			"title": "Exemple",
+			"text": "Une série de squats au poids du corps de 40 secondes et une série lourde de cinq squats chargés sollicitent différemment votre système neuromusculaire. Les deux peuvent être utiles, mais la série chargée travaille plus précisément la production de force élevée. Vous n’avez pas besoin de tester votre mélange de fibres pour construire un programme complet. Choisissez répétitions, repos et travail d’endurance selon l’adaptation voulue et la qualité de vos mouvements, pas selon une étiquette de type de fibres que personne n’a vérifiée."
 		}
 	],
 	"sources": [
 		{
-			"label": "Силові тренування й континуум повторень",
+			"label": "Musculation et continuum des répétitions",
 			"url": "https://pubmed.ncbi.nlm.nih.gov/33671664/"
 		},
 		{
-			"label": "Позиційна заява ACSM 2026",
+			"label": "Prise de position 2026 de l’ACSM",
 			"url": "https://pubmed.ncbi.nlm.nih.gov/41843416/"
 		}
 	]

@@ -1,37 +1,37 @@
 {
 	"sections": [
 		{
-			"title": "Як читати шкалу",
-			"text": "RIR 0 означає, що ви не могли б зробити ще одне повне повторення з погодженою технікою й амплітудою. RIR 1 означає, що, можливо, ще одне, RIR 2 близько двох і так далі. У поширеній системі RPE на основі RIR для підйомів 0 RIR приблизно відповідає RPE підходу 10, 2 RIR відповідає RPE 8, а 3 RIR відповідає RPE 7."
+			"title": "Lire l’échelle",
+			"text": "RIR 0 signifie que vous n’auriez pas pu faire une répétition complète de plus avec la technique et l’amplitude convenues. RIR 1 signifie peut-être une de plus, RIR 2 environ deux, et ainsi de suite. Dans le système RPE basé sur le RIR couramment utilisé en musculation, 0 RIR correspond à peu près à un RPE de série de 10, 2 RIR à un RPE de 8, et 3 RIR à un RPE de 7."
 		},
 		{
-			"title": "Чим це допомагає",
-			"text": "Та сама 20-кілограмова гантель може здаватися легкою в один день і важкою в інший. Оцінка RIR дозволяє підлаштуватися під те, наскільки ви готові цього дня, і водночас цілитися в подібний рівень зусилля. Це особливо зручно, коли ваги зростають фіксованими стрибками або коли вправу з власною вагою не можна налаштувати малими кроками."
+			"title": "Pourquoi c’est utile",
+			"text": "Le même haltère de 20 kg peut paraître facile un jour et lourd le lendemain. Estimer le RIR vous permet de vous adapter à votre forme du jour tout en visant un niveau d’effort similaire. C’est particulièrement pratique quand vos poids augmentent par paliers fixes ou quand un exercice au poids du corps ne peut pas être ajusté par petites étapes."
 		},
 		{
-			"title": "Приклад",
-			"text": "Ваш план передбачає три підходи по 8–12 тяг при 2 RIR. На 12 кг ви робите 12 контрольованих повторень і думаєте, що могли б ще шість, тож вага, ймовірно, надто легка. На 18 кг форма ламається на сьомому повторенні, тож вона надто важка для цієї цілі. На 15 кг ви робите десять чистих повторень із ще приблизно двома можливими, що підходить."
+			"title": "Exemple",
+			"text": "Votre programme demande trois séries de 8–12 rowings à 2 RIR. À 12 kg, vous faites 12 répétitions contrôlées et pensez pouvoir en faire six de plus : la charge est probablement trop légère. À 18 kg, votre forme se dégrade à la septième répétition : c’est trop lourd pour cette cible. À 15 kg, vous faites dix répétitions propres avec environ deux de plus possibles : cela convient."
 		},
 		{
-			"title": "Межі точності",
-			"text": "Початківцям часто важко передбачити, скільки повторень лишилося, особливо в незнайомих вправах чи в підходах, далеких від відмови. Складність вправи, тривалість підходу й втома також впливають на оцінку. З часом можна стати точнішим, звіряючи свої здогади з іноді виконаним безпечно під наглядом важким підходом."
+			"title": "Limites de la précision",
+			"text": "Les débutants trouvent souvent difficile de prévoir combien de répétitions il leur reste, surtout sur des exercices inconnus ou dans des séries loin de l’échec. La complexité de l’exercice, la longueur de la série et la fatigue influencent aussi l’estimation. Vous pouvez devenir plus précis avec le temps en comparant vos estimations à une série difficile occasionnelle faite en sécurité sous supervision."
 		},
 		{
-			"title": "Програмування",
-			"text": "Залишати два–три повторення в запасі добре працює як типове значення для загальних силових тренувань. Деякі цілі, вправи та рівні досвіду потребують більше чи менше. Гонитва за 0 RIR у кожному важкому русі додає втому, а для приросту вона не потрібна."
+			"title": "Programmation",
+			"text": "Garder deux ou trois répétitions en réserve marche bien par défaut pour la musculation générale. Certains objectifs, exercices et niveaux d’expérience demandent plus ou moins. Viser 0 RIR sur chaque mouvement difficile ajoute de la fatigue, et vous n’en avez pas besoin pour progresser."
 		},
 		{
-			"title": "Використання TrainUp",
-			"text": "Використовуйте RIR, щоб обирати вагу та чесно стежити за технікою під час підходів. Оцінка зусилля, яку ви даєте після тренування, охоплює все заняття, тож вона не говорить про RIR кожного підходу."
+			"title": "Avec TrainUp",
+			"text": "Utilisez le RIR pour choisir votre charge et garder une technique honnête pendant les séries. L’évaluation d’effort que vous donnez après la séance couvre la séance entière : elle ne vous indique donc pas le RIR de chaque série."
 		}
 	],
 	"sources": [
 		{
-			"label": "Шкала на основі RIR (Зурдос та співавт.)",
+			"label": "Zourdos et al. : échelle basée sur les RIR",
 			"url": "https://pubmed.ncbi.nlm.nih.gov/26049792/"
 		},
 		{
-			"label": "Позиційна заява ACSM 2026",
+			"label": "Prise de position 2026 de l’ACSM",
 			"url": "https://pubmed.ncbi.nlm.nih.gov/41843416/"
 		}
 	]

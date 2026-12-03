@@ -1,37 +1,37 @@
 {
 	"sections": [
 		{
-			"title": "Anfänger",
-			"text": "Du hast vielleicht wenig regelmäßige Krafttrainingserfahrung, kommst nach einer langen Pause zurück oder bist neu bei einer Bewegung. Einfache Übungen, wiederholtes Techniktraining, moderate Lasten und ein paar gute Arbeitssätze passen zu dieser Phase. Schneller früher Fortschritt kommt oft von besserer Koordination und Vertrautheit ebenso wie von neuem Muskelgewebe."
+			"title": "Kezdő",
+			"text": "Lehet, hogy kevés rendszeres erősítő edzési tapasztalatod van, hosszú szünet után térsz vissza, vagy új egy mozdulat számodra. Ehhez a szakaszhoz egyszerű gyakorlatok, a technika ismételt gyakorlása, mérsékelt terhelések és néhány jó munkasorozat illik. A gyors kezdeti fejlődés gyakran a jobb koordinációból és az ismerősebb mozdulatokból, valamint új izomszövetből jön."
 		},
 		{
-			"title": "Fortgeschrittene",
-			"text": "Du machst die wichtigen Muster regelmäßig, kannst deine Anstrengung einschätzen, wiederholst deine Technik von Einheit zu Einheit und kommst durch geplante Änderungen bei Last oder Wiederholungen voran. Du musst die Arbeit eventuell auf mehrere Tage verteilen, harte Sätze zählen und stärker auf Erholung und Plateaus achten."
+			"title": "Középhaladó",
+			"text": "Következetesen végzed a fő mozgásmintákat, meg tudod becsülni az erőfeszítésedet, edzésről edzésre meg tudod ismételni a technikádat, és tervezett terhelés- vagy ismétlésváltozásokkal haladsz. Lehet, hogy a munkát több napra kell szétosztanod, számolnod kell a nehéz sorozatokat, és jobban oda kell figyelned a regenerációra és a stagnálásra."
 		},
 		{
-			"title": "Profis",
-			"text": "Profi bedeutet eine lange Geschichte produktiven Übens in einer bestimmten Disziplin, mit Fortschritt, der langsam geworden ist. Komplexere Planung kann helfen, doch Komplexität ist an sich keine Leistung. Wer im Laufen fortgeschritten ist, kann bei Langhantel-Kniebeugen trotzdem Anfänger sein."
+			"title": "Haladó",
+			"text": "A haladó egy adott területen hosszú, eredményes gyakorlást jelent, olyan fejlődéssel, ami lassúvá vált. Segíthet az összetettebb tervezés. Valaki, aki haladó futó, még lehet kezdő a rúdguggolásban."
 		},
 		{
-			"title": "Nützliche Checks",
-			"text": "Kannst du dich in einem kontrollierten Bereich beugen (Kniebeuge oder Hüftbeuge)? Kannst du eine Liegestütz-Variante machen, ohne deine Körperposition zu verlieren? Weißt du, wie sich ein Satz mit zwei verbleibenden Wiederholungen anfühlt? Das sind Beobachtungen aus dem Coaching, keine allgemeingültigen Bestanden-oder-nicht-Tests. Keine einzelne Liegestützzahl, kein Kniebeugengewicht und keine Anzahl an Trainingsmonaten ordnet alle richtig ein."
+			"title": "Hasznos ellenőrzések",
+			"text": "Tudsz guggolni vagy csípőből hajlítani kontrollált tartományban? Meg tudsz csinálni egy fekvőtámasz-változatot anélkül, hogy elveszítenéd a testhelyzeted? Tudod, milyen érzés egy sorozat, amelyben még két ismétlés maradt? Ezek edzői megfigyelések, nem általános megfelelt-nem felelt meg tesztek. Egyetlen fekvőtámaszszám, guggolósúly vagy edzéshónap sem sorol be mindenkit helyesen."
 		},
 		{
-			"title": "Was das für dein Programm bedeutet",
-			"text": "Zwei oder drei Ganzkörpereinheiten auf Basis der grundlegenden Bewegungsmuster reichen für Neulinge oft aus. Ein trainierter Heber braucht eventuell mehr Wochenumfang oder spezifischere Übungen. Beide folgen denselben Prinzipien: Spezifität, schrittweise Steigerung und Erholung."
+			"title": "Mit jelent ez a programodra nézve",
+			"text": "Két-három, alap mozgásmintákra épülő egész testes edzés gyakran elég egy kezdőnek. Egy gyakorlott emelőnek több heti volumenre vagy specifikusabb gyakorlatokra lehet szüksége. Mindkettő ugyanazokat az elveket követi: specifikusság, fokozatos haladás és regeneráció."
 		},
 		{
-			"title": "TrainUp nutzen",
-			"text": "Stelle dein Fitnesslevel im Profil so ein, dass es zu dem passt, was du jetzt kannst, nicht zu dem, was du dir erhoffst. Wenn du nach einer Pause zurückkommst, beginne mit leichteren Lasten und weniger Umfang. Passe das Level an, wenn sich Technik, Regelmäßigkeit und Belastbarkeit verbessern."
+			"title": "A TrainUp használata",
+			"text": "A fittségi szintedet a Profilban úgy állítsd be, ahogy most teljesítesz, nem ahogy remélnéd. Ha szünet után térsz vissza, kezdj könnyebb terheléssel és kisebb volumennel. Frissítsd a szintet, ahogy a technikád, a következetességed és a terhelhetőséged javul."
 		}
 	],
 	"sources": [
 		{
-			"label": "ACSM-Positionspapier 2026",
+			"label": "2026-os ACSM állásfoglalás",
 			"url": "https://pubmed.ncbi.nlm.nih.gov/41843416/"
 		},
 		{
-			"label": "CDC: Sicher anfangen",
+			"label": "CDC: biztonságos kezdés",
 			"url": "https://www.cdc.gov/healthy-weight-growth/physical-activity/getting-started.html"
 		}
 	]

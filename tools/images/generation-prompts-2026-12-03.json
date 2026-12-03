@@ -1,0 +1,226 @@
+{
+	"generator": "Built-in image_gen.imagegen",
+	"date": "2026-12-03",
+	"size": {
+		"width": 1200,
+		"height": 630
+	},
+	"assets": [
+		{
+			"id": "energy-balance-and-calories",
+			"file": "src/assets/seo/theory/energy-balance-and-calories.jpg",
+			"label": "Energy balance",
+			"scene": "A balanced teal kitchen scale comparing a cream plate of varied foods and a coral training shoe; abstract energy dots, no numbers.",
+			"prompt": "Use case: ads-marketing. Asset type: TrainUp Open Graph share cover. Create ONE landscape 1200:630 composition matching an existing cohesive premium dimensional editorial illustration series. Seamless warm cream #fff8f0 background, matte softly sculpted objects, soft realistic shading, deep teal #0b6b5f and coral #d6410f accents, navy typography. Large bold rounded modern sans-serif exact word \"TrainUp\" on the left, \"Train\" in deep teal and \"Up\" in coral, with exact smaller navy title \"Energy balance\" below. Keep headline and all objects entirely in the central 85 percent safe area; title at most 2-3 readable lines, no overlap with objects. Right-side illustration: A balanced teal kitchen scale comparing a cream plate of varied foods and a coral training shoe; abstract energy dots, no numbers. Text ONLY \"TrainUp\" and \"Energy balance\". No other text, brands, watermark, UI screenshot or border. Clear readable type at thumbnail size. Do not give medical advice or add numerical nutrition claims.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-aa85a101-8d0b-4c58-9ef9-2884b54579bb.png"
+		},
+		{
+			"id": "how-much-protein-active-people-need",
+			"file": "src/assets/seo/theory/how-much-protein-active-people-need.jpg",
+			"label": "Protein for active people",
+			"scene": "A cream plate with cooked beans, tofu, eggs and a portion of fish, beside a small teal dumbbell; varied protein foods.",
+			"prompt": "Use case: ads-marketing. Asset type: TrainUp Open Graph share cover. Create ONE landscape 1200:630 composition matching an existing cohesive premium dimensional editorial illustration series. Seamless warm cream #fff8f0 background, matte softly sculpted objects, soft realistic shading, deep teal #0b6b5f and coral #d6410f accents, navy typography. Large bold rounded modern sans-serif exact word \"TrainUp\" on the left, \"Train\" in deep teal and \"Up\" in coral, with exact smaller navy title \"Protein for active people\" below. Keep headline and all objects entirely in the central 85 percent safe area; title at most 2-3 readable lines, no overlap with objects. Right-side illustration: A cream plate with cooked beans, tofu, eggs and a portion of fish, beside a small teal dumbbell; varied protein foods. Text ONLY \"TrainUp\" and \"Protein for active people\". No other text, brands, watermark, UI screenshot or border. Clear readable type at thumbnail size. Do not give medical advice or add numerical nutrition claims.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-e7eb40d4-fbf7-4a68-8b22-eaccf60e4a68.png"
+		},
+		{
+			"id": "fiber-vegetables-and-fruit",
+			"file": "src/assets/seo/theory/fiber-vegetables-and-fruit.jpg",
+			"label": "Fiber and plants",
+			"scene": "A generous still life of leafy vegetables, berries, an apple, carrots and a bowl of wholegrain oats.",
+			"prompt": "Use case: ads-marketing. Asset type: TrainUp Open Graph share cover. Create ONE landscape 1200:630 composition matching an existing cohesive premium dimensional editorial illustration series. Seamless warm cream #fff8f0 background, matte softly sculpted objects, soft realistic shading, deep teal #0b6b5f and coral #d6410f accents, navy typography. Large bold rounded modern sans-serif exact word \"TrainUp\" on the left, \"Train\" in deep teal and \"Up\" in coral, with exact smaller navy title \"Fiber and plants\" below. Keep headline and all objects entirely in the central 85 percent safe area; title at most 2-3 readable lines, no overlap with objects. Right-side illustration: A generous still life of leafy vegetables, berries, an apple, carrots and a bowl of wholegrain oats. Text ONLY \"TrainUp\" and \"Fiber and plants\". No other text, brands, watermark, UI screenshot or border. Clear readable type at thumbnail size. Do not give medical advice or add numerical nutrition claims.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-f1e6a233-8d84-4988-9a1d-608f004c9dfb.png"
+		},
+		{
+			"id": "dietary-fats",
+			"file": "src/assets/seo/theory/dietary-fats.jpg",
+			"label": "Dietary fats",
+			"scene": "Half an avocado, olive oil in a clear unlabelled bottle, nuts and a small fish on a cream plate.",
+			"prompt": "Use case: ads-marketing. Asset type: TrainUp Open Graph share cover. Create ONE landscape 1200:630 composition matching an existing cohesive premium dimensional editorial illustration series. Seamless warm cream #fff8f0 background, matte softly sculpted objects, soft realistic shading, deep teal #0b6b5f and coral #d6410f accents, navy typography. Large bold rounded modern sans-serif exact word \"TrainUp\" on the left, \"Train\" in deep teal and \"Up\" in coral, with exact smaller navy title \"Dietary fats\" below. Keep headline and all objects entirely in the central 85 percent safe area; title at most 2-3 readable lines, no overlap with objects. Right-side illustration: Half an avocado, olive oil in a clear unlabelled bottle, nuts and a small fish on a cream plate. Text ONLY \"TrainUp\" and \"Dietary fats\". No other text, brands, watermark, UI screenshot or border. Clear readable type at thumbnail size. Do not give medical advice or add numerical nutrition claims.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-f794ed10-e311-41b6-b0ab-0d49e379e705.png"
+		},
+		{
+			"id": "spreading-protein-across-the-day",
+			"file": "src/assets/seo/theory/spreading-protein-across-the-day.jpg",
+			"label": "Protein across meals",
+			"scene": "Three equally prominent plates showing breakfast eggs, lunch lentils, and dinner tofu beside a minimal clock with no numbers.",
+			"prompt": "Use case: ads-marketing. Asset type: TrainUp Open Graph share cover. Create ONE landscape 1200:630 composition matching an existing cohesive premium dimensional editorial illustration series. Seamless warm cream #fff8f0 background, matte softly sculpted objects, soft realistic shading, deep teal #0b6b5f and coral #d6410f accents, navy typography. Large bold rounded modern sans-serif exact word \"TrainUp\" on the left, \"Train\" in deep teal and \"Up\" in coral, with exact smaller navy title \"Protein across meals\" below. Keep headline and all objects entirely in the central 85 percent safe area; title at most 2-3 readable lines, no overlap with objects. Right-side illustration: Three equally prominent plates showing breakfast eggs, lunch lentils, and dinner tofu beside a minimal clock with no numbers. Text ONLY \"TrainUp\" and \"Protein across meals\". No other text, brands, watermark, UI screenshot or border. Clear readable type at thumbnail size. Do not give medical advice or add numerical nutrition claims.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-88757093-a84b-46d0-ad8d-5d1bd6060323.png"
+		},
+		{
+			"id": "carbohydrates-as-training-fuel",
+			"file": "src/assets/seo/theory/carbohydrates-as-training-fuel.jpg",
+			"label": "Carbs for training",
+			"scene": "A bowl of oats, a banana, rice and wholegrain bread next to a coral running shoe and a small teal energy-bolt shape.",
+			"prompt": "Use case: ads-marketing. Asset type: TrainUp Open Graph share cover. Create ONE landscape 1200:630 composition matching an existing cohesive premium dimensional editorial illustration series. Seamless warm cream #fff8f0 background, matte softly sculpted objects, soft realistic shading, deep teal #0b6b5f and coral #d6410f accents, navy typography. Large bold rounded modern sans-serif exact word \"TrainUp\" on the left, \"Train\" in deep teal and \"Up\" in coral, with exact smaller navy title \"Carbs for training\" below. Keep headline and all objects entirely in the central 85 percent safe area; title at most 2-3 readable lines, no overlap with objects. Right-side illustration: A bowl of oats, a banana, rice and wholegrain bread next to a coral running shoe and a small teal energy-bolt shape. Text ONLY \"TrainUp\" and \"Carbs for training\". No other text, brands, watermark, UI screenshot or border. Clear readable type at thumbnail size. Do not give medical advice or add numerical nutrition claims.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-ae18641c-7b20-448e-9149-e2dafbd8ceba.png"
+		},
+		{
+			"id": "eating-before-training",
+			"file": "src/assets/seo/theory/eating-before-training.jpg",
+			"label": "Before training",
+			"scene": "A banana and a bowl of yogurt with oats beside a rolled teal mat and simple clock without numbers.",
+			"prompt": "Use case: ads-marketing. Asset type: TrainUp Open Graph share cover. Create ONE landscape 1200:630 composition matching an existing cohesive premium dimensional editorial illustration series. Seamless warm cream #fff8f0 background, matte softly sculpted objects, soft realistic shading, deep teal #0b6b5f and coral #d6410f accents, navy typography. Large bold rounded modern sans-serif exact word \"TrainUp\" on the left, \"Train\" in deep teal and \"Up\" in coral, with exact smaller navy title \"Before training\" below. Keep headline and all objects entirely in the central 85 percent safe area; title at most 2-3 readable lines, no overlap with objects. Right-side illustration: A banana and a bowl of yogurt with oats beside a rolled teal mat and simple clock without numbers. Text ONLY \"TrainUp\" and \"Before training\". No other text, brands, watermark, UI screenshot or border. Clear readable type at thumbnail size. Do not give medical advice or add numerical nutrition claims.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-bc584189-66c6-4be9-88f2-e9b2cff6089f.png"
+		},
+		{
+			"id": "key-micronutrients-for-active-people",
+			"file": "src/assets/seo/theory/key-micronutrients-for-active-people.jpg",
+			"label": "Key micronutrients",
+			"scene": "Leafy greens, beans, yogurt, a small fish and a subtle sun motif; no pills, medical claims or nutrient numbers.",
+			"prompt": "Use case: ads-marketing. Asset type: TrainUp Open Graph share cover. Create ONE landscape 1200:630 composition matching an existing cohesive premium dimensional editorial illustration series. Seamless warm cream #fff8f0 background, matte softly sculpted objects, soft realistic shading, deep teal #0b6b5f and coral #d6410f accents, navy typography. Large bold rounded modern sans-serif exact word \"TrainUp\" on the left, \"Train\" in deep teal and \"Up\" in coral, with exact smaller navy title \"Key micronutrients\" below. Keep headline and all objects entirely in the central 85 percent safe area; title at most 2-3 readable lines, no overlap with objects. Right-side illustration: Leafy greens, beans, yogurt, a small fish and a subtle sun motif; no pills, medical claims or nutrient numbers. Text ONLY \"TrainUp\" and \"Key micronutrients\". No other text, brands, watermark, UI screenshot or border. Clear readable type at thumbnail size. Do not give medical advice or add numerical nutrition claims.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-1aabb7be-84eb-47de-9a2c-ec05fc2b67f5.png"
+		},
+		{
+			"id": "eating-for-fat-loss-while-you-train",
+			"file": "src/assets/seo/theory/eating-for-fat-loss-while-you-train.jpg",
+			"label": "Eating for fat loss",
+			"scene": "A balanced meal of vegetables, beans and fish on a cream plate with a modest teal dumbbell. Positive nourishment; no body transformation imagery, no measuring tape.",
+			"prompt": "Use case: ads-marketing. Asset type: TrainUp Open Graph share cover. Create ONE landscape 1200:630 composition matching an existing cohesive premium dimensional editorial illustration series. Seamless warm cream #fff8f0 background, matte softly sculpted objects, soft realistic shading, deep teal #0b6b5f and coral #d6410f accents, navy typography. Large bold rounded modern sans-serif exact word \"TrainUp\" on the left, \"Train\" in deep teal and \"Up\" in coral, with exact smaller navy title \"Eating for fat loss\" below. Keep headline and all objects entirely in the central 85 percent safe area; title at most 2-3 readable lines, no overlap with objects. Right-side illustration: A balanced meal of vegetables, beans and fish on a cream plate with a modest teal dumbbell. Positive nourishment; no body transformation imagery, no measuring tape. Text ONLY \"TrainUp\" and \"Eating for fat loss\". No other text, brands, watermark, UI screenshot or border. Clear readable type at thumbnail size. Do not give medical advice or add numerical nutrition claims.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-adb99b4d-4e55-42f7-807b-b4e6091d9b46.png"
+		},
+		{
+			"id": "estimating-portions-without-a-scale",
+			"file": "src/assets/seo/theory/estimating-portions-without-a-scale.jpg",
+			"label": "Estimating portions",
+			"scene": "A clearly drawn adult open hand beside a cream plate with a portion of beans, rice and vegetables; natural five-finger hand, no quantitative claims.",
+			"prompt": "Use case: ads-marketing. Asset type: TrainUp Open Graph share cover. Create ONE landscape 1200:630 composition matching an existing cohesive premium dimensional editorial illustration series. Seamless warm cream #fff8f0 background, matte softly sculpted objects, soft realistic shading, deep teal #0b6b5f and coral #d6410f accents, navy typography. Large bold rounded modern sans-serif exact word \"TrainUp\" on the left, \"Train\" in deep teal and \"Up\" in coral, with exact smaller navy title \"Estimating portions\" below. Keep headline and all objects entirely in the central 85 percent safe area; title at most 2-3 readable lines, no overlap with objects. Right-side illustration: A clearly drawn adult open hand beside a cream plate with a portion of beans, rice and vegetables; natural five-finger hand, no quantitative claims. Text ONLY \"TrainUp\" and \"Estimating portions\". No other text, brands, watermark, UI screenshot or border. Clear readable type at thumbnail size. Do not give medical advice or add numerical nutrition claims.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-1a516d19-1dce-464b-842e-26bb911f8444.png"
+		},
+		{
+			"id": "sports-drinks-and-electrolytes",
+			"file": "src/assets/seo/theory/sports-drinks-and-electrolytes.jpg",
+			"label": "Sports hydration",
+			"scene": "A clear teal sports bottle filled with pale water, a coral towel, small simplified salt crystals and a sun symbol; no fake electrolyte numbers.",
+			"prompt": "Use case: ads-marketing. Asset type: TrainUp Open Graph share cover. Create ONE landscape 1200:630 composition matching an existing cohesive premium dimensional editorial illustration series. Seamless warm cream #fff8f0 background, matte softly sculpted objects, soft realistic shading, deep teal #0b6b5f and coral #d6410f accents, navy typography. Large bold rounded modern sans-serif exact word \"TrainUp\" on the left, \"Train\" in deep teal and \"Up\" in coral, with exact smaller navy title \"Sports hydration\" below. Keep headline and all objects entirely in the central 85 percent safe area; title at most 2-3 readable lines, no overlap with objects. Right-side illustration: A clear teal sports bottle filled with pale water, a coral towel, small simplified salt crystals and a sun symbol; no fake electrolyte numbers. Text ONLY \"TrainUp\" and \"Sports hydration\". No other text, brands, watermark, UI screenshot or border. Clear readable type at thumbnail size. Do not give medical advice or add numerical nutrition claims.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-d91ba8ae-78c2-43ef-86bf-4a04c54d3838.png"
+		},
+		{
+			"id": "creatine",
+			"file": "src/assets/seo/theory/creatine.jpg",
+			"label": "Creatine",
+			"scene": "A small unbranded cream supplement jar, a plain scoop of white powder and a teal dumbbell; no dosage or promotional claims.",
+			"prompt": "Use case: ads-marketing. Asset type: TrainUp Open Graph share cover. Create ONE landscape 1200:630 composition matching an existing cohesive premium dimensional editorial illustration series. Seamless warm cream #fff8f0 background, matte softly sculpted objects, soft realistic shading, deep teal #0b6b5f and coral #d6410f accents, navy typography. Large bold rounded modern sans-serif exact word \"TrainUp\" on the left, \"Train\" in deep teal and \"Up\" in coral, with exact smaller navy title \"Creatine\" below. Keep headline and all objects entirely in the central 85 percent safe area; title at most 2-3 readable lines, no overlap with objects. Right-side illustration: A small unbranded cream supplement jar, a plain scoop of white powder and a teal dumbbell; no dosage or promotional claims. Text ONLY \"TrainUp\" and \"Creatine\". No other text, brands, watermark, UI screenshot or border. Clear readable type at thumbnail size. Do not give medical advice or add numerical nutrition claims.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-f4b1f26a-2402-4796-84ff-56d3f47dc0af.png"
+		},
+		{
+			"id": "plant-based-eating-for-active-people",
+			"file": "src/assets/seo/theory/plant-based-eating-for-active-people.jpg",
+			"label": "Plant-based training",
+			"scene": "An inviting cream bowl of lentils, tofu, rice, leafy greens and colorful vegetables beside a teal dumbbell.",
+			"prompt": "Use case: ads-marketing. Asset type: TrainUp Open Graph share cover. Create ONE landscape 1200:630 composition matching an existing cohesive premium dimensional editorial illustration series. Seamless warm cream #fff8f0 background, matte softly sculpted objects, soft realistic shading, deep teal #0b6b5f and coral #d6410f accents, navy typography. Large bold rounded modern sans-serif exact word \"TrainUp\" on the left, \"Train\" in deep teal and \"Up\" in coral, with exact smaller navy title \"Plant-based training\" below. Keep headline and all objects entirely in the central 85 percent safe area; title at most 2-3 readable lines, no overlap with objects. Right-side illustration: An inviting cream bowl of lentils, tofu, rice, leafy greens and colorful vegetables beside a teal dumbbell. Text ONLY \"TrainUp\" and \"Plant-based training\". No other text, brands, watermark, UI screenshot or border. Clear readable type at thumbnail size. Do not give medical advice or add numerical nutrition claims.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-1e735fb8-3e0c-44e5-8ffb-de6bc623aec6.png"
+		},
+		{
+			"id": "alcohol-and-training",
+			"file": "src/assets/seo/theory/alcohol-and-training.jpg",
+			"label": "Alcohol and recovery",
+			"scene": "An untouched small wine glass beside a teal water bottle and a calm recovery/rest symbol. Neutral educational scene, no celebration, no fitness promises.",
+			"prompt": "Use case: ads-marketing. Asset type: TrainUp Open Graph share cover. Create ONE landscape 1200:630 composition matching an existing cohesive premium dimensional editorial illustration series. Seamless warm cream #fff8f0 background, matte softly sculpted objects, soft realistic shading, deep teal #0b6b5f and coral #d6410f accents, navy typography. Large bold rounded modern sans-serif exact word \"TrainUp\" on the left, \"Train\" in deep teal and \"Up\" in coral, with exact smaller navy title \"Alcohol and recovery\" below. Keep headline and all objects entirely in the central 85 percent safe area; title at most 2-3 readable lines, no overlap with objects. Right-side illustration: An untouched small wine glass beside a teal water bottle and a calm recovery/rest symbol. Neutral educational scene, no celebration, no fitness promises. Text ONLY \"TrainUp\" and \"Alcohol and recovery\". No other text, brands, watermark, UI screenshot or border. Clear readable type at thumbnail size. Do not give medical advice or add numerical nutrition claims.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-c45c69e4-3438-41f8-ad9c-c5f8a0ee2fd0.png"
+		},
+		{
+			"id": "supplements-what-is-worth-it-and-what-is-not",
+			"file": "src/assets/seo/theory/supplements-what-is-worth-it-and-what-is-not.jpg",
+			"label": "Choosing supplements",
+			"scene": "A balanced food bowl in the foreground with a plain protein shaker and small unbranded supplement jar behind it, and a simple teal checkmark; no marketing claims.",
+			"prompt": "Use case: ads-marketing. Asset type: TrainUp Open Graph share cover. Create ONE landscape 1200:630 composition matching an existing cohesive premium dimensional editorial illustration series. Seamless warm cream #fff8f0 background, matte softly sculpted objects, soft realistic shading, deep teal #0b6b5f and coral #d6410f accents, navy typography. Large bold rounded modern sans-serif exact word \"TrainUp\" on the left, \"Train\" in deep teal and \"Up\" in coral, with exact smaller navy title \"Choosing supplements\" below. Keep headline and all objects entirely in the central 85 percent safe area; title at most 2-3 readable lines, no overlap with objects. Right-side illustration: A balanced food bowl in the foreground with a plain protein shaker and small unbranded supplement jar behind it, and a simple teal checkmark; no marketing claims. Text ONLY \"TrainUp\" and \"Choosing supplements\". No other text, brands, watermark, UI screenshot or border. Clear readable type at thumbnail size. Do not give medical advice or add numerical nutrition claims.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-1349c157-5902-455d-b931-08a6d1e869f9.png"
+		},
+		{
+			"id": "caffeine-and-performance",
+			"file": "src/assets/seo/theory/caffeine-and-performance.jpg",
+			"label": "Caffeine and training",
+			"scene": "A cream coffee cup with a restrained coral steam curl, a teal running shoe and a small plain clock; no numeric doses.",
+			"prompt": "Use case: ads-marketing. Asset type: TrainUp Open Graph share cover. Create ONE landscape 1200:630 composition matching an existing cohesive premium dimensional editorial illustration series. Seamless warm cream #fff8f0 background, matte softly sculpted objects, soft realistic shading, deep teal #0b6b5f and coral #d6410f accents, navy typography. Large bold rounded modern sans-serif exact word \"TrainUp\" on the left, \"Train\" in deep teal and \"Up\" in coral, with exact smaller navy title \"Caffeine and training\" below. Keep headline and all objects entirely in the central 85 percent safe area; title at most 2-3 readable lines, no overlap with objects. Right-side illustration: A cream coffee cup with a restrained coral steam curl, a teal running shoe and a small plain clock; no numeric doses. Text ONLY \"TrainUp\" and \"Caffeine and training\". No other text, brands, watermark, UI screenshot or border. Clear readable type at thumbnail size. Do not give medical advice or add numerical nutrition claims.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-86ee06cc-8819-4940-9c5f-98c4d6a566c8.png"
+		},
+		{
+			"id": "myth-eating-late-at-night-makes-you-gain-fat",
+			"file": "src/assets/seo/theory/myth-eating-late-at-night-makes-you-gain-fat.jpg",
+			"label": "Eating late at night",
+			"scene": "A modest balanced evening meal on a cream plate beside a simple crescent moon and an unnumbered teal clock. No fat/body imagery.",
+			"prompt": "Use case: ads-marketing. Asset type: TrainUp Open Graph share cover. Create ONE landscape 1200:630 composition matching an existing cohesive premium dimensional editorial illustration series. Seamless warm cream #fff8f0 background, matte softly sculpted objects, soft realistic shading, deep teal #0b6b5f and coral #d6410f accents, navy typography. Large bold rounded modern sans-serif exact word \"TrainUp\" on the left, \"Train\" in deep teal and \"Up\" in coral, with exact smaller navy title \"Eating late at night\" below. Keep headline and all objects entirely in the central 85 percent safe area; title at most 2-3 readable lines, no overlap with objects. Right-side illustration: A modest balanced evening meal on a cream plate beside a simple crescent moon and an unnumbered teal clock. No fat/body imagery. Text ONLY \"TrainUp\" and \"Eating late at night\". No other text, brands, watermark, UI screenshot or border. Clear readable type at thumbnail size. Do not give medical advice or add numerical nutrition claims.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-0d65aebc-aca6-4c2d-b5ed-e0134158ee4b.png"
+		},
+		{
+			"id": "popular-diet-patterns",
+			"file": "src/assets/seo/theory/popular-diet-patterns.jpg",
+			"label": "Diet patterns",
+			"scene": "Three equal cream plates showing balanced varied meal arrangements, a small plain calendar, no rankings or one-diet-is-best message.",
+			"prompt": "Use case: ads-marketing. Asset type: TrainUp Open Graph share cover. Create ONE landscape 1200:630 composition matching an existing cohesive premium dimensional editorial illustration series. Seamless warm cream #fff8f0 background, matte softly sculpted objects, soft realistic shading, deep teal #0b6b5f and coral #d6410f accents, navy typography. Large bold rounded modern sans-serif exact word \"TrainUp\" on the left, \"Train\" in deep teal and \"Up\" in coral, with exact smaller navy title \"Diet patterns\" below. Keep headline and all objects entirely in the central 85 percent safe area; title at most 2-3 readable lines, no overlap with objects. Right-side illustration: Three equal cream plates showing balanced varied meal arrangements, a small plain calendar, no rankings or one-diet-is-best message. Text ONLY \"TrainUp\" and \"Diet patterns\". No other text, brands, watermark, UI screenshot or border. Clear readable type at thumbnail size. Do not give medical advice or add numerical nutrition claims.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-d61276f4-6664-4c0d-ab9a-51a0e87f58a4.png"
+		},
+		{
+			"id": "under-eating-and-low-energy-availability",
+			"file": "src/assets/seo/theory/under-eating-and-low-energy-availability.jpg",
+			"label": "Eating enough",
+			"scene": "An almost empty small plate beside a faded coral training shoe and a gentle teal support/shield shape; calm educational image, no bodies, weight numbers or dramatic illness imagery.",
+			"prompt": "Use case: ads-marketing. Asset type: TrainUp Open Graph share cover. Create ONE landscape 1200:630 composition matching an existing cohesive premium dimensional editorial illustration series. Seamless warm cream #fff8f0 background, matte softly sculpted objects, soft realistic shading, deep teal #0b6b5f and coral #d6410f accents, navy typography. Large bold rounded modern sans-serif exact word \"TrainUp\" on the left, \"Train\" in deep teal and \"Up\" in coral, with exact smaller navy title \"Eating enough\" below. Keep headline and all objects entirely in the central 85 percent safe area; title at most 2-3 readable lines, no overlap with objects. Right-side illustration: An almost empty small plate beside a faded coral training shoe and a gentle teal support/shield shape; calm educational image, no bodies, weight numbers or dramatic illness imagery. Text ONLY \"TrainUp\" and \"Eating enough\". No other text, brands, watermark, UI screenshot or border. Clear readable type at thumbnail size. Do not give medical advice or add numerical nutrition claims.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-7fd8bcbd-bf32-4835-bf16-749e71210937.png"
+		},
+		{
+			"id": "nutrition",
+			"file": "src/assets/seo/nutrition-v2.jpg",
+			"label": "Daily nutrition",
+			"scene": "A cream meal bowl with colorful vegetables and beans next to a teal water bottle, coral checklist and small plain daily calendar.",
+			"prompt": "Use case: ads-marketing. Asset type: TrainUp Open Graph share cover. Create ONE landscape 1200:630 composition matching an existing cohesive premium dimensional editorial illustration series. Seamless warm cream #fff8f0 background, matte softly sculpted objects, soft realistic shading, deep teal #0b6b5f and coral #d6410f accents, navy typography. Large bold rounded modern sans-serif exact word \"TrainUp\" on the left, \"Train\" in deep teal and \"Up\" in coral, with exact smaller navy title \"Daily nutrition\" below. Keep headline and all objects entirely in the central 85 percent safe area; title at most 2-3 readable lines, no overlap with objects. Right-side illustration: A cream meal bowl with colorful vegetables and beans next to a teal water bottle, coral checklist and small plain daily calendar. Text ONLY \"TrainUp\" and \"Daily nutrition\". No other text, brands, watermark, UI screenshot or border. Clear readable type at thumbnail size. Do not give medical advice or add numerical nutrition claims.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-6d7c0742-e338-462f-9f95-a4ca5bcb768f.png"
+		},
+		{
+			"id": "store-food",
+			"file": "src/assets/seo/store-food-v2.jpg",
+			"label": "Food and supplements",
+			"scene": "A cream shopping bag containing a plain teal protein shaker and oats package, with nuts, a banana and an unbranded cream supplement jar. No dumbbells or training equipment.",
+			"prompt": "Use case: ads-marketing. Asset type: TrainUp Open Graph share cover. Create ONE landscape 1200:630 composition matching an existing cohesive premium dimensional editorial illustration series. Seamless warm cream #fff8f0 background, matte softly sculpted objects, soft realistic shading, deep teal #0b6b5f and coral #d6410f accents, navy typography. Large bold rounded modern sans-serif exact word \"TrainUp\" on the left, \"Train\" in deep teal and \"Up\" in coral, with exact smaller navy title \"Food and supplements\" below. Keep headline and all objects entirely in the central 85 percent safe area; title at most 2-3 readable lines, no overlap with objects. Right-side illustration: A cream shopping bag containing a plain teal protein shaker and oats package, with nuts, a banana and an unbranded cream supplement jar. No dumbbells or training equipment. Text ONLY \"TrainUp\" and \"Food and supplements\". No other text, brands, watermark, UI screenshot or border. Clear readable type at thumbnail size. Do not give medical advice or add numerical nutrition claims.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-89fa7dfb-ad85-4d14-a778-303e9c108c6c.png"
+		},
+		{
+			"id": "nutrition-plans",
+			"file": "src/assets/seo/nutrition-plans-v2.jpg",
+			"label": "Nutrition plans",
+			"scene": "Two cream weekly meal-plan cards with abstract teal rows and checkmarks, a vegetable bowl and a coral spoon. No people, invented dietitian credentials or labels.",
+			"prompt": "Use case: ads-marketing. Asset type: TrainUp Open Graph share cover. Create ONE landscape 1200:630 composition matching an existing cohesive premium dimensional editorial illustration series. Seamless warm cream #fff8f0 background, matte softly sculpted objects, soft realistic shading, deep teal #0b6b5f and coral #d6410f accents, navy typography. Large bold rounded modern sans-serif exact word \"TrainUp\" on the left, \"Train\" in deep teal and \"Up\" in coral, with exact smaller navy title \"Nutrition plans\" below. Keep headline and all objects entirely in the central 85 percent safe area; title at most 2-3 readable lines, no overlap with objects. Right-side illustration: Two cream weekly meal-plan cards with abstract teal rows and checkmarks, a vegetable bowl and a coral spoon. No people, invented dietitian credentials or labels. Text ONLY \"TrainUp\" and \"Nutrition plans\". No other text, brands, watermark, UI screenshot or border. Clear readable type at thumbnail size. Do not give medical advice or add numerical nutrition claims.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-21147789-b115-4f82-952d-d6bfb85d156d.png"
+		},
+		{
+			"id": "nutrition-plan",
+			"file": "src/assets/seo/nutrition-plan-v2.jpg",
+			"label": "Your meal plan",
+			"scene": "One large cream weekly menu planner with seven simple coral/teal meal blocks, a complete balanced plate and a teal fork.",
+			"prompt": "Use case: ads-marketing. Asset type: TrainUp Open Graph share cover. Create ONE landscape 1200:630 composition matching an existing cohesive premium dimensional editorial illustration series. Seamless warm cream #fff8f0 background, matte softly sculpted objects, soft realistic shading, deep teal #0b6b5f and coral #d6410f accents, navy typography. Large bold rounded modern sans-serif exact word \"TrainUp\" on the left, \"Train\" in deep teal and \"Up\" in coral, with exact smaller navy title \"Your meal plan\" below. Keep headline and all objects entirely in the central 85 percent safe area; title at most 2-3 readable lines, no overlap with objects. Right-side illustration: One large cream weekly menu planner with seven simple coral/teal meal blocks, a complete balanced plate and a teal fork. Text ONLY \"TrainUp\" and \"Your meal plan\". No other text, brands, watermark, UI screenshot or border. Clear readable type at thumbnail size. Do not give medical advice or add numerical nutrition claims.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-f0cf686d-cbba-43e7-b3a5-72b4c1fc0873.png"
+		},
+		{
+			"id": "eating-to-build-muscle",
+			"file": "src/assets/seo/theory/eating-to-build-muscle.jpg",
+			"label": "Eating to build muscle",
+			"scene": "A generous bowl of rice, chicken or tofu and colorful vegetables beside two small teal dumbbells.",
+			"prompt": "Use case: ads-marketing. Asset type: TrainUp Open Graph share cover. Create ONE landscape 1200:630 composition matching an existing cohesive premium dimensional editorial illustration series. Seamless warm cream #fff8f0 background, matte softly sculpted objects, soft realistic shading, deep teal #0b6b5f and coral #d6410f accents, navy typography. Large bold rounded modern sans-serif exact word \"TrainUp\" on the left, \"Train\" in deep teal and \"Up\" in coral, with exact smaller navy title \"Eating to build muscle\" below. Keep headline and all objects entirely in the central 85 percent safe area; title at most 2-3 readable lines, no overlap with objects. Right-side illustration: A generous bowl of rice, chicken or tofu and colorful vegetables beside two small teal dumbbells. Text ONLY \"TrainUp\" and \"Eating to build muscle\". No other text, brands, watermark, UI screenshot or border. Clear readable type at thumbnail size. Do not give medical advice or add numerical nutrition claims.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-199ce441-45b7-4a3e-bb89-a619c4e768ec.png"
+		},
+		{
+			"id": "reading-nutrition-labels",
+			"file": "src/assets/seo/theory/reading-nutrition-labels.jpg",
+			"label": "Nutrition labels",
+			"scene": "An unbranded food package with a large simplified nutrition label composed ONLY of short teal rules, and a coral magnifying glass; no fake numbers or tiny writing.",
+			"prompt": "Use case: ads-marketing. Asset type: TrainUp Open Graph share cover. Create ONE landscape 1200:630 composition matching an existing cohesive premium dimensional editorial illustration series. Seamless warm cream #fff8f0 background, matte softly sculpted objects, soft realistic shading, deep teal #0b6b5f and coral #d6410f accents, navy typography. Large bold rounded modern sans-serif exact word \"TrainUp\" on the left, \"Train\" in deep teal and \"Up\" in coral, with exact smaller navy title \"Nutrition labels\" below. Keep headline and all objects entirely in the central 85 percent safe area; title at most 2-3 readable lines, no overlap with objects. Right-side illustration: An unbranded food package with a large simplified nutrition label composed ONLY of short teal rules, and a coral magnifying glass; no fake numbers or tiny writing. Text ONLY \"TrainUp\" and \"Nutrition labels\". No other text, brands, watermark, UI screenshot or border. Clear readable type at thumbnail size. Do not give medical advice or add numerical nutrition claims.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-4bbd9343-4f1c-4658-919f-f02ca802574b.png"
+		},
+		{
+			"id": "eating-after-training",
+			"file": "src/assets/seo/theory/eating-after-training.jpg",
+			"label": "After training",
+			"scene": "A complete cream bowl of rice, vegetables and tofu next to a coral workout towel and a teal water bottle.",
+			"prompt": "Use case: ads-marketing. Asset type: TrainUp Open Graph share cover. Create ONE landscape 1200:630 composition matching an existing cohesive premium dimensional editorial illustration series. Seamless warm cream #fff8f0 background, matte softly sculpted objects, soft realistic shading, deep teal #0b6b5f and coral #d6410f accents, navy typography. Large bold rounded modern sans-serif exact word \"TrainUp\" on the left, \"Train\" in deep teal and \"Up\" in coral, with exact smaller navy title \"After training\" below. Keep headline and all objects entirely in the central 85 percent safe area; title at most 2-3 readable lines, no overlap with objects. Right-side illustration: A complete cream bowl of rice, vegetables and tofu next to a coral workout towel and a teal water bottle. Text ONLY \"TrainUp\" and \"After training\". No other text, brands, watermark, UI screenshot or border. Clear readable type at thumbnail size. Do not give medical advice or add numerical nutrition claims.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-d70889b0-ddf2-4ab7-9e95-9cef27b1c393.png"
+		},
+		{
+			"id": "planning-and-preparing-meals-for-the-week",
+			"file": "src/assets/seo/theory/planning-and-preparing-meals-for-the-week.jpg",
+			"label": "Weekly meal prep",
+			"scene": "Three cream meal-preparation containers with grains, vegetables and beans, next to a simple weekly calendar using only checkmarks.",
+			"prompt": "Use case: ads-marketing. Asset type: TrainUp Open Graph share cover. Create ONE landscape 1200:630 composition matching an existing cohesive premium dimensional editorial illustration series. Seamless warm cream #fff8f0 background, matte softly sculpted objects, soft realistic shading, deep teal #0b6b5f and coral #d6410f accents, navy typography. Large bold rounded modern sans-serif exact word \"TrainUp\" on the left, \"Train\" in deep teal and \"Up\" in coral, with exact smaller navy title \"Weekly meal prep\" below. Keep headline and all objects entirely in the central 85 percent safe area; title at most 2-3 readable lines, no overlap with objects. Right-side illustration: Three cream meal-preparation containers with grains, vegetables and beans, next to a simple weekly calendar using only checkmarks. Text ONLY \"TrainUp\" and \"Weekly meal prep\". No other text, brands, watermark, UI screenshot or border. Clear readable type at thumbnail size. Do not give medical advice or add numerical nutrition claims.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-55425b0c-c445-498f-a623-556872d1d10d.png"
+		}
+	]
+}

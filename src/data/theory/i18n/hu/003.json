@@ -1,37 +1,37 @@
 {
 	"sections": [
 		{
-			"title": "Allgemeine Fitness",
-			"text": "Das Ziel sind breite Leistungsfähigkeit und Gesundheit: Krafttraining für die wichtigen Bewegungsmuster, regelmäßige aerobe Aktivität und etwas Beweglichkeits- und Gleichgewichtsarbeit. Einheiten können moderate Wiederholungsbereiche und die Ausrüstung nutzen, die du hast. Fortschritt kann mehr wöchentliche Aktivität, mehr Energie im Alltag oder bessere Leistung bei Liegestützen und beim Gehen bedeuten."
+			"title": "Általános fittség",
+			"text": "A cél a széles körű képesség és az egészség: erősítő edzés a fő mozgásminták köré, rendszeres aerob mozgás, valamint némi mozgékonysági és egyensúlyi munka. Az edzések mérsékelt ismétlésszámot és bármilyen eszközt használhatnak, ami nálad van. Haladás jelenthet több heti mozgást, több energiát napközben vagy jobb fekvőtámasz- és gyaloglóteljesítményt."
 		},
 		{
-			"title": "Kraft",
-			"text": "Die Priorität ist, in den gewählten Bewegungen mehr Kraft zu erzeugen. Ein Kraftprogramm stellt meist die Hauptübungen an den Anfang der Einheit, steigert den Widerstand mit der Zeit und nutzt längere Pausen, damit Technik und Leistung stark bleiben. Höhere Lasten helfen am meisten für die Maximalkraft, aber Anfänger können stärker werden, ohne je ihr Maximum zu testen."
+			"title": "Erő",
+			"text": "A prioritás, hogy több erőt fejts ki a választott mozdulatokban. Az erőprogram általában az edzés elejére teszi a fő gyakorlatokat, idővel növeli az ellenállást, és hosszabb pihenőket használ, hogy a technikád és a teljesítményed erős maradjon. A nagyobb terhelés a maximális erőnek használ a legtöbbet, de a kezdők úgy is erősebbek lehetnek, hogy sosem tesztelik a maximumukat."
 		},
 		{
-			"title": "Kondition",
-			"text": "Die Priorität ist, Anstrengung durchzuhalten, sich zwischen Belastungsspitzen zu erholen oder die Herz-Kreislauf-Leistung zu verbessern. Gleichmäßiges Gehen, Radfahren, Joggen und Intervalle sind dafür alle geeignete Mittel. Wie viel leichte und harte Arbeit du machst, hängt von deinem Fitnesslevel, deinen Vorlieben, deiner Belastungsverträglichkeit und deiner Ausrüstung ab. Nicht jedes Konditionstraining sollte sich wie ein Rennen anfühlen."
+			"title": "Állóképesség",
+			"text": "A prioritás, hogy fenn tudd tartani az erőfeszítést, felépülj a nagy terhelések között, vagy javítsd a keringési kapacitást. Az egyenletes gyaloglás, a kerékpározás, a kocogás és az intervallumok mind eszközei ennek. Hogy mennyi könnyű és nehéz munkát végzel, az a fittségi szinteden, a preferenciádon, az ütésállóságodon és az eszközeiden múlik. Nem minden állóképességi edzésnek kell versenynek tűnnie."
 		},
 		{
-			"title": "Beispiel",
-			"text": "Angenommen, du hast drei 40-Minuten-Einheiten pro Woche. Für eine Basis in allgemeiner Fitness könntest du zwei für Ganzkörper-Krafttraining und eine für Cardio nutzen. Ein Kraftblock könnte diese beiden Krafteinheiten beibehalten, eine dritte Hebeeinheit hinzufügen und etwas kurze aerobe Aktivität behalten. Ein Konditionsblock könnte sich mehr zur aeroben Arbeit verschieben und dabei, wenn möglich, mindestens zwei Krafteinheiten pro Woche beibehalten."
+			"title": "Példa",
+			"text": "Tegyük fel, hogy heti három 40 perces edzésed van. Általános fittségi alaphoz kettőt használhatsz egész testes erősítésre, egyet kardióra. Egy erősítő szakasz megtarthatja ezt a két erősítő edzést, hozzáadhat egy harmadik súlyzós edzést, és megtarthat némi rövid aerob mozgást. Egy állóképességi szakasz az aerob munka felé tolódhat, ha tudod, heti legalább két erőedzést megtartva."
 		},
 		{
-			"title": "Überschneidung der Ziele",
-			"text": "Krafttraining kann die Kraftausdauer verbessern, und aerobes Training kann Erholung und Gesundheit unterstützen. Die Ziele unterscheiden sich im Schwerpunkt und überschneiden sich stark. Wähle vier bis acht Wochen lang ein Hauptziel und sieh dir dann deine Ergebnisse an, bevor du die Prioritäten änderst. Nach jedem Training zu wechseln macht Fortschritt schwer beurteilbar."
+			"title": "A célok közötti átfedés",
+			"text": "Az erősítő edzés javíthatja az izomállóképességet, az aerob edzés pedig segítheti a regenerációt és az egészséget. A célok a hangsúlyban különböznek, és nagyon átfedik egymást. Válassz egy elsődleges célt négy-nyolc hétre, aztán nézd meg az eredményeidet, mielőtt prioritást váltasz. Ha minden edzés után váltasz, nehéz megítélni a haladást."
 		},
 		{
-			"title": "TrainUp nutzen",
-			"text": "Du legst dein Ziel (allgemeine Fitness, Kraft oder Kondition) im Profil fest. Welches Ziel auch immer: Deine Ausrüstung, dein Platz und deine Einschränkungen entscheiden, welche Übungen in deinen Plan aufgenommen werden können."
+			"title": "A TrainUp használata",
+			"text": "A célodat (általános fittség, erő vagy állóképesség) a Profilban állítod be. Bármi is a cél, a felszerelésed, a helyed és a korlátaid döntik el, mely gyakorlatok kerülhetnek a tervedbe."
 		}
 	],
 	"sources": [
 		{
-			"label": "ACSM-Positionspapier 2026",
+			"label": "2026-os ACSM állásfoglalás",
 			"url": "https://pubmed.ncbi.nlm.nih.gov/41843416/"
 		},
 		{
-			"label": "WHO-Empfehlungen zur körperlichen Aktivität",
+			"label": "WHO-ajánlások a fizikai aktivitásról",
 			"url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity"
 		}
 	]

@@ -1,33 +1,33 @@
 {
 	"sections": [
 		{
-			"title": "Erwachsene von 18–64 Jahren",
-			"text": "Die Empfehlung der Weltgesundheitsorganisation lautet 150–300 Minuten aerobe Aktivität mit moderater Intensität pro Woche, oder 75–150 Minuten intensive Aktivität, oder eine gleichwertige Mischung aus beidem. Außerdem empfiehlt sie muskelkräftigende Aktivität für alle großen Muskelgruppen an mindestens zwei Tagen pro Woche. Mehr Aktivität kann zusätzliche Vorteile bringen, aber die richtige Menge hängt von deiner Gesundheit und Leistungsfähigkeit ab."
+			"title": "18–64 éves felnőttek",
+			"text": "Az Egészségügyi Világszervezet (WHO) irányelvei heti 150–300 perc mérsékelt intenzitású aerob mozgást, vagy 75–150 perc erőteljes mozgást, vagy a kettő egyenértékű keverékét javasolják. Emellett azt is ajánlják, hogy az összes nagy izomcsoportot érintő izomerősítő tevékenységet végezz legalább heti két napon. A több mozgás további előnyöket hozhat, de a megfelelő mennyiség az egészségedtől és a teherbírásodtól függ."
 		},
 		{
-			"title": "Was Intensität bedeutet",
-			"text": "Moderate Aktivität steigert deine Atmung und Herzfrequenz, aber du kannst dich noch unterhalten. Intensive Aktivität macht es schwer, in vollständigen Sätzen zu sprechen. Zügiges Gehen oder leichtes Radfahren zählen als moderat, Laufen oder hartes Radfahren als intensiv. Du kannst die Minuten in Einheiten, die zu deinem Zeitplan passen, über die Woche verteilen, ein langes Training ist also nicht nötig."
+			"title": "Mit jelent az intenzitás",
+			"text": "A mérsékelt mozgás felgyorsítja a légzésedet és a pulzusodat, de még tudsz beszélgetni. Az erőteljes mozgásnál nehéz teljes mondatokban beszélni. A gyors séta vagy a könnyű kerékpározás mérsékeltnek számít, a futás vagy a kemény kerékpározás erőteljesnek. A perceket szétoszthatod a héten a beosztásodhoz illő edzésekben, így nem kell egyetlen hosszú edzés."
 		},
 		{
-			"title": "Ältere Erwachsene und junge Menschen",
-			"text": "Ältere Erwachsene folgen denselben Zielen für Ausdauer und Kraft. Ihnen wird außerdem geraten, wo möglich an mindestens drei Tagen pro Woche Aktivität mit mehreren Komponenten zu machen, die Gleichgewicht und Kraft betont. Für das Alter von 5–17 Jahren empfiehlt die WHO im Wochendurchschnitt mindestens 60 Minuten moderate bis intensive Aktivität pro Tag, mit intensiver Aktivität sowie muskel- und knochenstärkender Aktivität an mindestens drei Tagen pro Woche."
+			"title": "Idősebb felnőttek és fiatalok",
+			"text": "Az idősebb felnőttek ugyanazokat az aerob és erőcélokat követik. Arra is bátorítják őket, hogy ahol lehet, legalább heti három napon végezzenek többkomponensű mozgást, amely az egyensúlyt és az erőt hangsúlyozza. Az 5–17 évesek számára a WHO a héten átlagosan napi legalább 60 perc mérsékelt vagy erőteljes mozgást javasol, az erőteljes, valamint az izom- és csonterősítő mozgással legalább heti három napon."
 		},
 		{
-			"title": "Klein anzufangen zählt auch",
-			"text": "Jede Steigerung gegenüber Inaktivität hilft. Zehnminütige Spaziergänge, Treppensteigen und kurze Einheiten zu Hause führen alle in Richtung der empfohlenen Gesamtwerte. Weniger zu sitzen hilft, auch wenn du schon trainierst, und leichte Aktivität kann einen Teil dieser Sitzzeit ersetzen."
+			"title": "A kis kezdet is számít",
+			"text": "Az inaktivitáshoz képest bármilyen növekedés segít. A tízperces séták, a lépcsőzés és a rövid otthoni edzések mind az ajánlott összegek felé építenek. A kevesebb ülés akkor is segít, ha már edzel, és a könnyű mozgás helyettesítheti az ülésidő egy részét."
 		},
 		{
-			"title": "Beispiel",
-			"text": "Ein Anfänger könnte zwei Ganzkörpertrainings und drei 30-Minuten-Spaziergänge einplanen und die Spaziergänge dann langsam in Richtung des aeroben Ziels verlängern. Verfolge die Gehminuten getrennt von den Kraftsätzen. Die Empfehlungen sind Ziele für ganze Bevölkerungen, du musst also nicht sofort auf die volle Menge springen."
+			"title": "Példa",
+			"text": "Egy kezdő beütemezhet két egész testes edzést és három 30 perces sétát, aztán lassan növelheti a sétákat az aerob cél felé. A gyaloglás perceit külön kövesd az erősorozatoktól. Az irányelvek egész népességekre szóló célok, ezért nem kell rögtön a teljes mennyiséghez ugrani."
 		}
 	],
 	"sources": [
 		{
-			"label": "WHO-Leitlinien 2020",
+			"label": "A WHO 2020-as irányelvei",
 			"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9219310/"
 		},
 		{
-			"label": "CDC: Hinweise zur Aktivität",
+			"label": "CDC: aktivitási ajánlások",
 			"url": "https://www.cdc.gov/healthy-weight-growth/physical-activity/getting-started.html"
 		}
 	]

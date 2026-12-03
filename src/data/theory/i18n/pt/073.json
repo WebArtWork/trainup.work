@@ -18,7 +18,7 @@
 		},
 		{
 			"title": "Usar o TrainUp",
-			"text": "O temporizador de descanso e o temporizador de manutenção mantêm os seus intervalos a horas e, depois do treino, avalia o esforço da sessão de 1 a 10. Mais difícil não é automaticamente melhor. Quando gera de novo o plano, este fica mais fácil se 2 dos seus últimos 3 treinos tiverem sido muito difíceis (RPE 9 ou mais) ou concluídos em menos de 60%, e só fica um passo mais difícil se os últimos 4 tiverem sido fáceis e completos. Se precisar de menos impacto, a bicicleta ou a marcha rápida também funcionam como intervalos."
+			"text": "O temporizador de descanso e o temporizador de manutenção mantêm os seus intervalos a horas e, depois do treino, avalia o esforço da sessão de 1 a 10. Quando gera de novo o plano, este fica mais fácil se 2 dos seus últimos 3 treinos tiverem sido muito difíceis (RPE 9 ou mais) ou concluídos em menos de 60%, e só fica um passo mais difícil se os últimos 4 tiverem sido fáceis e completos. Se precisar de menos impacto, a bicicleta ou a marcha rápida também funcionam como intervalos."
 		}
 	],
 	"sources": [

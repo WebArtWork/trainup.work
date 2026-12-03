@@ -40,7 +40,7 @@
 	"theories": {
 		"1": {
 			"title": "Hogyan változtatja meg az edzés a testet",
-			"short": "Az edzés kontrollált kihívás, amely arra készteti az idegrendszeredet, az izmaidat, a szívedet és más szöveteidet, hogy jobbak legyenek azokban a feladatokban, amelyeket ismételgetsz. A fejlődés abból jön, ha a kihívást elegendő regenerációval párosítod, és fokozatosan emeled az igénybevételt, nem abból, hogy minden edzés kimerítő."
+			"short": "Az edzés kontrollált kihívás, amely arra készteti az idegrendszeredet, az izmaidat, a szívedet és más szöveteidet, hogy jobbak legyenek azokban a feladatokban, amelyeket ismételgetsz. A fejlődés abból jön, ha a kihívást elegendő regenerációval párosítod, és fokozatosan emeled az igénybevételt."
 		},
 		"2": {
 			"title": "A fizikai erőnlét összetevői",
@@ -460,11 +460,11 @@
 		},
 		"106": {
 			"title": "Edzés 50 év felett",
-			"short": "50 év felett is építhetsz erőt és erőnlétet, és a rendszeres mozgás segít mozgékony és önálló maradni. A tervedet az egészségedre, az edzéstörténetedre, az egyensúlyodra és a regenerációdra alapozd. Az, hogy elmúltál 50, nem jelenti azt, hogy ugyanarra a könnyű rutinra van szükséged, mint a korodbeli többieknek."
+			"short": "50 év felett is építhetsz erőt és erőnlétet, és a rendszeres mozgás segít mozgékony és önálló maradni. A tervedet az egészségedre, az edzéstörténetedre, az egyensúlyodra és a regenerációdra alapozd, mert a kor önmagában keveset mond arról, mire vagy képes."
 		},
 		"107": {
 			"title": "Erőedzés tinédzsereknek",
-			"short": "A felügyelt, a korodra tervezett erőedzés segíthet koordinációt, erőt és magabiztosságot építeni a mozgásodban. A jó technika és a fokozatos haladás az első, egy felnőtt maximumemelő programjának másolása pedig rossz minta."
+			"short": "A felügyelt, a korodra tervezett erőedzés segíthet koordinációt, erőt és magabiztosságot építeni a mozgásodban. A jó technika és a fokozatos haladás az első, ezért ne másold a felnőttek maximumemelő programjait."
 		},
 		"108": {
 			"title": "Mozgás terhesség alatt és szülés után",
@@ -524,11 +524,11 @@
 		},
 		"122": {
 			"title": "Mennyi fehérjére van szükséged aktív emberként",
-			"short": "A legtöbb rendszeresen edző, egészséges embernek testtömeg-kilogrammonként nagyjából 1,4–2,0 gramm fehérje naponta elegendő. Az kb. 1,6 g/kg fölé menve a legtöbb embernél már alig nő az izomtömeg, így a több nem automatikusan jobb."
+			"short": "A legtöbb rendszeresen edző, egészséges embernek testtömeg-kilogrammonként nagyjából 1,4–2,0 gramm fehérje naponta elegendő. Az kb. 1,6 g/kg fölé menve a legtöbb embernél már alig nő az izomtömeg."
 		},
 		"123": {
 			"title": "A fehérje elosztása a nap során",
-			"short": "A napi fehérjemennyiség a legfontosabb. Ha lehet, oszd el három-négy étkezésre, körülbelül 20–40 grammonként, így az izmok rendszeresen kapnak építőanyagot. Ez inkább hasznos szokás, mint szigorú szabály."
+			"short": "A napi fehérjemennyiség a legfontosabb. Ha három-négy étkezésre osztod el, körülbelül 20–40 grammonként, az izmok rendszeresen kapnak építőanyagot, de ez nem kötelező."
 		},
 		"124": {
 			"title": "A szénhidrátok mint edzésüzemanyag",

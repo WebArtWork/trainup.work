@@ -1,33 +1,33 @@
 {
 	"sections": [
 		{
-			"title": "Чому важливий скринінг",
-			"text": "Більшість людей виграють від більшої активності, і м’який рух часто є хорошим початком. Симптоми, нестабільні захворювання чи нещодавні медичні події можуть змінювати, які види активності для вас безпечні. Скринінг підказує, коли лікар чи кваліфікований фахівець із вправ має скерувати ваші наступні кроки."
+			"title": "Pourquoi le dépistage compte",
+			"text": "La plupart des gens gagnent à être plus actifs, et un mouvement doux est souvent un bon point de départ. Des symptômes, des problèmes de santé instables ou des événements médicaux récents peuvent changer les activités qui sont sûres pour vous. Le dépistage vous indique quand un professionnel de santé ou un professionnel de l’exercice qualifié doit guider la suite."
 		},
 		{
-			"title": "PAR-Q+",
-			"text": "Чинний Опитувальник готовності до фізичної активності для всіх (PAR-Q+) використовує структуровані запитання про здоров’я з подальшими шляхами, тож виходить за межі одного загального чек-листа. Подумайте про захворювання серця чи судин, неконтрольований тиск, непритомність чи незрозумілі запаморочення, дискомфорт у грудях, нещодавню операцію, новий чи наростаючий біль і ліки, що змінюють реакцію тіла на вправи. Вагітність і місяці після пологів також потребують індивідуальної поради."
+			"title": "Le PAR-Q+",
+			"text": "Le questionnaire actuel Physical Activity Readiness Questionnaire for Everyone (PAR-Q+) utilise des questions de santé structurées avec des parcours de suivi, il va donc plus loin qu’une simple liste générique. Pensez aux maladies du cœur ou cardiovasculaires, à une tension artérielle non contrôlée, aux évanouissements ou vertiges inexpliqués, à une gêne dans la poitrine, à une opération récente, à une douleur nouvelle ou qui s’aggrave, et aux médicaments qui changent la réponse de votre corps à l’effort. La grossesse et les mois qui suivent l’accouchement demandent aussi des conseils individuels."
 		},
 		{
-			"title": "Що означає відповідь «так»",
-			"text": "Відповідь «так» на запитання скринінгу автоматично не означає «жодних вправ». Вона може означати завершення офіційного подальшого процесу чи отримання поради щодо інтенсивності й обмежень. Якщо ви вже безпечно тренуєтеся, продовження на знайомому рівні є іншим рішенням, ніж початок важких тренувань, яких ви ніколи не робили."
+			"title": "Ce que signifie une réponse oui",
+			"text": "Répondre oui à une question de dépistage ne veut pas automatiquement dire pas d’exercice. Cela peut vouloir dire terminer la procédure de suivi officielle ou demander des conseils sur l’intensité et les restrictions. Si vous vous entraînez déjà en sécurité, continuer à un niveau familier est une autre décision que de commencer un entraînement intense que vous n’avez jamais fait."
 		},
 		{
-			"title": "Приклад",
-			"text": "Людина, яка роками була неактивною та відчуває тиск у грудях під час швидкої ходьби, не повинна пробувати максимальне силове чи інтервальне заняття. Їй слід припинити цю активність і пройти медичне обстеження. Сильні чи тривалі симптоми в грудях потребують невідкладної допомоги. Людина без тривожних симптомів може почати з легкої ходьби та легкої силової практики, а потім поступово нарощувати."
+			"title": "Exemple",
+			"text": "Une personne inactive depuis des années qui ressent une pression dans la poitrine pendant une marche rapide ne devrait pas tenter une séance de force maximale ou d’intervalles. Elle devrait arrêter cette activité et faire évaluer sa situation par un médecin. Des symptômes thoraciques sévères ou persistants nécessitent des soins d’urgence. Une personne sans symptôme inquiétant peut commencer par de la marche tranquille et un travail de force léger, puis progresser peu à peu."
 		},
 		{
-			"title": "Використання TrainUp",
-			"text": "Ви можете записати обмеження за ділянками тіла в Профілі, з нотатками, і план добере лише вправи, що їм відповідають. TrainUp не може підтвердити відсутність медичного стану чи тлумачити ваші симптоми, а згенероване тренування не є медичним дозволом. Якщо скринінг викликає занепокоєння, запитайте лікаря, перш ніж обирати вимогливий план."
+			"title": "Avec TrainUp",
+			"text": "Vous pouvez indiquer vos limites par zone du corps dans Profil, avec des notes, et le programme ne choisit que des exercices qui y correspondent. TrainUp ne peut pas valider un problème médical ni interpréter vos symptômes, et une séance générée n’est pas une autorisation médicale. Si le dépistage soulève des inquiétudes, demandez conseil à votre médecin avant de choisir un programme exigeant."
 		}
 	],
 	"sources": [
 		{
-			"label": "Офіційний скринінг PAR-Q+",
+			"label": "Questionnaire officiel PAR-Q+",
 			"url": "https://eparmedx.com/"
 		},
 		{
-			"label": "CDC: як почати",
+			"label": "CDC : pour bien commencer",
 			"url": "https://www.cdc.gov/healthy-weight-growth/physical-activity/getting-started.html"
 		}
 	]

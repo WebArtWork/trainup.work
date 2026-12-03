@@ -1,37 +1,37 @@
 {
 	"sections": [
 		{
-			"title": "Стартова схема",
-			"text": "Малі діапазони повторень, часто близько одного–п’яти за підхід, зазвичай поєднуються з важчими вагами та довгим відпочинком для практики максимальної сили. Помірні діапазони, приблизно шість–дванадцять, дають змогу легко поєднати суттєву вагу, контроль техніки та загальну роботу. Вищі діапазони, як-от п’ятнадцять чи більше, можуть допомогти локальній м’язовій витривалості та тренуванню з меншою вагою."
+			"title": "Un cadre de départ",
+			"text": "Les plages basses de répétitions, souvent d’environ une à cinq par série, vont généralement avec des charges plus lourdes et beaucoup de repos pour travailler la force maximale. Les plages modérées, d’environ six à douze, permettent facilement de combiner une charge solide, le contrôle de la technique et un travail total suffisant. Les plages plus hautes, comme quinze ou plus, peuvent aider l’endurance musculaire locale et l’entraînement à charge plus faible."
 		},
 		{
-			"title": "Чому діапазони перекриваються",
-			"text": "Дослідження не підтверджують думку, що шість–дванадцять повторень є єдиним способом наростити м’язи або що п’ятнадцять повторень не можуть розвивати силу. Важке навантаження особливо добре покращує максимальну силу на одне повторення, тоді як м’язи можуть рости в широкому діапазоні ваг, коли зусилля й обсяг достатньо високі. Дуже багато повторень можуть обірвати дискомфорт чи втома серця й легень до того, як цільовий м’яз буде достатньо навантажений."
+			"title": "Pourquoi les plages se recoupent",
+			"text": "La recherche ne soutient pas l’idée que six à douze répétitions sont la seule façon de construire du muscle, ni que quinze répétitions ne peuvent pas développer la force. Les charges lourdes marchent particulièrement bien pour améliorer la force maximale sur une répétition, alors que le muscle peut grossir sur une large plage de charges quand l’effort et le volume sont assez élevés. Les très grandes séries peuvent être interrompues par l’inconfort ou par la fatigue du cœur et des poumons avant que le muscle visé soit assez sollicité."
 		},
 		{
-			"title": "Підбір діапазону до вправи",
-			"text": "Важкий складний підйом може бути легше контролювати за менше повторень. Присідання з власною вагою може потребувати більше повторень, щоб стати важким. Планку зазвичай вимірюють тим, як довго ви її тримаєте. Вибір мають спрямовувати задумана якість руху, безпека, наявні ваги та обладнання."
+			"title": "Adapter la plage à l’exercice",
+			"text": "Un mouvement lourd à plusieurs articulations peut être plus facile à contrôler avec moins de répétitions. Un squat au poids du corps peut demander plus de répétitions avant de devenir difficile. Une planche se mesure généralement par la durée du maintien. La qualité de mouvement voulue, la sécurité, les poids dont vous disposez et votre matériel doivent guider le choix."
 		},
 		{
-			"title": "Приклад",
-			"text": "Початківець може робити 2–3 підходи по 8–12 кубкових присідань, тяг і жимів, лишаючи кілька повторень у запасі. Якщо той самий опір стає легким на дванадцять повторень, трохи збільште вагу чи оберіть складніший варіант. Хтось, хто пізніше зосередиться на силі, може робити більше підходів із меншою кількістю повторень у вибраних підйомах."
+			"title": "Exemple",
+			"text": "Un débutant peut faire 2–3 séries de 8–12 squats goblet, rowings et développés, en gardant quelques répétitions en réserve. Si la même résistance devient facile à douze répétitions, augmentez légèrement la charge ou choisissez une variante plus difficile. Quelqu’un qui se concentre plus tard sur la force peut faire plus de séries de moins de répétitions sur des mouvements choisis."
 		},
 		{
-			"title": "Поширена помилка",
-			"text": "Ціль за повтореннями мало значить, якщо ігнорувати, наскільки підхід наближається до важкого зусилля. Десять легких повторень і десять повторень поблизу вашої межі є різними дозами тренування."
+			"title": "Erreur courante",
+			"text": "Une cible de répétitions ne signifie pas grand-chose si vous ignorez à quel point la série approche d’un effort difficile. Dix répétitions sans effort et dix répétitions près de votre limite sont des doses d’entraînement différentes."
 		},
 		{
-			"title": "Використання TrainUp",
-			"text": "План дає кожній вправі ціль за повтореннями чи час утримання, а вагу обираєте ви. Коли ви перегенеровуєте план, він враховує ваші оцінки зусилля та те, яку частину кожного тренування ви завершили. Якщо ваші останні 4 тренування були легкими (RPE 5 чи менше) і повними, наступний план стає на крок важчим."
+			"title": "Avec TrainUp",
+			"text": "Le programme donne à chaque exercice une cible de répétitions ou une durée de maintien, et vous choisissez la charge. Quand vous régénérez le programme, il regarde vos évaluations d’effort et la part de chaque séance que vous avez terminée. Si vos 4 dernières séances étaient faciles (RPE 5 ou moins) et complètes, le programme suivant monte d’un cran."
 		}
 	],
 	"sources": [
 		{
-			"label": "Огляд континууму повторень",
+			"label": "Revue du continuum des répétitions",
 			"url": "https://pubmed.ncbi.nlm.nih.gov/33671664/"
 		},
 		{
-			"label": "Позиційна заява ACSM 2026",
+			"label": "Prise de position 2026 de l’ACSM",
 			"url": "https://pubmed.ncbi.nlm.nih.gov/41843416/"
 		}
 	]

@@ -40,7 +40,7 @@
 	"theories": {
 		"1": {
 			"title": "Jak trénink mění tělo",
-			"short": "Trénink je řízená zátěž, která nutí váš nervový systém, svaly, srdce a další tkáně zlepšovat se v úkolech, které opakujete. Pokrok vzniká spojením této zátěže s dostatečnou regenerací a postupným zvyšováním nároků, ne tím, že z každého tréninku uděláte vyčerpávající zkoušku."
+			"short": "Trénink je řízená zátěž, která nutí váš nervový systém, svaly, srdce a další tkáně zlepšovat se v úkolech, které opakujete. Pokrok vzniká spojením této zátěže s dostatečnou regenerací a postupným zvyšováním nároků."
 		},
 		"2": {
 			"title": "Složky tělesné kondice",
@@ -460,11 +460,11 @@
 		},
 		"106": {
 			"title": "Trénink po padesátce",
-			"short": "I po padesátce můžete budovat sílu a kondici a pravidelné cvičení vám pomáhá zůstat pohyblivými a nezávislými. Plán stavte na svém zdraví, tréninkové historii, rovnováze a regeneraci. Být starší padesáti let neznamená, že potřebujete stejnou lehkou rutinu jako všichni vrstevníci."
+			"short": "I po padesátce můžete budovat sílu a kondici a pravidelné cvičení vám pomáhá zůstat pohyblivými a nezávislými. Plán stavte na svém zdraví, tréninkové historii, rovnováze a regeneraci, protože samotný věk říká o vašich možnostech málo."
 		},
 		"107": {
 			"title": "Silový trénink pro teenagery",
-			"short": "Vedený silový trénink navržený pro váš věk vám může pomoci budovat koordinaci, sílu a jistotu v pohybu. Na prvním místě je dobrá technika a postupný pokrok a kopírování maximálního zvedacího programu dospělého je špatný vzor."
+			"short": "Vedený silový trénink navržený pro váš věk vám může pomoci budovat koordinaci, sílu a jistotu v pohybu. Na prvním místě je dobrá technika a postupný pokrok proto nekopírujte maximální zvedací programy dospělých."
 		},
 		"108": {
 			"title": "Cvičení během těhotenství a po porodu",
@@ -524,11 +524,11 @@
 		},
 		"122": {
 			"title": "Kolik bílkovin potřebují aktivní lidé",
-			"short": "Většina zdravých lidí, kteří pravidelně cvičí, si dobře vede s přibližně 1,4–2,0 gramy bílkovin na kilogram tělesné hmotnosti denně. Nad zhruba 1,6 g/kg přidává většině lidí jen málo svalové hmoty, takže víc není automaticky lepší."
+			"short": "Většina zdravých lidí, kteří pravidelně cvičí, si dobře vede s přibližně 1,4–2,0 gramy bílkovin na kilogram tělesné hmotnosti denně. Nad zhruba 1,6 g/kg přidává většině lidí jen málo svalové hmoty."
 		},
 		"123": {
 			"title": "Rozložení bílkovin během dne",
-			"short": "Nejdůležitější je celkové množství bílkovin za den. Pokud můžete, rozdělte je do tří nebo čtyř jídel po přibližně 20–40 gramech a dáte svalům pravidelný stavební materiál. Jde o rozumný zvyk, ne o přísné pravidlo."
+			"short": "Nejdůležitější je celkové množství bílkovin za den. Rozdělení do tří nebo čtyř jídel po přibližně 20–40 gramech dává svalům pravidelný stavební materiál, ale je to volitelné."
 		},
 		"124": {
 			"title": "Sacharidy jako palivo pro trénink",

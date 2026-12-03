@@ -40,7 +40,7 @@
 	"theories": {
 		"1": {
 			"title": "Hur träning förändrar kroppen",
-			"short": "Träning är en kontrollerad utmaning som får ditt nervsystem, dina muskler, ditt hjärta och andra vävnader att bli bättre på det du upprepar. Framsteg kommer av att kombinera utmaningen med tillräcklig återhämtning och höja kraven gradvis, inte av att göra varje pass utmattande."
+			"short": "Träning är en kontrollerad utmaning som får ditt nervsystem, dina muskler, ditt hjärta och andra vävnader att bli bättre på det du upprepar. Framsteg kommer av att kombinera utmaningen med tillräcklig återhämtning och höja kraven gradvis."
 		},
 		"2": {
 			"title": "Den fysiska konditionens komponenter",
@@ -460,11 +460,11 @@
 		},
 		"106": {
 			"title": "Träning efter 50",
-			"short": "Du kan fortfarande bygga styrka och kondition efter 50, och regelbunden träning hjälper dig att förbli rörlig och oberoende. Basera din plan på din hälsa, träningshistorik, balans och återhämtning. Att vara över 50 betyder inte att du behöver samma lätta rutin som alla andra i din ålder."
+			"short": "Du kan fortfarande bygga styrka och kondition efter 50, och regelbunden träning hjälper dig att förbli rörlig och oberoende. Basera din plan på din hälsa, träningshistorik, balans och återhämtning, för ålder ensam säger lite om vad du klarar."
 		},
 		"107": {
 			"title": "Styrketräning för tonåringar",
-			"short": "Handledd styrketräning anpassad för din ålder kan hjälpa dig att bygga koordination, styrka och tillit till hur du rör dig. God teknik och gradvisa framsteg kommer först, och att kopiera en vuxens maxlyftsprogram är fel förebild."
+			"short": "Handledd styrketräning anpassad för din ålder kan hjälpa dig att bygga koordination, styrka och tillit till hur du rör dig. God teknik och gradvisa framsteg kommer först, så kopiera inte vuxnas maxlyftsprogram."
 		},
 		"108": {
 			"title": "Träning under graviditet och efter förlossning",
@@ -524,11 +524,11 @@
 		},
 		"122": {
 			"title": "Hur mycket protein aktiva behöver",
-			"short": "De flesta friska personer som tränar regelbundet klarar sig bra på ungefär 1,4–2,0 gram protein per kilo kroppsvikt och dag. Om man går över cirka 1,6 g/kg ger det för de flesta litet extra muskelmassa, så mer är inte automatiskt bättre."
+			"short": "De flesta friska personer som tränar regelbundet klarar sig bra på ungefär 1,4–2,0 gram protein per kilo kroppsvikt och dag. Om man går över cirka 1,6 g/kg ger det för de flesta litet extra muskelmassa."
 		},
 		"123": {
 			"title": "Att fördela protein över dagen",
-			"short": "Ditt totala proteinintag under dagen är viktigast. Om du kan, dela upp det på tre eller fyra måltider med cirka 20–40 gram vardera, så får musklerna regelbundet byggmaterial. Det är en förnuftig vana snarare än en strikt regel."
+			"short": "Ditt totala proteinintag under dagen är viktigast. Att dela upp det på tre eller fyra måltider med cirka 20–40 gram vardera ger musklerna regelbundet byggmaterial, men det är valfritt."
 		},
 		"124": {
 			"title": "Kolhydrater som träningsbränsle",

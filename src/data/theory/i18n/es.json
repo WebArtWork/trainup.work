@@ -40,7 +40,7 @@
 	"theories": {
 		"1": {
 			"title": "Cómo cambia el entrenamiento al cuerpo",
-			"short": "Entrenar es un desafío controlado que lleva a tu sistema nervioso, tus músculos, tu corazón y otros tejidos a mejorar en las tareas que repites. El progreso viene de combinar ese desafío con suficiente recuperación y de aumentar la exigencia poco a poco, no de agotarte en cada entrenamiento."
+			"short": "Entrenar es un desafío controlado que lleva a tu sistema nervioso, tus músculos, tu corazón y otros tejidos a mejorar en las tareas que repites. El progreso viene de combinar ese desafío con suficiente recuperación y de aumentar la exigencia poco a poco."
 		},
 		"2": {
 			"title": "Componentes de la condición física",
@@ -460,11 +460,11 @@
 		},
 		"106": {
 			"title": "Entrenar después de los 50",
-			"short": "Puedes seguir ganando fuerza y forma física después de los 50, y el ejercicio regular te ayuda a mantenerte móvil e independiente. Basa tu plan en tu salud, tu historial de entrenamiento, tu equilibrio y tu recuperación. Tener más de 50 años no significa que necesites la misma rutina suave que todos los de tu edad."
+			"short": "Puedes seguir ganando fuerza y forma física después de los 50, y el ejercicio regular te ayuda a mantenerte móvil e independiente. Basa tu plan en tu salud, tu historial de entrenamiento, tu equilibrio y tu recuperación, porque la edad por sí sola dice poco de lo que puedes hacer."
 		},
 		"107": {
 			"title": "Entrenamiento de fuerza para adolescentes",
-			"short": "El entrenamiento de fuerza supervisado y adaptado a tu edad puede ayudarte a desarrollar coordinación, fuerza y confianza en cómo te mueves. Primero van la buena técnica y el progreso gradual, y copiar el programa de levantamiento máximo de un adulto es el modelo equivocado."
+			"short": "El entrenamiento de fuerza supervisado y adaptado a tu edad puede ayudarte a desarrollar coordinación, fuerza y confianza en cómo te mueves. Primero van la buena técnica y el progreso gradual, así que no copies programas de levantamiento máximo de adultos."
 		},
 		"108": {
 			"title": "Ejercicio durante el embarazo y después del parto",
@@ -524,11 +524,11 @@
 		},
 		"122": {
 			"title": "Cuánta proteína necesitan las personas activas",
-			"short": "La mayoría de las personas sanas que entrenan con regularidad obtienen buenos resultados con unos 1.4–2.0 gramos de proteína por kilogramo de peso corporal al día. Pasar de unos 1.6 g/kg aporta poco músculo extra para la mayoría de las personas, así que más no siempre es mejor."
+			"short": "La mayoría de las personas sanas que entrenan con regularidad obtienen buenos resultados con unos 1.4–2.0 gramos de proteína por kilogramo de peso corporal al día. Pasar de unos 1.6 g/kg aporta poco músculo extra para la mayoría de las personas."
 		},
 		"123": {
 			"title": "Repartir la proteína a lo largo del día",
-			"short": "Lo que más importa es la proteína total del día. Si puedes, repartirla en tres o cuatro comidas de unos 20–40 gramos cada una da a tus músculos un material de construcción regular, y es un hábito sensato más que una regla estricta."
+			"short": "Lo que más importa es la proteína total del día. Repartirla en tres o cuatro comidas de unos 20–40 gramos cada una da a tus músculos un material de construcción regular, pero es opcional."
 		},
 		"124": {
 			"title": "Los carbohidratos como combustible para el entrenamiento",

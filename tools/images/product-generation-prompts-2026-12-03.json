@@ -1,0 +1,88 @@
+{
+	"generator": "Built-in image_gen.imagegen",
+	"date": "2026-12-03",
+	"size": [
+		1200,
+		900
+	],
+	"assets": [
+		{
+			"id": "whey-protein-1kg",
+			"file": "src/assets/products/whey-protein-1kg.jpg",
+			"prompt": "Use case: product-mockup. Create one premium softly dimensional editorial product illustration for TrainUp fitness shop, landscape 4:3 intended 1200x900. Seamless warm ivory cream background #fff8f0, softly sculpted realistic materials, deep teal #0b6b5f and coral #d6410f accents, subtle soft grounded studio shadow. Center the product with generous 12 percent safe margins and show a clear three-quarter angle, consistent clean ecommerce thumbnail composition. A single large cream cylindrical whey protein tub with teal lid, simple coral accent stripe and blank label panel; small scoop of pale vanilla powder and one vanilla pod beside it. No text, no brands, no watermark, no price, no health or performance claims, no human, no background scenery. This is a generic catalog illustration, not a photograph of a named manufacturer.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-c45b1cc3-9158-458f-a529-6d4beb8bc9b2.png"
+		},
+		{
+			"id": "plant-protein-1kg",
+			"file": "src/assets/products/plant-protein-1kg.jpg",
+			"prompt": "Use case: product-mockup. Create one premium softly dimensional editorial product illustration for TrainUp fitness shop, landscape 4:3 intended 1200x900. Seamless warm ivory cream background #fff8f0, softly sculpted realistic materials, deep teal #0b6b5f and coral #d6410f accents, subtle soft grounded studio shadow. Center the product with generous 12 percent safe margins and show a clear three-quarter angle, consistent clean ecommerce thumbnail composition. A single cream resealable plant-protein pouch with teal base and coral accent, blank label; small scoop of pale powder and a few dry peas and rice grains beside it. No text, no brands, no watermark, no price, no health or performance claims, no human, no background scenery. This is a generic catalog illustration, not a photograph of a named manufacturer.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-5808a243-79db-468a-afd9-192e01297f21.png"
+		},
+		{
+			"id": "protein-bars-12",
+			"file": "src/assets/products/protein-bars-12.jpg",
+			"prompt": "Use case: product-mockup. Create one premium softly dimensional editorial product illustration for TrainUp fitness shop, landscape 4:3 intended 1200x900. Seamless warm ivory cream background #fff8f0, softly sculpted realistic materials, deep teal #0b6b5f and coral #d6410f accents, subtle soft grounded studio shadow. Center the product with generous 12 percent safe margins and show a clear three-quarter angle, consistent clean ecommerce thumbnail composition. An open cream display carton holding twelve individually wrapped protein snack bars in teal and coral wrappers, no labels; one cut chocolate-coated bar showing textured filling. No text, no brands, no watermark, no price, no health or performance claims, no human, no background scenery. This is a generic catalog illustration, not a photograph of a named manufacturer.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-ca707627-5752-4084-938f-b7f14793f56e.png"
+		},
+		{
+			"id": "oat-flakes-1kg",
+			"file": "src/assets/products/oat-flakes-1kg.jpg",
+			"prompt": "Use case: product-mockup. Create one premium softly dimensional editorial product illustration for TrainUp fitness shop, landscape 4:3 intended 1200x900. Seamless warm ivory cream background #fff8f0, softly sculpted realistic materials, deep teal #0b6b5f and coral #d6410f accents, subtle soft grounded studio shadow. Center the product with generous 12 percent safe margins and show a clear three-quarter angle, consistent clean ecommerce thumbnail composition. A large cream kraft-style resealable bag with teal accent and clear window showing rolled oats, no labels; a small cream bowl of dry rolled oat flakes beside it. No text, no brands, no watermark, no price, no health or performance claims, no human, no background scenery. This is a generic catalog illustration, not a photograph of a named manufacturer.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-920b15d8-8cb9-4fb5-977b-0fd83a5778f9.png"
+		},
+		{
+			"id": "creatine-300g",
+			"file": "src/assets/products/creatine-300g.jpg",
+			"prompt": "Use case: product-mockup. Create one premium softly dimensional editorial product illustration for TrainUp fitness shop, landscape 4:3 intended 1200x900. Seamless warm ivory cream background #fff8f0, softly sculpted realistic materials, deep teal #0b6b5f and coral #d6410f accents, subtle soft grounded studio shadow. Center the product with generous 12 percent safe margins and show a clear three-quarter angle, consistent clean ecommerce thumbnail composition. A compact cream cylindrical creatine powder jar with teal lid and small coral accent, blank label; a small scoop of fine white powder beside it. No text, no brands, no watermark, no price, no health or performance claims, no human, no background scenery. This is a generic catalog illustration, not a photograph of a named manufacturer.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-c284adb6-d862-4ebb-a29c-d071797e240a.png"
+		},
+		{
+			"id": "rice-cakes-100g",
+			"file": "src/assets/products/rice-cakes-100g.jpg",
+			"prompt": "Use case: product-mockup. Create one premium softly dimensional editorial product illustration for TrainUp fitness shop, landscape 4:3 intended 1200x900. Seamless warm ivory cream background #fff8f0, softly sculpted realistic materials, deep teal #0b6b5f and coral #d6410f accents, subtle soft grounded studio shadow. Center the product with generous 12 percent safe margins and show a clear three-quarter angle, consistent clean ecommerce thumbnail composition. A clear food sleeve containing a short stack of round pale puffed rice cakes with a cream and teal blank band; two unwrapped textured round rice cakes beside it. No text, no brands, no watermark, no price, no health or performance claims, no human, no background scenery. This is a generic catalog illustration, not a photograph of a named manufacturer.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-57cf884a-1321-4f08-aaa9-1639177374be.png"
+		},
+		{
+			"id": "nut-mix-500g",
+			"file": "src/assets/products/nut-mix-500g.jpg",
+			"prompt": "Use case: product-mockup. Create one premium softly dimensional editorial product illustration for TrainUp fitness shop, landscape 4:3 intended 1200x900. Seamless warm ivory cream background #fff8f0, softly sculpted realistic materials, deep teal #0b6b5f and coral #d6410f accents, subtle soft grounded studio shadow. Center the product with generous 12 percent safe margins and show a clear three-quarter angle, consistent clean ecommerce thumbnail composition. A cream resealable bag with teal accents and clear window showing almonds, cashews, hazelnuts and walnut halves; a small bowl of those four unsalted nuts beside it; no labels. No text, no brands, no watermark, no price, no health or performance claims, no human, no background scenery. This is a generic catalog illustration, not a photograph of a named manufacturer.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-29d628e3-04f1-4883-86dc-695760db7b24.png"
+		},
+		{
+			"id": "isotonic-powder-500g",
+			"file": "src/assets/products/isotonic-powder-500g.jpg",
+			"prompt": "Use case: product-mockup. Create one premium softly dimensional editorial product illustration for TrainUp fitness shop, landscape 4:3 intended 1200x900. Seamless warm ivory cream background #fff8f0, softly sculpted realistic materials, deep teal #0b6b5f and coral #d6410f accents, subtle soft grounded studio shadow. Center the product with generous 12 percent safe margins and show a clear three-quarter angle, consistent clean ecommerce thumbnail composition. A cream cylindrical citrus sports-drink powder jar with teal lid and small coral accent, blank label; a clear glass of pale lemon drink and lemon and orange wedges beside it. No text, no brands, no watermark, no price, no health or performance claims, no human, no background scenery. This is a generic catalog illustration, not a photograph of a named manufacturer.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-ba051f55-9953-465a-872b-52d87c854530.png"
+		},
+		{
+			"id": "peanut-butter-500g",
+			"file": "src/assets/products/peanut-butter-500g.jpg",
+			"prompt": "Use case: product-mockup. Create one premium softly dimensional editorial product illustration for TrainUp fitness shop, landscape 4:3 intended 1200x900. Seamless warm ivory cream background #fff8f0, softly sculpted realistic materials, deep teal #0b6b5f and coral #d6410f accents, subtle soft grounded studio shadow. Center the product with generous 12 percent safe margins and show a clear three-quarter angle, consistent clean ecommerce thumbnail composition. A clear glass jar filled with smooth golden peanut butter, teal screw lid and blank cream label with a small coral stripe; a spoonful of peanut butter and a few shelled peanuts beside it. No text, no brands, no watermark, no price, no health or performance claims, no human, no background scenery. This is a generic catalog illustration, not a photograph of a named manufacturer.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-26fdd97b-ac9f-464d-aa9f-6d92ffbe7b74.png"
+		},
+		{
+			"id": "electrolyte-tablets-20",
+			"file": "src/assets/products/electrolyte-tablets-20.jpg",
+			"prompt": "Use case: product-mockup. Create one premium softly dimensional editorial product illustration for TrainUp fitness shop, landscape 4:3 intended 1200x900. Seamless warm ivory cream background #fff8f0, softly sculpted realistic materials, deep teal #0b6b5f and coral #d6410f accents, subtle soft grounded studio shadow. Center the product with generous 12 percent safe margins and show a clear three-quarter angle, consistent clean ecommerce thumbnail composition. A slim cream tube for twenty effervescent electrolyte tablets with teal cap and small coral accent, blank label; three white round tablets and a clear glass of lightly bubbling water beside it. No text, no brands, no watermark, no price, no health or performance claims, no human, no background scenery. This is a generic catalog illustration, not a photograph of a named manufacturer.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-e97201ae-4e63-4a6c-84d7-409b3b6be4b1.png"
+		},
+		{
+			"id": "dried-fruit-mix-300g",
+			"file": "src/assets/products/dried-fruit-mix-300g.jpg",
+			"prompt": "Use case: product-mockup. Create one premium softly dimensional editorial product illustration for TrainUp fitness shop, landscape 4:3 intended 1200x900. Seamless warm ivory cream background #fff8f0, softly sculpted realistic materials, deep teal #0b6b5f and coral #d6410f accents, subtle soft grounded studio shadow. Center the product with generous 12 percent safe margins and show a clear three-quarter angle, consistent clean ecommerce thumbnail composition. A cream resealable pouch with teal accents and clear window containing dried apricots, dark raisins and dates; a small dish of the same fruit beside it, no labels. No text, no brands, no watermark, no price, no health or performance claims, no human, no background scenery. This is a generic catalog illustration, not a photograph of a named manufacturer.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-99b5abfe-bb6b-46c5-b6b2-940b063f7371.png"
+		},
+		{
+			"id": "vitamin-d3-90",
+			"file": "src/assets/products/vitamin-d3-90.jpg",
+			"prompt": "Use case: product-mockup. Create one premium softly dimensional editorial product illustration for TrainUp fitness shop, landscape 4:3 intended 1200x900. Seamless warm ivory cream background #fff8f0, softly sculpted realistic materials, deep teal #0b6b5f and coral #d6410f accents, subtle soft grounded studio shadow. Center the product with generous 12 percent safe margins and show a clear three-quarter angle, consistent clean ecommerce thumbnail composition. A single small opaque cream supplement bottle with teal cap and a blank label with a small coral sun symbol, no lettering; three small pale softgel capsules beside it. No text, no brands, no watermark, no price, no health or performance claims, no human, no background scenery. This is a generic catalog illustration, not a photograph of a named manufacturer.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-645902e1-93f4-4621-92ff-593481c7683e.png"
+		},
+		{
+			"id": "omega-3-90",
+			"file": "src/assets/products/omega-3-90.jpg",
+			"prompt": "Use case: product-mockup. Create one premium softly dimensional editorial product illustration for TrainUp fitness shop, landscape 4:3 intended 1200x900. Seamless warm ivory cream background #fff8f0, softly sculpted realistic materials, deep teal #0b6b5f and coral #d6410f accents, subtle soft grounded studio shadow. Center the product with generous 12 percent safe margins and show a clear three-quarter angle, consistent clean ecommerce thumbnail composition. A single small amber translucent supplement bottle with teal cap and a blank cream label with coral accent; three golden oval fish oil softgel capsules beside it. No text, no brands, no watermark, no price, no health or performance claims, no human, no background scenery. This is a generic catalog illustration, not a photograph of a named manufacturer.",
+			"source": "C:\\Users\\crack\\.codex\\generated_images\\01a190d3-6232-7572-95e6-dd09156bcfe3\\exec-e32cb0d7-f28a-45fd-9dbf-9d27bbbee395.png"
+		}
+	]
+}

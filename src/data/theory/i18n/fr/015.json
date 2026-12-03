@@ -1,41 +1,41 @@
 {
 	"sections": [
 		{
-			"title": "Ключові вимірювання",
-			"text": "Пульс у спокої є вашим пульсом під час тихого відпочинку. Максимальна частота серцевих скорочень (HRmax) є приблизно найшвидшим темпом, якого серце може досягти під час максимального зусилля. Рівняння на основі віку оцінюють HRmax, але не вимірюють її. Знайомі 220 − вік і формула Танаки 208 − 0,7 × вік є середніми для популяції, а для однієї людини можуть суттєво відрізнятися."
+			"title": "Mesures clés",
+			"text": "La fréquence cardiaque de repos est votre pouls au repos complet. La fréquence cardiaque maximale (FCmax) est à peu près la fréquence la plus rapide que votre cœur peut atteindre pendant un effort maximal. Les équations basées sur l’âge estiment la FCmax sans la mesurer. Les formules connues 220 − âge et 208 − 0,7 × âge de Tanaka sont des moyennes de population, et pour une personne elles peuvent être très éloignées de la réalité."
 		},
 		{
-			"title": "Зони у відсотках",
-			"text": "Один простий підхід громадського здоров’я відносить помірну аеробну інтенсивність до приблизно 50–70% від оціненої HRmax, а високу інтенсивність до приблизно 70–85%. Фітнес-застосунки можуть показувати п’ять вужчих зон, але кожна система використовує різні межі. Колір зони чи єдине число пульсу не можуть довести, де саме ваш особистий метаболічний поріг."
+			"title": "Zones en pourcentage",
+			"text": "Une approche simple de santé publique situe l’intensité aérobie modérée à environ 50–70 % de la FCmax estimée et l’intensité élevée à environ 70–85 %. Les applications de fitness peuvent afficher cinq zones plus étroites, mais chaque système utilise des seuils différents. Une couleur de zone ou un seul chiffre de pouls ne peut pas prouver où se situe votre seuil métabolique personnel."
 		},
 		{
-			"title": "Резерв частоти серцевих скорочень (HRR)",
-			"text": "Метод Карвонена використовує і максимальний, і спокійний пульс: цільовий пульс = пульс у спокої + частка інтенсивності × (HRmax − пульс у спокої). Наприклад, якщо HRmax дорівнює 190, а пульс у спокої 60, то 60% HRR дають 60 + 0,60 × 130 = 138 уд./хв. Ціль 60% HRR відрізняється від 60% HRmax."
+			"title": "Réserve de fréquence cardiaque (FCR)",
+			"text": "La méthode de Karvonen utilise à la fois votre pouls maximal et votre pouls de repos : FC cible = FC de repos + fraction d’intensité × (FCmax − FC de repos). Par exemple, si la FCmax est de 190 et la FC de repos de 60, 60 % de la FCR donne 60 + 0,60 × 130 = 138 bpm. Une cible de 60 % de la FCR n’est pas la même chose que 60 % de la FCmax."
 		},
 		{
-			"title": "Розмовний тест",
-			"text": "При помірному зусиллі ви зазвичай можете говорити, але не можете комфортно співати. При високому зусиллі сказати більше кількох слів важко. Тест корисний, коли носимий пристрій неточний або його немає. Показники пульсу можуть запізнюватися за короткими інтервалами та змінюватися від спеки, зневоднення, стресу, хвороби чи ліків."
+			"title": "Le test de la parole",
+			"text": "À effort modéré, vous pouvez en général parler mais pas chanter confortablement. À effort intense, dire plus de quelques mots devient difficile. Le test est utile quand un appareil connecté n’est pas précis ou que vous n’en avez pas. Les mesures de fréquence cardiaque peuvent être en retard sur des intervalles courts et varier avec la chaleur, la déshydratation, le stress, la maladie ou les médicaments."
 		},
 		{
-			"title": "Приклад",
-			"text": "Для легкого аеробного заняття оберіть темп, за якого ви ще можете підтримувати розмову. Спостерігайте, як змінюється ваш пульс за кілька тижнів у тому самому темпі. Цей тренд може сказати більше, ніж гонитва за фіксованою «зоною спалювання жиру»."
+			"title": "Exemple",
+			"text": "Pour une séance aérobie facile, choisissez une allure à laquelle vous pouvez encore tenir une conversation. Observez l’évolution de votre pouls sur plusieurs semaines à la même allure. Cette tendance peut vous en dire plus que la poursuite d’une « zone de combustion des graisses » fixe."
 		},
 		{
-			"title": "Використання TrainUp",
-			"text": "Після кожного тренування ви оцінюєте зусилля всього заняття від 1 до 10, що працює з даними про пульс і без них, а підказки щодо дихання допомагають це оцінити. Якщо у вас хвороба серця чи ви приймаєте ліки, що впливають на пульс, запитайте лікаря про рекомендації, які підходять саме вам."
+			"title": "Avec TrainUp",
+			"text": "Après chaque séance, vous notez l’effort de la séance entière de 1 à 10, ce qui fonctionne avec ou sans données de fréquence cardiaque, et les repères de respiration vous aident à l’évaluer. Si vous avez une maladie cardiaque ou prenez un médicament qui agit sur le pouls, demandez à votre médecin des conseils adaptés à votre cas."
 		}
 	],
 	"sources": [
 		{
-			"label": "Рекомендації Американської кардіологічної асоціації щодо пульсу",
+			"label": "American Heart Association : repères de fréquence cardiaque",
 			"url": "https://www.heart.org/en/healthy-living/exercise-and-physical-activity/fitness-basics/target-heart-rates"
 		},
 		{
-			"label": "Рівняння HRmax Танаки та співавторів",
+			"label": "Équation de FCmax de Tanaka et al.",
 			"url": "https://pubmed.ncbi.nlm.nih.gov/11153730/"
 		},
 		{
-			"label": "Розмовний тест (CDC)",
+			"label": "CDC : test de la parole",
 			"url": "https://www.cdc.gov/physical-activity-basics/measuring/"
 		}
 	]

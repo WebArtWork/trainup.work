@@ -1,0 +1,755 @@
+{
+  "date": "2026-12-03",
+  "basis": "Actual router declarations and measured fixture states; replaces filename-based route guesses.",
+  "routeDeclarations": [
+    {
+      "path": "privacy",
+      "source": "src/app/app.routes.ts"
+    },
+    {
+      "path": "terms",
+      "source": "src/app/app.routes.ts"
+    },
+    {
+      "path": "delete-account",
+      "source": "src/app/app.routes.ts"
+    },
+    {
+      "path": "support",
+      "source": "src/app/app.routes.ts"
+    },
+    {
+      "path": "store",
+      "source": "src/app/pages/app/app-area.routes.ts"
+    },
+    {
+      "path": "store/cart",
+      "source": "src/app/pages/app/app-area.routes.ts"
+    },
+    {
+      "path": "store/checkout",
+      "source": "src/app/pages/app/app-area.routes.ts"
+    },
+    {
+      "path": "store/orders",
+      "source": "src/app/pages/app/app-area.routes.ts"
+    },
+    {
+      "path": "store/orders/:id",
+      "source": "src/app/pages/app/app-area.routes.ts"
+    },
+    {
+      "path": "store/food",
+      "source": "src/app/pages/app/app-area.routes.ts"
+    },
+    {
+      "path": "store/:id",
+      "source": "src/app/pages/app/app-area.routes.ts"
+    },
+    {
+      "path": "sign-in",
+      "source": "src/app/pages/app/app-area.routes.ts"
+    },
+    {
+      "path": "connect",
+      "source": "src/app/pages/app/app-area.routes.ts"
+    },
+    {
+      "path": "onboarding",
+      "source": "src/app/pages/app/app-area.routes.ts"
+    },
+    {
+      "path": "dashboard",
+      "source": "src/app/pages/app/app-area.routes.ts"
+    },
+    {
+      "path": "nutrition",
+      "source": "src/app/pages/app/app-area.routes.ts"
+    },
+    {
+      "path": "nutrition/plans",
+      "source": "src/app/pages/app/app-area.routes.ts"
+    },
+    {
+      "path": "nutrition/plans/:id",
+      "source": "src/app/pages/app/app-area.routes.ts"
+    },
+    {
+      "path": "today",
+      "source": "src/app/pages/app/app-area.routes.ts"
+    },
+    {
+      "path": "workout",
+      "source": "src/app/pages/app/app-area.routes.ts"
+    },
+    {
+      "path": "workout/:day",
+      "source": "src/app/pages/app/app-area.routes.ts"
+    },
+    {
+      "path": "plan",
+      "source": "src/app/pages/app/app-area.routes.ts"
+    },
+    {
+      "path": "history",
+      "source": "src/app/pages/app/app-area.routes.ts"
+    },
+    {
+      "path": "reminders",
+      "source": "src/app/pages/app/app-area.routes.ts"
+    },
+    {
+      "path": "explore",
+      "source": "src/app/pages/app/app-area.routes.ts"
+    },
+    {
+      "path": "explore/:id",
+      "source": "src/app/pages/app/app-area.routes.ts"
+    },
+    {
+      "path": "profile",
+      "source": "src/app/pages/app/app-area.routes.ts"
+    },
+    {
+      "path": "settings",
+      "source": "src/app/pages/app/app-area.routes.ts"
+    },
+    {
+      "path": "settings/ai",
+      "source": "src/app/pages/app/app-area.routes.ts"
+    },
+    {
+      "path": "data",
+      "source": "src/app/pages/app/app-area.routes.ts"
+    },
+    {
+      "path": "profile/:section",
+      "source": "src/app/pages/app/app-area.routes.ts"
+    },
+    {
+      "path": "**",
+      "source": "src/app/pages/app/app-area.routes.ts"
+    }
+  ],
+  "publicTheoryRoutes": [
+    "/theory/how-training-changes-the-body",
+    "/theory/components-of-physical-fitness",
+    "/theory/training-goals-general-fitness-strength-conditioning",
+    "/theory/fitness-levels-beginner-intermediate-advanced",
+    "/theory/readiness-check-when-to-consult-a-professional-first",
+    "/theory/physical-activity-guidelines",
+    "/theory/setting-realistic-training-goals",
+    "/theory/consistency-and-training-habits",
+    "/theory/major-muscle-groups",
+    "/theory/how-muscles-work-concentric-eccentric-isometric",
+    "/theory/muscle-fiber-types",
+    "/theory/joints-and-range-of-motion",
+    "/theory/the-spine-core-and-bracing",
+    "/theory/energy-systems-in-exercise",
+    "/theory/heart-rate-and-training-zones",
+    "/theory/breathing-during-exercise",
+    "/theory/motor-learning-how-technique-is-built",
+    "/theory/muscle-growth-hypertrophy",
+    "/theory/sets-reps-and-rest-periods",
+    "/theory/rep-ranges-and-what-they-train",
+    "/theory/training-volume",
+    "/theory/intensity-load-and-percentage-of-1rm",
+    "/theory/rating-of-perceived-exertion-rpe",
+    "/theory/reps-in-reserve-rir",
+    "/theory/lifting-tempo",
+    "/theory/timed-sets-and-holds",
+    "/theory/training-frequency",
+    "/theory/exercise-order-in-a-session",
+    "/theory/training-to-failure",
+    "/theory/planning-session-length",
+    "/theory/fundamental-movement-patterns",
+    "/theory/the-squat-pattern",
+    "/theory/the-hip-hinge-pattern",
+    "/theory/lunges-and-single-leg-training",
+    "/theory/horizontal-pushing",
+    "/theory/vertical-pushing",
+    "/theory/horizontal-pulling",
+    "/theory/vertical-pulling",
+    "/theory/core-training-anti-extension-anti-rotation-anti-lateral-flexion",
+    "/theory/loaded-carries",
+    "/theory/isolation-exercises",
+    "/theory/balancing-push-and-pull",
+    "/theory/principles-of-training",
+    "/theory/progressive-overload",
+    "/theory/double-progression",
+    "/theory/full-body-upper-lower-and-split-programs",
+    "/theory/structuring-a-training-week",
+    "/theory/periodization-basics",
+    "/theory/deload-weeks",
+    "/theory/choosing-exercises",
+    "/theory/progressions-and-regressions",
+    "/theory/supersets-and-circuits",
+    "/theory/training-plateaus",
+    "/theory/detraining-and-returning-after-a-break",
+    "/theory/bodyweight-training",
+    "/theory/dumbbell-training",
+    "/theory/kettlebell-training",
+    "/theory/resistance-band-training",
+    "/theory/barbell-training",
+    "/theory/machines-and-cable-training",
+    "/theory/pull-up-bar-installation-and-safety",
+    "/theory/benches-steps-and-jump-ropes",
+    "/theory/choosing-the-right-load",
+    "/theory/training-with-household-substitutes",
+    "/theory/usable-space-and-exercise-clearance",
+    "/theory/ceiling-height-and-overhead-exercises",
+    "/theory/training-surface-and-footwear",
+    "/theory/noise-and-impact-when-training-at-home",
+    "/theory/training-in-a-gym-etiquette-and-safety",
+    "/theory/training-outdoors-weather-and-terrain",
+    "/theory/building-an-aerobic-base",
+    "/theory/steady-state-cardio",
+    "/theory/interval-training",
+    "/theory/hiit-and-tabata",
+    "/theory/work-to-rest-ratios",
+    "/theory/low-impact-conditioning",
+    "/theory/plyometrics-and-jumping",
+    "/theory/running-technique-basics",
+    "/theory/jump-rope-skills",
+    "/theory/combining-strength-and-cardio",
+    "/theory/the-warm-up",
+    "/theory/the-cool-down",
+    "/theory/mobility-and-flexibility",
+    "/theory/static-and-dynamic-stretching",
+    "/theory/hip-mobility",
+    "/theory/thoracic-spine-and-shoulder-mobility",
+    "/theory/recovery-between-sessions",
+    "/theory/sleep-and-training",
+    "/theory/delayed-onset-muscle-soreness",
+    "/theory/overreaching-and-overtraining",
+    "/theory/hydration",
+    "/theory/nutrition-basics-for-active-people",
+    "/theory/daily-readiness-and-stress",
+    "/theory/active-recovery",
+    "/theory/technique-before-load",
+    "/theory/pain-or-discomfort-how-to-tell-the-difference",
+    "/theory/warning-signs-when-to-stop-immediately",
+    "/theory/axial-spinal-load",
+    "/theory/training-with-sensitive-knees",
+    "/theory/training-with-a-sensitive-lower-back",
+    "/theory/training-with-sensitive-shoulders",
+    "/theory/training-with-sensitive-wrists",
+    "/theory/coordination-difficulty-and-safe-exercise-choice",
+    "/theory/spotting-and-safe-bailing",
+    "/theory/starting-from-zero",
+    "/theory/training-after-50",
+    "/theory/strength-training-for-teenagers",
+    "/theory/exercise-during-pregnancy-and-after-childbirth",
+    "/theory/starting-exercise-with-excess-body-weight",
+    "/theory/short-workouts-for-busy-schedules",
+    "/theory/keeping-a-training-log",
+    "/theory/measuring-strength-progress",
+    "/theory/measuring-conditioning-progress",
+    "/theory/body-weight-trends-and-measurements",
+    "/theory/simple-fitness-tests",
+    "/theory/adjusting-the-plan-from-feedback",
+    "/theory/myth-you-can-burn-fat-from-one-body-part",
+    "/theory/myth-strength-training-makes-women-bulky",
+    "/theory/myth-cardio-destroys-muscle-gains",
+    "/theory/myth-no-pain-no-gain",
+    "/theory/energy-balance-and-calories",
+    "/theory/how-much-protein-active-people-need",
+    "/theory/spreading-protein-across-the-day",
+    "/theory/carbohydrates-as-training-fuel",
+    "/theory/dietary-fats",
+    "/theory/fiber-vegetables-and-fruit",
+    "/theory/key-micronutrients-for-active-people",
+    "/theory/eating-before-training",
+    "/theory/eating-after-training",
+    "/theory/eating-for-fat-loss-while-you-train",
+    "/theory/eating-to-build-muscle",
+    "/theory/planning-and-preparing-meals-for-the-week",
+    "/theory/reading-nutrition-labels",
+    "/theory/estimating-portions-without-a-scale",
+    "/theory/creatine",
+    "/theory/caffeine-and-performance",
+    "/theory/supplements-what-is-worth-it-and-what-is-not",
+    "/theory/sports-drinks-and-electrolytes",
+    "/theory/alcohol-and-training",
+    "/theory/plant-based-eating-for-active-people",
+    "/theory/popular-diet-patterns",
+    "/theory/myth-eating-late-at-night-makes-you-gain-fat",
+    "/theory/under-eating-and-low-energy-availability"
+  ],
+  "captures": [
+    {
+      "route": "/dashboard",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/workout/0",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/plan",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/history",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/explore",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/explore/bodyweight-squat",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/profile",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": [
+        "ERROR TypeError: this._flags.activeFlags is not a function\n    at ProfileComponent.pausedExercises.ngDevMode.debugName [as computation] (http://127.0.0.1:61409/chunk-6LRAS2ZR.js:292:23)\n    at Object.producerRecomputeValue (http://127.0.0.1:61409/chunk-ASAQOHIN.js:2288:25)\n    at producerUpdateValueVersion (http://127.0.0.1:61409/chunk-ASAQOHIN.js:2098:8)\n    at _ProfileComponent.computed2 [as pausedExercises] (http://127.0.0.1:61409/chunk-ASAQOHIN.js:2251:5)\n    at ProfileComponent_Conditional_"
+      ]
+    },
+    {
+      "route": "/connect",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/store",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": [
+        "NG02955: The NgOptimizedImage directive (activated on an <img> element with the `ngSrc=\"http://127.0.0.1:61409/products/dumbbells-5kg.jpg\"`) has detected that this image is the Largest Contentful Paint (LCP) element but was not marked \"priority\". This image should be marked \"priority\" in order to prioritize its loading. To fix this, add the \"priority\" attribute."
+      ]
+    },
+    {
+      "route": "/store/dumbbells-5kg",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": [
+        "NG02955: The NgOptimizedImage directive (activated on an <img> element with the `ngSrc=\"http://127.0.0.1:61409/products/dumbbells-5kg.jpg\"`) has detected that this image is the Largest Contentful Paint (LCP) element but was not marked \"priority\". This image should be marked \"priority\" in order to prioritize its loading. To fix this, add the \"priority\" attribute."
+      ]
+    },
+    {
+      "route": "/store/cart",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/privacy",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/terms",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/delete-account",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/support",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/workout",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/nutrition",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/nutrition/plans",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/nutrition/plans/female-lose-1650",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/store/food",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/theories",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/theory/energy-balance-and-calories",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/theory/how-much-protein-active-people-need",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/theory/spreading-protein-across-the-day",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/theory/carbohydrates-as-training-fuel",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/theory/dietary-fats",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/theory/fiber-vegetables-and-fruit",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/theory/key-micronutrients-for-active-people",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/theory/eating-before-training",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/theory/eating-after-training",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/theory/eating-for-fat-loss-while-you-train",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/theory/eating-to-build-muscle",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/theory/planning-and-preparing-meals-for-the-week",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/theory/reading-nutrition-labels",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/theory/estimating-portions-without-a-scale",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/theory/creatine",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/theory/caffeine-and-performance",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/theory/supplements-what-is-worth-it-and-what-is-not",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/theory/sports-drinks-and-electrolytes",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/theory/alcohol-and-training",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/theory/plant-based-eating-for-active-people",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/theory/popular-diet-patterns",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/theory/myth-eating-late-at-night-makes-you-gain-fat",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/theory/under-eating-and-low-energy-availability",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/profile",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/store",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/store/dumbbells-5kg",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/store/food",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/store/whey-protein-1kg",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/store/creatine-300g",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    },
+    {
+      "route": "/store/dumbbells-5kg",
+      "widths": [
+        390,
+        1440,
+        1728
+      ],
+      "errors": []
+    }
+  ]
+}
