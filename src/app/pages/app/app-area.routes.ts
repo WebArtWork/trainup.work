@@ -119,7 +119,7 @@ export const APP_AREA_ROUTES: Routes = [
 							},
 							{
 								path: 'nutrition',
-								data: { meta: appPageMeta('nutrition'), barTitle: true },
+								data: { meta: appPageMeta('nutrition'), barTitle: true, topbarLinks: 'nutrition' },
 								canActivate: [dietPlanChosenGuard],
 								loadComponent: () =>
 									import('./nutrition/nutrition.component').then(

@@ -1,50 +1,4 @@
 <div class="flex flex-col gap-5">
-	<nav class="surface flex items-center gap-2 p-1.5" [translate]="{ ariaLabel: 'Вибір дня' }">
-		<button
-			class="btn btn-ghost size-11 shrink-0 !p-0"
-			type="button"
-			(click)="goToDay(-1)"
-			[translate]="{ ariaLabel: 'Попередній день' }"
-		>
-			<span class="material-symbols-outlined" aria-hidden="true">chevron_left</span>
-		</button>
-		<p class="flex-1 text-center">
-			@if (dayLabel(); as label) {
-				<span class="block font-semibold text-[var(--c-text-strong)]" [translate]="label">{{ label }}</span>
-			}
-			<span class="block text-sm text-[var(--c-text-muted)]">{{ dateText() }}</span>
-		</p>
-		<button
-			class="btn btn-ghost size-11 shrink-0 !p-0"
-			type="button"
-			(click)="goToDay(1)"
-			[translate]="{ ariaLabel: 'Наступний день' }"
-		>
-			<span class="material-symbols-outlined" aria-hidden="true">chevron_right</span>
-		</button>
-	</nav>
-
-	@if (activePlan(); as plan) {
-		<a
-			class="surface theme-interactive theme-focus flex min-h-14 items-center gap-3 px-4 py-3"
-			routerLink="/nutrition/plans"
-		>
-			<span class="material-symbols-outlined text-[22px] text-[var(--c-primary-text)]" aria-hidden="true">
-				menu_book
-			</span>
-			<span class="flex flex-1 flex-col">
-				<span class="text-xs text-[var(--c-text-muted)]" translate>Ваш план харчування</span>
-				<span class="font-semibold text-[var(--c-text-strong)]">
-					<span [translate]="plan.title">{{ plan.title }}</span>
-					@if (planDay(); as day) {
-						· <span translate>День</span> {{ day }}
-					}
-				</span>
-			</span>
-			<span class="text-sm font-semibold text-[var(--c-primary-text)]" translate>Плани</span>
-		</a>
-	}
-
 	@let stateValue = state();
 	@switch (stateValue) {
 		@case ('loading') {
@@ -174,28 +128,6 @@
 						</button>
 					</div>
 				</section>
-			} @else {
-				<form class="surface flex flex-col gap-3 p-4" (ngSubmit)="saveWeight()">
-					<p class="text-sm leading-6 text-[var(--c-text)]" translate>
-						Щоб порахувати калорії, білки й воду на день, нам потрібна ваша вага.
-					</p>
-					<div class="flex items-end gap-3">
-						<label class="flex flex-1 flex-col gap-1.5">
-							<span class="text-sm font-semibold text-[var(--c-text-strong)]" translate>Вага сьогодні, кг</span>
-							<input
-								class="field"
-								name="weight"
-								type="number"
-								inputmode="decimal"
-								step="0.1"
-								[min]="weightLimits.min"
-								[max]="weightLimits.max"
-								[(ngModel)]="weightInput"
-							/>
-						</label>
-						<button class="btn btn-primary" type="submit" [disabled]="!weightInput" translate>Записати</button>
-					</div>
-				</form>
 			}
 
 			@if (saveError()) {
@@ -390,23 +322,6 @@
 					Цілі приблизні й розраховані з ваги та кількості тренувань. Якщо у вас є захворювання, вагітність або розлад харчової поведінки, порадьтеся з лікарем чи дієтологом.
 				</p>
 			</section>
-
-			<nav class="grid grid-cols-2 gap-3" [translate]="{ ariaLabel: 'Більше про харчування' }">
-				<a class="btn btn-outline" routerLink="/nutrition/plans">
-					<span class="material-symbols-outlined text-[20px]" aria-hidden="true">event_note</span>
-					<span translate>Плани харчування</span>
-				</a>
-				<a class="btn btn-outline" routerLink="/theories" [queryParams]="{ topic: 'nutrition' }">
-					<span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu_book</span>
-					<span translate>Теорії про харчування</span>
-				</a>
-				@if (showStore) {
-					<a class="btn btn-outline" routerLink="/store/food">
-						<span class="material-symbols-outlined text-[20px]" aria-hidden="true">storefront</span>
-						<span translate>Їжа й добавки</span>
-					</a>
-				}
-			</nav>
 		}
 		@default never;
 	}

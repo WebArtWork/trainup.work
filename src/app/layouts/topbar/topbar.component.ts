@@ -1,6 +1,7 @@
-import { booleanAttribute, Component, computed, inject, input, output, signal } from '@angular/core';
+import { booleanAttribute, Component, inject, input, output, signal } from '@angular/core';
 import { NgOptimizedImage } from '@angular/common';
 import { RouterLink, RouterLinkActive } from '@angular/router';
+import type { TitleDatePicker } from '../app-shell/page-title.service';
 import { TranslateDirective } from '@wawjs/ngx-translate';
 import { CompanyService } from '../../feature/company/company.service';
 import { PreferencesControlsComponent } from '../../ui/preferences-controls/preferences-controls.component';
@@ -9,6 +10,7 @@ export interface TopbarLink {
 	icon: string;
 	label: string;
 	path: string;
+	queryParams?: Record<string, string>;
 	badge?: number;
 }
 
@@ -19,14 +21,30 @@ export interface TopbarLink {
 	styleUrl: './topbar.component.scss',
 })
 export class TopbarComponent {
+	/** YYYY-MM-DD moved by whole days (UTC math, so no time-zone or DST drift). */
+	protected shiftDay(date: string, days: number): string {
+		const next = new Date(`${date}T12:00:00Z`);
+
+		next.setUTCDate(next.getUTCDate() + days);
+
+		return next.toISOString().slice(0, 10);
+	}
+
+	protected openPicker(input: HTMLInputElement) {
+		try {
+			input.showPicker();
+		} catch {
+			// Older browsers: focusing the field still lets people type a date.
+			input.focus();
+		}
+	}
+
 	private readonly _companyService = inject(CompanyService);
 
 	/** Show the signed-in user's profile button (app pages); the value is the avatar URL. */
 	readonly profile = input<{ photoUrl?: string | null } | null>(null);
 	/** A photo URL that failed to load (expired or rate-limited); the person icon shows instead. */
 	protected readonly brokenPhoto = signal<string | null>(null);
-	/** Three or more quick-action icons leave no room for the title on phones; it stays for screen readers. */
-	protected readonly crowded = computed(() => this.links().length > 2);
 
 	/** Show the "open app" call to action (marketing pages). */
 	readonly cta = input(false, { transform: booleanAttribute });
@@ -36,6 +54,8 @@ export class TopbarComponent {
 
 	/** Page heading shown in the bar (signed-in app pages). */
 	readonly title = input<string | null>(null);
+	/** Shown with a date title: tapping it opens the native date picker. */
+	readonly datePicker = input<TitleDatePicker | null>(null);
 
 	/** Render the title as the page `<h1>`; otherwise the page has its own heading. */
 	readonly titleHeading = input(false, { transform: booleanAttribute });

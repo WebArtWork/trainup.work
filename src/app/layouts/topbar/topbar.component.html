@@ -29,13 +29,11 @@
 			@if (titleHeading()) {
 				<h1
 					class="font-display min-w-0 flex-1 truncate text-xl text-[var(--c-text-strong)]"
-					[class]="crowded() ? 'max-sm:sr-only' : ''"
 					[translate]="pageTitle"
 				></h1>
 			} @else {
 				<p
 					class="font-display min-w-0 flex-1 truncate text-xl text-[var(--c-text-strong)]"
-					[class]="crowded() ? 'max-sm:sr-only' : ''"
 					[translate]="pageTitle"
 				></p>
 			}
@@ -48,10 +46,51 @@
 				</a>
 			}
 
+			@if (datePicker(); as picker) {
+				<div class="relative flex items-center">
+					<button
+						class="btn btn-ghost h-11 w-8 shrink-0 !p-0 max-sm:hidden"
+						type="button"
+						[translate]="{ ariaLabel: 'Попередній день' }"
+						(click)="picker.select(shiftDay(picker.value, -1))"
+					>
+						<span class="material-symbols-outlined text-[22px]" aria-hidden="true">chevron_left</span>
+					</button>
+					<button class="icon-btn flex-col leading-none" type="button" (click)="openPicker(pickerInput)">
+						<span class="text-sm font-bold tabular-nums text-[var(--c-text-strong)]" aria-hidden="true">{{ picker.day }}</span>
+						<span class="text-[0.6rem] font-semibold uppercase text-[var(--c-text-muted)]" aria-hidden="true">{{
+							picker.month
+						}}</span>
+						<span class="sr-only">{{ picker.label }}. <span translate>Вибрати день</span></span>
+					</button>
+					<button
+						class="btn btn-ghost h-11 w-8 shrink-0 !p-0 max-sm:hidden"
+						type="button"
+						[translate]="{ ariaLabel: 'Наступний день' }"
+						(click)="picker.select(shiftDay(picker.value, 1))"
+					>
+						<span class="material-symbols-outlined text-[22px]" aria-hidden="true">chevron_right</span>
+					</button>
+					<input
+						#pickerInput
+						class="sr-only"
+						type="date"
+						tabindex="-1"
+						aria-hidden="true"
+						[value]="picker.value"
+						(change)="$any($event.target).value && picker.select($any($event.target).value)"
+					/>
+				</div>
+			}
+
 			@for (link of links(); track link.path) {
 				<a
 					class="icon-btn relative"
 					[routerLink]="link.path"
+					[queryParams]="link.queryParams"
+					routerLinkActive="ring-2 ring-[var(--c-primary)]"
+					[routerLinkActiveOptions]="{ exact: true }"
+					ariaCurrentWhenActive="page"
 					[translate]="{ ariaLabel: link.label }"
 				>
 					<span class="material-symbols-outlined text-[22px]" aria-hidden="true">{{ link.icon }}</span>

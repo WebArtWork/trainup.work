@@ -12,29 +12,6 @@ import { ProductImageComponent } from '../../../ui/product-image/product-image.c
 	imports: [MoneyPipe, ProductImageComponent, RouterLink, TranslateDirective],
 	template: `
 		<div class="flex flex-col gap-4">
-			<nav
-				class="surface-inset grid grid-cols-2 gap-1 p-1"
-				[translate]="{ ariaLabel: 'Розділи магазину' }"
-			>
-				@for (section of sections; track section.path) {
-					<a
-						class="theme-interactive theme-focus flex min-h-11 items-center justify-center gap-2 rounded-[calc(var(--radius-card)*0.6)] text-sm font-semibold"
-						[class]="
-							section.category === category
-								? 'surface text-[var(--c-text-strong)]'
-								: 'text-[var(--c-text-muted)]'
-						"
-						[routerLink]="section.path"
-						[attr.aria-current]="section.category === category ? 'page' : null"
-					>
-						<span class="material-symbols-outlined text-[20px]" aria-hidden="true">{{
-							section.icon
-						}}</span>
-						<span [translate]="section.label">{{ section.label }}</span>
-					</a>
-				}
-			</nav>
-
 			<ul class="grid grid-cols-2 gap-3">
 				@for (product of products; track product.id) {
 					<li class="surface flex flex-col overflow-hidden">
@@ -101,15 +78,6 @@ export class StoreComponent {
 	protected readonly category: StoreCategory =
 		inject(ActivatedRoute).snapshot.data['category'] ?? 'equipment';
 	protected readonly products = productsIn(this.category);
-	protected readonly sections: {
-		category: StoreCategory;
-		path: string;
-		label: string;
-		icon: string;
-	}[] = [
-		{ category: 'equipment', path: '/store', label: 'Обладнання', icon: 'fitness_center' },
-		{ category: 'food', path: '/store/food', label: 'Їжа й добавки', icon: 'nutrition' },
-	];
 	protected readonly owned = computed(
 		() => new Set(this._account.setup()?.equipment.map((item) => item.type) ?? []),
 	);

@@ -1,0 +1,5 @@
+[
+	{"ua": "Вибрати день", "en": "Choose a day", "cs": "Vybrat den", "de": "Tag wählen", "el": "Επιλογή ημέρας", "es": "Elegir un día", "fr": "Choisir un jour", "hu": "Nap kiválasztása", "it": "Scegli un giorno", "nl": "Kies een dag", "pl": "Wybierz dzień", "pt": "Escolher um dia", "ro": "Alege o zi", "sv": "Välj en dag"},
+	{"ua": "Попередній день", "en": "Previous day", "cs": "Předchozí den", "de": "Vorheriger Tag", "el": "Προηγούμενη ημέρα", "es": "Día anterior", "fr": "Jour précédent", "hu": "Előző nap", "it": "Giorno precedente", "nl": "Vorige dag", "pl": "Poprzedni dzień", "pt": "Dia anterior", "ro": "Ziua anterioară", "sv": "Föregående dag"},
+	{"ua": "Наступний день", "en": "Next day", "cs": "Další den", "de": "Nächster Tag", "el": "Επόμενη ημέρα", "es": "Día siguiente", "fr": "Jour suivant", "hu": "Következő nap", "it": "Giorno successivo", "nl": "Volgende dag", "pl": "Następny dzień", "pt": "Dia seguinte", "ro": "Ziua următoare", "sv": "Nästa dag"}
+]
