@@ -1,0 +1,1 @@
+import{D as $e,Ft as p,S as R,g as a}from"./main-ADEMQGXA.js";function c(){let r=p(R).language;return $e(()=>a.languages.find(a=>a.code===r())?.htmlLang??`uk`)}export{c as t};
