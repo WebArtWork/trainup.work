@@ -22,6 +22,7 @@ import { routes } from './app.routes';
 import { themeConfig } from './theme/theme.config';
 import { BootstrapService } from './feature/bootstrap/bootstrap.service';
 import { companyProfile } from './feature/company/company.data';
+import { deviceLanguage } from './feature/i18n/device-language';
 
 const initializeBootstrapData = (bootstrapService: BootstrapService) => () =>
 	bootstrapService.initialize();
@@ -63,6 +64,7 @@ export const appConfig: ApplicationConfig = {
 			defaultLanguage: environment.defaultLanguage,
 			languages: environment.languages,
 			folder: '/i18n/',
+			detectLanguage: [deviceLanguage],
 		}),
 		{
 			provide: APP_INITIALIZER,
