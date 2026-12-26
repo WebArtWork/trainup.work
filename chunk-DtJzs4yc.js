@@ -1,0 +1,1 @@
+import{t as D}from"./main-AD2XAYV3.js";var t=D(`Share`,{web:()=>import(`./chunk-ILNzQKf7.js`).then(r=>new r.ShareWeb)});export{t as Share};

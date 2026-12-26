@@ -1,0 +1,1 @@
+import{t as a}from"./chunk-QLOxQ_xJ.js";import{bt as eE}from"./main-AD2XAYV3.js";var i=class r{transform(e){return a(e)}static ɵfac=function(m){return new(m||r)};static ɵpipe=eE({name:`money`,type:r,pure:!0})};export{i as t};
