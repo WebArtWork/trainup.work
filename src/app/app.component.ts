@@ -4,6 +4,7 @@ import { RouterOutlet } from '@angular/router';
 import { CanonicalService } from '@wawjs/ngx-default';
 import { LanguageService } from '@wawjs/ngx-translate';
 import { environment } from '../environments/environment';
+import { NativeAppService } from './feature/native/native-app.service';
 
 @Component({
 	selector: 'app-root',
@@ -17,6 +18,7 @@ export class App {
 
 	constructor() {
 		this._canonicalService.initialize();
+		void inject(NativeAppService).initialize();
 
 		effect(() => {
 			const language = this._languageService.language();

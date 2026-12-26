@@ -1,6 +1,7 @@
 import { ChangeDetectionStrategy, Component, computed, inject, resource } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { TranslateDirective, TranslateService } from '@wawjs/ngx-translate';
+import { ShareService } from '../../feature/share/share.service';
 import { StateMessageComponent } from '../../ui/state-message/state-message.component';
 import {
 	THEORY_CATALOG,
@@ -30,6 +31,21 @@ import {
 				>
 					{{ v.title }}
 				</h1>
+
+				<button
+					class="btn btn-outline btn-sm mt-4"
+					type="button"
+					(click)="sharing.share('/theory/' + item.slug, v.title)"
+				>
+					<span class="material-symbols-outlined text-[20px]" aria-hidden="true">share</span>
+					<span aria-live="polite">
+						@if (sharing.copied()) {
+							<span translate>Скопійовано</span>
+						} @else {
+							<span translate>Поділитися</span>
+						}
+					</span>
+				</button>
 
 				<section class="mt-8 max-w-[65ch]" aria-labelledby="theory-short">
 					<h2
@@ -184,6 +200,7 @@ import {
 })
 export class TheoryPageComponent {
 	private readonly _language = inject(TranslateService).language;
+	protected readonly sharing = inject(ShareService);
 
 	protected readonly item = THEORY_CATALOG.find(
 		(theory) => theory.slug === inject(ActivatedRoute).snapshot.data['theory'],

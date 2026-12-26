@@ -1,7 +1,14 @@
 import { isPlatformBrowser } from '@angular/common';
 import { inject, PLATFORM_ID, Service } from '@angular/core';
+import { Capacitor } from '@capacitor/core';
 import { FirebaseApp, initializeApp } from 'firebase/app';
-import { Auth, getAuth } from 'firebase/auth';
+import {
+	Auth,
+	browserLocalPersistence,
+	getAuth,
+	indexedDBLocalPersistence,
+	initializeAuth,
+} from 'firebase/auth';
 import { Firestore, initializeFirestore } from 'firebase/firestore';
 import { environment } from '../../../environments/environment';
 
@@ -47,7 +54,15 @@ export class FirebaseService {
 			const app = this.app;
 
 			// getAuth() defaults to browserLocalPersistence on the web; don't call setPersistence() again.
-			this._auth = app ? getAuth(app) : null;
+			// The iOS app signs in with the native sheets, never a popup. getAuth() also loads the popup
+			// iframe, which can stall in the iOS web view and leave the session check waiting forever.
+			this._auth = !app
+				? null
+				: Capacitor.getPlatform() === 'ios'
+					? initializeAuth(app, {
+							persistence: [indexedDBLocalPersistence, browserLocalPersistence],
+						})
+					: getAuth(app);
 		}
 
 		return this._auth;
