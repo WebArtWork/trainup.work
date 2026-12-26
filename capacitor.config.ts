@@ -15,9 +15,6 @@ const config: CapacitorConfig = {
     ios: {
       spm: {
         swiftToolsVersion: '6.1',
-        packageOptions: {
-          '@capacitor-firebase/authentication': { symlink: true }
-        },
         // GoogleSignIn only; leaves out the Facebook SDK.
         packageTraits: {
           '@capacitor-firebase/authentication': ['Google']
