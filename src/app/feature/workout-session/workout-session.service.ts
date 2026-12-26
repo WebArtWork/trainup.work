@@ -3,7 +3,7 @@ import {
 	collection,
 	doc,
 	Firestore,
-	getDocs,
+	getDocsFromServer,
 	limit,
 	orderBy,
 	query,
@@ -15,9 +15,11 @@ import {
 import type { SessionFeedback } from '@trainup/planner';
 import { EXERCISE_FLAG_SCHEMA_VERSION } from '../exercise-flag/exercise-flag.interface';
 import { FirebaseService } from '../firebase/firebase.service';
+import { isOfflineError } from '../firebase/firebase.util';
 import {
 	SESSION_NOTES_MAX_LENGTH,
 	SESSION_SCHEMA_VERSION,
+	sessionDuration,
 	SessionExercise,
 	sessionId,
 	SessionPain,
@@ -49,6 +51,10 @@ export function toFeedback(session: WorkoutSession): SessionFeedback {
 
 const HISTORY_LIMIT = 50;
 
+/**
+ * Finished workouts. Lists are read from the server: offline, `getDocs` answers with an empty cache
+ * instead of failing. A list that was already loaded stays as it is while there is no connection.
+ */
 @Service()
 export class WorkoutSessionService {
 	private readonly _firebase = inject(FirebaseService);
@@ -57,12 +63,20 @@ export class WorkoutSessionService {
 	readonly planSessions = signal<Map<number, WorkoutSession>>(new Map());
 	readonly history = signal<WorkoutSession[]>([]);
 
+	private _loadedPlanId: string | null = null;
+	private _historyLoaded = false;
+
 	async loadForPlan(planId: string): Promise<void> {
 		const { db, uid } = this._context();
-		const snapshot = await getDocs(
+		const snapshot = await getDocsFromServer(
 			query(collection(db, 'users', uid, 'sessions'), where('planId', '==', planId)),
-		);
+		).catch((error: unknown) => _keepOffline(error, this._loadedPlanId === planId));
 
+		if (!snapshot || !this._isCurrent(uid)) {
+			return;
+		}
+
+		this._loadedPlanId = planId;
 		this.planSessions.set(
 			new Map(
 				snapshot.docs.map((item) => {
@@ -76,21 +90,26 @@ export class WorkoutSessionService {
 
 	async loadHistory(): Promise<void> {
 		const { db, uid } = this._context();
-		const snapshot = await getDocs(
+		const snapshot = await getDocsFromServer(
 			query(
 				collection(db, 'users', uid, 'sessions'),
 				orderBy('completedAt', 'desc'),
 				limit(HISTORY_LIMIT),
 			),
-		);
+		).catch((error: unknown) => _keepOffline(error, this._historyLoaded));
 
+		if (!snapshot || !this._isCurrent(uid)) {
+			return;
+		}
+
+		this._historyLoaded = true;
 		this.history.set(snapshot.docs.map((item) => item.data() as WorkoutSession));
 	}
 
 	/** Every finished session dated on or after `date` (`YYYY-MM-DD`), for the dashboard totals. */
 	async loadSince(date: string): Promise<WorkoutSession[]> {
 		const { db, uid } = this._context();
-		const snapshot = await getDocs(
+		const snapshot = await getDocsFromServer(
 			query(collection(db, 'users', uid, 'sessions'), where('date', '>=', date)),
 		);
 
@@ -106,7 +125,7 @@ export class WorkoutSessionService {
 			dayIndex: workout.dayIndex,
 			date: workout.date,
 			status: sets.every((set) => set.status === 'done') ? 'completed' : 'partial',
-			durationSeconds: Math.max(0, Math.round((Date.now() - workout.startedAt.getTime()) / 1000)),
+			durationSeconds: sessionDuration(workout.startedAt),
 			exercises: workout.exercises,
 			rpe: workout.rpe,
 			pain: workout.pain,
@@ -143,8 +162,15 @@ export class WorkoutSessionService {
 	}
 
 	reset() {
+		this._loadedPlanId = null;
+		this._historyLoaded = false;
 		this.planSessions.set(new Map());
 		this.history.set([]);
+	}
+
+	/** An answer that arrives after sign-out must not fill the lists again. */
+	private _isCurrent(uid: string): boolean {
+		return this._firebase.auth?.currentUser?.uid === uid;
 	}
 
 	private _context(): { db: Firestore; uid: string } {
@@ -157,4 +183,13 @@ export class WorkoutSessionService {
 
 		return { db, uid };
 	}
+}
+
+/** No connection and the list is loaded already: `null` means keep it. Other failures go on. */
+function _keepOffline(error: unknown, loaded: boolean): null {
+	if (loaded && isOfflineError(error)) {
+		return null;
+	}
+
+	throw error;
 }

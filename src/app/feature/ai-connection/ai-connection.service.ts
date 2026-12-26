@@ -51,6 +51,12 @@ export class AiConnectionService {
 		this.loaded.set(true);
 	}
 
+	reset() {
+		this.status.set('none');
+		this.connections.set([]);
+		this.loaded.set(false);
+	}
+
 	/** Who is asking, according to the server (never the URL), for the consent screen. */
 	async describeClient(request: OAuthRequest): Promise<{ name: string; redirectHost: string }> {
 		const query = new URLSearchParams({

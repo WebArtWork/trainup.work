@@ -1,5 +1,5 @@
 import { inject, Service, signal } from '@angular/core';
-import { collection, doc, getDocs, serverTimestamp, setDoc } from 'firebase/firestore';
+import { collection, doc, getDocsFromServer, serverTimestamp, setDoc } from 'firebase/firestore';
 import { FirebaseService } from '../firebase/firebase.service';
 import { WEIGHT_LIMITS, WEIGHT_SCHEMA_VERSION, WeightEntry } from './weight.interface';
 
@@ -11,7 +11,12 @@ export class WeightService {
 
 	async load(): Promise<void> {
 		const { db, uid } = this._context();
-		const snapshot = await getDocs(collection(db, 'users', uid, 'weights'));
+		// Server only: offline, getDocs would answer with an empty list.
+		const snapshot = await getDocsFromServer(collection(db, 'users', uid, 'weights'));
+
+		if (this._firebase.auth?.currentUser?.uid !== uid) {
+			return;
+		}
 
 		this.entries.set(
 			snapshot.docs
@@ -35,6 +40,10 @@ export class WeightService {
 			updatedAt: serverTimestamp(),
 		});
 		await this.load();
+	}
+
+	reset() {
+		this.entries.set([]);
 	}
 
 	private _context() {

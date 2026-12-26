@@ -4,6 +4,7 @@ import type { PlanDay, PlannedExercise } from '@trainup/planner';
 import { StoreService } from '@wawjs/ngx-core';
 import { TranslateDirective } from '@wawjs/ngx-translate';
 import { PageTitleService } from '../../../layouts/app-shell/page-title.service';
+import { WORKOUT_DRAFT_KEY_PREFIX } from '../../../feature/auth/personal-storage.util';
 import { ExerciseCatalogService } from '../../../feature/exercise/exercise-catalog.service';
 import { ExerciseFlagService } from '../../../feature/exercise-flag/exercise-flag.service';
 import { BODY_AREA_OPTIONS } from '../../../feature/limitation/limitation.interface';
@@ -343,7 +344,8 @@ export class WorkoutRunComponent {
 				notes: this.notes(),
 			});
 			await this._storeService.remove(this._draftKey());
-			await this._flags.reload();
+			// The workout is saved and can't be saved twice, so a failure here must not look like one.
+			await this._flags.reload().catch((error: unknown) => console.error(error));
 			this.phase.set('saved');
 		} catch (error) {
 			console.error(error);
@@ -453,6 +455,6 @@ export class WorkoutRunComponent {
 	}
 
 	private _draftKey(): string {
-		return `workout-draft-${this._planId}-${this._dayIndex}`;
+		return `${WORKOUT_DRAFT_KEY_PREFIX}${this._planId}-${this._dayIndex}`;
 	}
 }

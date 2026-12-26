@@ -38,6 +38,8 @@ export interface SessionPain {
 }
 
 export const SESSION_NOTES_MAX_LENGTH = 500;
+/** The longest duration firestore.rules accept, 6 hours. */
+export const SESSION_MAX_DURATION_SECONDS = 21600;
 
 /**
  * `users/{uid}/sessions/{planId}_{dayIndex}`. Written once when the workout is finished, so
@@ -57,6 +59,13 @@ export interface WorkoutSession {
 	notes?: string;
 	startedAt: Timestamp | null;
 	completedAt: Timestamp | null;
+}
+
+/** Seconds from start to finish; a workout left open for longer than the limit is still saved. */
+export function sessionDuration(startedAt: Date, finishedAt = new Date()): number {
+	const seconds = Math.round((finishedAt.getTime() - startedAt.getTime()) / 1000);
+
+	return Math.min(Math.max(seconds, 0), SESSION_MAX_DURATION_SECONDS);
 }
 
 export function sessionId(planId: string, dayIndex: number): string {

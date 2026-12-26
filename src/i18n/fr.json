@@ -1012,5 +1012,7 @@
 	"Record",
 	"Choisir un jour",
 	"Impossible de charger cette page",
-	"Partager"
+	"Partager",
+	"Pas de connexion Internet",
+	"Impossible de charger vos données"
 ]

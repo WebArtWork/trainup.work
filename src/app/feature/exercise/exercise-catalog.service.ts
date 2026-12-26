@@ -1,7 +1,7 @@
 import { computed, effect, inject, Service, signal } from '@angular/core';
 import type { Exercise } from '@trainup/planner';
 import { LanguageService } from '@wawjs/ngx-translate';
-import { collection, getDocs } from 'firebase/firestore';
+import { collection, getDocsFromServer } from 'firebase/firestore';
 import { FirebaseService } from '../firebase/firebase.service';
 import { injectLocale } from '../plan/locale';
 import {
@@ -37,6 +37,8 @@ export class ExerciseCatalogService {
 	);
 
 	private readonly _translations = signal<Record<string, ExerciseTranslation>>({});
+	/** Whose own exercises are in `source`. */
+	private _uid: string | null = null;
 	private _loading: Promise<void> | null = null;
 
 	constructor() {
@@ -67,22 +69,51 @@ export class ExerciseCatalogService {
 	}
 
 	ensureLoaded(): Promise<void> {
-		this._loading ??= this._load().catch((error: unknown) => {
-			this._loading = null;
-			this.error.set(true);
-			throw error;
-		});
+		const uid = this._firebase.auth?.currentUser?.uid ?? null;
+
+		if (uid !== this._uid) {
+			this.reset();
+			this._uid = uid;
+		}
+
+		if (!this._loading) {
+			const loading = this._load(uid).catch((error: unknown) => {
+				if (this._loading === loading) {
+					this._loading = null;
+					this.error.set(true);
+				}
+
+				throw error;
+			});
+
+			this._loading = loading;
+		}
 
 		return this._loading;
 	}
 
-	private async _load() {
+	/** Forgets the catalog together with the user's own exercises. */
+	reset() {
+		this._uid = null;
+		this._loading = null;
+		this.source.set([]);
+		this.loaded.set(false);
+		this.error.set(false);
+	}
+
+	private async _load(uid: string | null) {
 		this.error.set(false);
 
 		const [catalog, custom] = await Promise.all([
 			loadBundledCatalog(),
-			this._loadCustom(),
+			this._loadCustom(uid),
 		]);
+
+		// Another user's exercises must not get into the list.
+		if (uid !== this._uid) {
+			return;
+		}
+
 		const exercises = [...catalog, ...custom];
 
 		this.source.set(
@@ -94,17 +125,18 @@ export class ExerciseCatalogService {
 		this.loaded.set(true);
 	}
 
-	/** A failure here must not hide the shared catalog, so it only logs. */
-	private async _loadCustom(): Promise<Exercise[]> {
+	/** A failure here must not hide the shared catalog: it logs and keeps the exercises loaded before. */
+	private async _loadCustom(uid: string | null): Promise<Exercise[]> {
 		const db = this._firebase.firestore;
-		const uid = this._firebase.auth?.currentUser?.uid;
 
 		if (!db || !uid) {
 			return [];
 		}
 
 		try {
-			const snapshot = await getDocs(collection(db, 'users', uid, 'customExercises'));
+			const snapshot = await getDocsFromServer(
+				collection(db, 'users', uid, 'customExercises'),
+			);
 
 			return snapshot.docs.map((doc) => {
 				const { createdAt: _createdAt, updatedAt: _updatedAt, custom: _custom, ...exercise } = doc.data();
@@ -114,7 +146,7 @@ export class ExerciseCatalogService {
 		} catch (error) {
 			console.error(error);
 
-			return [];
+			return this.source().filter((exercise) => this.isCustom(exercise.id));
 		}
 	}
 }

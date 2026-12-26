@@ -6,7 +6,7 @@ import {
 	doc,
 	Firestore,
 	getDoc,
-	getDocs,
+	getDocsFromServer,
 	serverTimestamp,
 	setDoc,
 	updateDoc,
@@ -52,10 +52,7 @@ export class AccountService {
 	ensureLoaded(user: User): Promise<void> {
 		if (this._uid !== user.uid || !this._loading) {
 			this._uid = user.uid;
-			this._loading = this._load(user).catch((error: unknown) => {
-				this._loading = null;
-				throw error;
-			});
+			return this._start(user);
 		}
 
 		return this._loading;
@@ -131,8 +128,13 @@ export class AccountService {
 		const [userSnapshot, setupSnapshot, limitationsSnapshot] = await Promise.all([
 			getDoc(userRef),
 			getDoc(doc(db, 'users', user.uid, 'trainingSetups', PRIMARY_SETUP_ID)),
-			getDocs(collection(db, 'users', user.uid, 'limitations')),
+			// Server only: offline, getDocs would answer as if there were no limitations.
+			getDocsFromServer(collection(db, 'users', user.uid, 'limitations')),
 		]);
+
+		if (this._uid !== user.uid) {
+			throw new Error('The user changed while the account was loading.');
+		}
 
 		if (userSnapshot.exists()) {
 			this.profile.set({ ..._newProfile(user, ''), ...(userSnapshot.data() as UserProfile) });
@@ -164,9 +166,23 @@ export class AccountService {
 		const user = this._firebase.auth?.currentUser;
 
 		if (user) {
-			this._loading = this._load(user);
-			await this._loading;
+			await this._start(user);
 		}
+	}
+
+	/** Loads the account; a failed load is forgotten, so the next call tries again. */
+	private _start(user: User): Promise<void> {
+		const loading = this._load(user).catch((error: unknown) => {
+			if (this._loading === loading) {
+				this._loading = null;
+			}
+
+			throw error;
+		});
+
+		this._loading = loading;
+
+		return loading;
 	}
 
 	private _writeSetup(batch: WriteBatch, db: Firestore, uid: string, setup: TrainingSetupInput) {

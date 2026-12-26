@@ -1,10 +1,9 @@
 import { computed, inject, PLATFORM_ID, Service, signal } from '@angular/core';
 import { isPlatformBrowser } from '@angular/common';
 import { StoreService } from '@wawjs/ngx-core';
+import { CART_STORAGE_KEY } from '../auth/personal-storage.util';
 import { findProduct, STORE_PRODUCTS } from './store.data';
 import { Cart, CartLine, StoreProduct } from './store.interface';
-
-const CART_STORE_KEY = 'trainup-cart';
 
 @Service()
 export class CartService {
@@ -51,16 +50,16 @@ export class CartService {
 
 	clear() {
 		this.cart.set({});
-		void this._storeService.remove(CART_STORE_KEY);
+		void this._storeService.remove(CART_STORAGE_KEY);
 	}
 
 	private _replace(cart: Cart) {
 		this.cart.set(cart);
-		void this._storeService.setJson(CART_STORE_KEY, cart);
+		void this._storeService.setJson(CART_STORAGE_KEY, cart);
 	}
 
 	private async _restore() {
-		const saved = await this._storeService.getJson<Cart>(CART_STORE_KEY, { clearOnError: true });
+		const saved = await this._storeService.getJson<Cart>(CART_STORAGE_KEY, { clearOnError: true });
 		const cart: Cart = {};
 
 		for (const product of STORE_PRODUCTS) {

@@ -3,7 +3,7 @@ import {
 	collection,
 	doc,
 	Firestore,
-	getDocs,
+	getDocsFromServer,
 	serverTimestamp,
 	updateDoc,
 } from 'firebase/firestore';
@@ -37,7 +37,12 @@ export class ExerciseFlagService {
 
 	async reload(): Promise<void> {
 		const { db, uid } = this._context();
-		const snapshot = await getDocs(collection(db, 'users', uid, 'exerciseFlags'));
+		// Server only: offline, getDocs would answer as if no exercise were paused.
+		const snapshot = await getDocsFromServer(collection(db, 'users', uid, 'exerciseFlags'));
+
+		if (this._firebase.auth?.currentUser?.uid !== uid) {
+			return;
+		}
 
 		this.flags.set(snapshot.docs.map((item) => item.data() as ExerciseFlag));
 	}
