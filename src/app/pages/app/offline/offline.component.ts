@@ -29,8 +29,7 @@ import { StateMessageComponent } from '../../../ui/state-message/state-message.c
 })
 export class OfflineComponent {
 	private readonly _router = inject(Router);
-	private readonly _target =
-		inject(ActivatedRoute).snapshot.queryParamMap.get('to') ?? APP_PATHS.home;
+	private readonly _route = inject(ActivatedRoute);
 
 	protected readonly retrying = signal(false);
 
@@ -50,7 +49,10 @@ export class OfflineComponent {
 		this.retrying.set(true);
 
 		try {
-			await this._router.navigateByUrl(this._target);
+			await this._router.navigateByUrl(
+				// read now: this page stays open when another page fails to load
+				this._route.snapshot.queryParamMap.get('to') ?? APP_PATHS.home,
+			);
 		} finally {
 			this.retrying.set(false);
 		}
