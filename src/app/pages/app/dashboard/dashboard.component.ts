@@ -8,7 +8,7 @@ import {
 	periodRanges,
 	PeriodKey,
 } from '../../../feature/dashboard/dashboard.util';
-import { localToday } from '../../../feature/plan/plan.util';
+import { injectToday } from '../../../feature/plan/today';
 import { WEIGHT_LIMITS } from '../../../feature/weight/weight.interface';
 import { WeightService } from '../../../feature/weight/weight.service';
 import { WorkoutSessionService } from '../../../feature/workout-session/workout-session.service';
@@ -140,8 +140,8 @@ export class DashboardComponent {
 	protected readonly saveError = signal(false);
 	protected weightInput: number | null = null;
 
-	private readonly _today = localToday();
-	private readonly _ranges = periodRanges(this._today);
+	private readonly _day = injectToday();
+	private readonly _ranges = computed(() => periodRanges(this._day.today()));
 	private readonly _finished = signal<WorkoutSession[]>([]);
 
 	protected readonly canSave = () =>
@@ -152,7 +152,7 @@ export class DashboardComponent {
 
 	protected readonly weightBlocks = computed<Block[]>(() =>
 		BLOCKS.map(({ period, which, label }) => {
-			const range = this._ranges[period][which];
+			const range = this._ranges()[period][which];
 			const kg = this._weights.entries().filter((entry) => inRange(entry.date, range)).map((entry) => entry.kg);
 			const mean = average(kg);
 
@@ -169,7 +169,7 @@ export class DashboardComponent {
 
 	protected readonly workoutBlocks = computed<Block[]>(() =>
 		BLOCKS.map(({ period, which, label }) => {
-			const range = this._ranges[period][which];
+			const range = this._ranges()[period][which];
 			const done = this._finished().filter((session) => inRange(session.date, range)).length;
 
 			return {
@@ -195,7 +195,7 @@ export class DashboardComponent {
 		this.saveError.set(false);
 
 		try {
-			await this._weights.save(this._today, this.weightInput!);
+			await this._weights.save(this._day.refresh(), this.weightInput!);
 		} catch (error) {
 			console.error(error);
 			this.saveError.set(true);
@@ -208,7 +208,7 @@ export class DashboardComponent {
 		try {
 			await Promise.all([
 				this._weights.load(),
-				this._sessions.loadSince(this._ranges.year.previous.from).then((sessions) =>
+				this._sessions.loadSince(this._ranges().year.previous.from).then((sessions) =>
 					this._finished.set(sessions.filter((session) => session.status === 'completed')),
 				),
 			]);

@@ -1,7 +1,7 @@
 # TrainUp — відповіді для Google Play Console
 
 Джерело: репозиторій WebArtWork/trainup.work (гілка master), сайт https://trainup.work.
-Пакет: `work.trainup.app`, versionCode 1, versionName 1.0, targetSdk 36, minSdk 24.
+Пакет: `work.trainup.app`, versionCode 1, versionName 1.0, targetSdk 37, minSdk 26.
 
 ---
 

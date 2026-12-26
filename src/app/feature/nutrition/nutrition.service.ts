@@ -30,6 +30,8 @@ export class NutritionService {
 
 	private _settingsUid: string | null = null;
 	private _settings: Promise<void> | null = null;
+	/** Number of the latest day request; answers to earlier ones are dropped. */
+	private _dayRequest = 0;
 
 	/** Loads the settings once per signed-in user. */
 	ensureSettings(): Promise<void> {
@@ -49,6 +51,11 @@ export class NutritionService {
 	async loadSettings(): Promise<void> {
 		const { db, uid } = this._context();
 		const snapshot = await getDoc(doc(db, 'users', uid, 'nutrition', NUTRITION_SETTINGS_ID));
+
+		if (this._firebase.auth?.currentUser?.uid !== uid) {
+			return;
+		}
+
 		const settings = snapshot.data() as NutritionSettings | undefined;
 		const plan = findDietPlan(settings?.activePlanId);
 
@@ -101,9 +108,21 @@ export class NutritionService {
 		this.planStartDate.set(settings.planStartDate);
 	}
 
+	/** Opens a day. Until it is loaded there is no day, so nothing can be saved to the one left behind. */
 	async loadDay(date: string): Promise<void> {
 		const { db, uid } = this._context();
+		const request = ++this._dayRequest;
+
+		if (this.day()?.date !== date) {
+			this.day.set(null);
+		}
+
 		const snapshot = await getDoc(doc(db, 'users', uid, 'nutrition', date));
+
+		// Another day was opened (or the user signed out) before this answer came.
+		if (request !== this._dayRequest) {
+			return;
+		}
 
 		this.day.set(
 			(snapshot.data() as NutritionDay | undefined) ?? {
@@ -114,6 +133,14 @@ export class NutritionService {
 				updatedAt: null,
 			},
 		);
+	}
+
+	reset() {
+		this._settingsUid = null;
+		this._settings = null;
+		this._dayRequest++;
+		this._applySettings({ goal: 'maintain', activePlanId: null, planStartDate: null });
+		this.day.set(null);
 	}
 
 	/** The active plan's foods for `date`, as planned entries. */

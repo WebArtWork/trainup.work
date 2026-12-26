@@ -3,6 +3,7 @@ import { FormsModule } from '@angular/forms';
 import { Router, RouterLink } from '@angular/router';
 import { TranslateDirective } from '@wawjs/ngx-translate';
 import { AccountService } from '../../../feature/account/account.service';
+import { CHECKOUT_STORAGE_KEY } from '../../../feature/auth/personal-storage.util';
 import { CartService } from '../../../feature/store/cart.service';
 import { addPurchasedEquipment } from '../../../feature/store/equipment.util';
 import { MoneyPipe } from '../../../feature/store/money.pipe';
@@ -19,8 +20,6 @@ import { OrderService } from '../../../feature/store/order.service';
 import type { EquipmentItem } from '../../../feature/training-setup/training-setup.interface';
 import { EMPTY_TRAINING_SETUP_INPUT } from '../../../feature/training-setup/training-setup.const';
 import { StateMessageComponent } from '../../../ui/state-message/state-message.component';
-
-const CHECKOUT_STORAGE_KEY = 'trainup.checkout';
 
 interface SavedCheckout {
 	name: string;

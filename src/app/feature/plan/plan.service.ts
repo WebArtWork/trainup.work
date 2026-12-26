@@ -13,8 +13,7 @@ import {
 	collection,
 	doc,
 	Firestore,
-	getDocs,
-	limit,
+	getDocsFromServer,
 	query,
 	serverTimestamp,
 	where,
@@ -27,7 +26,7 @@ import { ExerciseFlagService } from '../exercise-flag/exercise-flag.service';
 import { toFeedback, WorkoutSessionService } from '../workout-session/workout-session.service';
 import { FirebaseService } from '../firebase/firebase.service';
 import { StoredPlan } from './plan.interface';
-import { localToday, stableStringify } from './plan.util';
+import { localToday, newestPlan, stableStringify } from './plan.util';
 
 export class PlanValidationError extends Error {
 	constructor(readonly violations: PlanViolation[]) {
@@ -86,23 +85,31 @@ export class PlanService {
 
 		if (uid !== this._uid || !this._loading) {
 			this._uid = uid;
-			this._loading = this._load().catch((error: unknown) => {
-				this._loading = null;
+
+			const loading = this._load().catch((error: unknown) => {
+				if (this._loading === loading) {
+					this._loading = null;
+				}
+
 				throw error;
 			});
+
+			this._loading = loading;
 		}
 
 		return this._loading;
 	}
 
-	/** Reads the active plan again; the AI assistant can change it while the app is open. */
+	/** Reads the active plan again; the AI assistant can change it while the app is open. On failure (no connection) the loaded plan stays. */
 	async refresh(): Promise<void> {
 		if (!this._uid) {
 			return;
 		}
 
-		this._loading = this._load();
-		await this._loading;
+		const loading = this._load();
+
+		await loading;
+		this._loading = loading;
 	}
 
 	reset() {
@@ -114,7 +121,7 @@ export class PlanService {
 
 	/**
 	 * Builds a new plan from the saved profile and setup. A feasible plan is validated, saved as the
-	 * active plan, and the previous one is kept as `superseded` (completed sessions stay intact).
+	 * active plan, and every earlier active one is kept as `superseded` (completed sessions stay intact).
 	 */
 	async generateAndSave(): Promise<PlanResult> {
 		await Promise.all([this._catalog.ensureLoaded(), this._flags.ensureLoaded()]);
@@ -133,19 +140,20 @@ export class PlanService {
 		}
 
 		const { db, uid } = this._context();
+		// Asked from the server, not from `activePlan`, which can be out of date.
+		const previous = await this._loadActive(uid);
 		const batch = writeBatch(db);
 		const ref = doc(collection(db, 'users', uid, 'plans'));
-		const previous = this.activePlan();
 
 		batch.set(ref, { ...result.plan, status: 'active', createdAt: serverTimestamp() });
 
-		if (previous) {
-			batch.update(doc(db, 'users', uid, 'plans', previous.id), { status: 'superseded' });
+		for (const plan of previous) {
+			batch.update(doc(db, 'users', uid, 'plans', plan.id), { status: 'superseded' });
 		}
 
 		await batch.commit();
-		this._loading = this._load();
-		await this._loading;
+		this._loading = null;
+		await this.ensureLoaded();
 
 		return result;
 	}
@@ -159,17 +167,24 @@ export class PlanService {
 			return;
 		}
 
-		const snapshot = await getDocs(
-			query(
-				collection(this._db(), 'users', uid, 'plans'),
-				where('status', '==', 'active'),
-				limit(1),
-			),
-		);
-		const first = snapshot.docs[0];
+		const plans = await this._loadActive(uid);
 
-		this.activePlan.set(first ? ({ ...first.data(), id: first.id } as StoredPlan) : null);
+		// The user signed out while the answer was on its way.
+		if (uid !== this._uid) {
+			return;
+		}
+
+		this.activePlan.set(newestPlan(plans));
 		this.loaded.set(true);
+	}
+
+	/** Server only: offline, `getDocs` answers with an empty cache, as if there were no plan. */
+	private async _loadActive(uid: string): Promise<StoredPlan[]> {
+		const snapshot = await getDocsFromServer(
+			query(collection(this._db(), 'users', uid, 'plans'), where('status', '==', 'active')),
+		);
+
+		return snapshot.docs.map((item) => ({ ...item.data(), id: item.id }) as StoredPlan);
 	}
 
 	private _snapshot() {

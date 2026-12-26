@@ -4,6 +4,7 @@ import { isAccountSection } from '../../feature/account/account.interface';
 import { environment } from '../../../environments/environment';
 import { THEORY_PAGES } from '../theory/theory-pages';
 import { dietPlanChosenGuard } from '../../feature/nutrition/nutrition.guard';
+import { OfflineComponent } from './offline/offline.component';
 import { appPageMeta, exercisePageMeta } from './app-page-meta';
 import {
 	accountIfSignedInGuard,
@@ -71,6 +72,12 @@ export const APP_AREA_ROUTES: Routes = [
 				canActivate: [guestGuard],
 				loadComponent: () =>
 					import('./sign-in/sign-in.component').then((m) => m.SignInComponent),
+			},
+			{
+				// Opened by authGuard. Not lazy: a chunk could not be fetched without a connection.
+				path: 'offline',
+				data: { meta: appPageMeta('offline'), barTitle: true },
+				component: OfflineComponent,
 			},
 			{
 				// Theories are public (prerendered on the website) but shown in the app layout.

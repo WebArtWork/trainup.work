@@ -1,22 +1,22 @@
 import { inject } from '@angular/core';
-import { CanActivateFn, Router } from '@angular/router';
+import { CanActivateFn, RedirectCommand, Router } from '@angular/router';
 import { AccountService } from '../account/account.service';
 import { AuthService } from './auth.service';
+import { RETURN_URL_STORAGE_KEY } from './personal-storage.util';
 
 export const APP_PATHS = {
 	signIn: '/sign-in',
 	onboarding: '/onboarding',
 	home: '/dashboard',
+	offline: '/offline',
 };
-
-const RETURN_URL_KEY = 'trainup.returnUrl';
 
 /** Where to go after signing in, for flows that start signed out (connecting an AI assistant). */
 export function takeReturnUrl(): string | null {
 	try {
-		const url = sessionStorage.getItem(RETURN_URL_KEY);
+		const url = sessionStorage.getItem(RETURN_URL_STORAGE_KEY);
 
-		sessionStorage.removeItem(RETURN_URL_KEY);
+		sessionStorage.removeItem(RETURN_URL_STORAGE_KEY);
 
 		return url?.startsWith('/connect') ? url : null;
 	} catch {
@@ -24,7 +24,11 @@ export function takeReturnUrl(): string | null {
 	}
 }
 
-/** Signed-in users only; loads the account so later guards can check onboarding. */
+/**
+ * Signed-in users only; loads the account so later guards can check onboarding. When it can't be
+ * loaded (no connection), the retry page opens instead: without the account nobody can tell a new
+ * user from one who finished onboarding. The address bar keeps the page the user asked for.
+ */
 export const authGuard: CanActivateFn = async (_route, state) => {
 	const router = inject(Router);
 	const accountService = inject(AccountService);
@@ -33,7 +37,7 @@ export const authGuard: CanActivateFn = async (_route, state) => {
 	if (!user) {
 		if (state.url.startsWith('/connect')) {
 			try {
-				sessionStorage.setItem(RETURN_URL_KEY, state.url);
+				sessionStorage.setItem(RETURN_URL_STORAGE_KEY, state.url);
 			} catch {
 				// Storage can be blocked; the user then lands on Today and retries from the assistant.
 			}
@@ -42,7 +46,16 @@ export const authGuard: CanActivateFn = async (_route, state) => {
 		return router.parseUrl(APP_PATHS.signIn);
 	}
 
-	await accountService.ensureLoaded(user);
+	try {
+		await accountService.ensureLoaded(user);
+	} catch (error) {
+		console.error(error);
+
+		return new RedirectCommand(
+			router.createUrlTree([APP_PATHS.offline], { queryParams: { to: state.url } }),
+			{ skipLocationChange: true },
+		);
+	}
 
 	return true;
 };

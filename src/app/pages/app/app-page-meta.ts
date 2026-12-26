@@ -24,6 +24,7 @@ const PAGE_TITLES = {
 	'profile-space': 'Простір для тренувань',
 	'profile-limitations': 'Обмеження',
 	'not-found': 'Сторінку не знайдено',
+	offline: 'Немає з’єднання з інтернетом',
 	store: 'Магазин',
 	'store-food': 'Їжа й добавки',
 	nutrition: 'Харчування',
@@ -42,6 +43,7 @@ const PAGE_IMAGES: Partial<Record<keyof typeof PAGE_TITLES, string>> = {
 	'nutrition-plans': 'nutrition-plans-v2',
 	'nutrition-plan': 'nutrition-plan-v2',
 	'store-food': 'store-food-v2',
+	offline: 'dashboard',
 };
 
 export function appPageMeta(page: keyof typeof PAGE_TITLES) {

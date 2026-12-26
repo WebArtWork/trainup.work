@@ -1,6 +1,6 @@
 # TrainUp — відповіді для App Store Connect
 
-Bundle ID: `work.trainup.app`, версія 1.0, iOS 15.0+, пристрої: **iPhone + iPad** (`TARGETED_DEVICE_FAMILY = 1,2`).
+Bundle ID: `work.trainup.app`, версія 1.0, iOS 16.0+, пристрої: **iPhone + iPad** (`TARGETED_DEVICE_FAMILY = 1,2`).
 Застосунок виходить в Україні, тому в App Information → **Primary Language** поставте
 **Ukrainian**. English (U.K.) можна залишити як додаткову локалізацію або видалити.
 

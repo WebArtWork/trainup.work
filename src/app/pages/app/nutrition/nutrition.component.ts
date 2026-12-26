@@ -22,7 +22,7 @@ import {
 	sumMacros,
 } from '../../../feature/nutrition/nutrition.util';
 import { PlanService } from '../../../feature/plan/plan.service';
-import { localToday } from '../../../feature/plan/plan.util';
+import { injectToday } from '../../../feature/plan/today';
 import { STORE_PRODUCTS } from '../../../feature/store/store.data';
 import { WeightService } from '../../../feature/weight/weight.service';
 import { StateMessageComponent } from '../../../ui/state-message/state-message.component';
@@ -63,9 +63,17 @@ export class NutritionComponent {
 
 	protected readonly state = signal<LoadState>('loading');
 	protected readonly saveError = signal(false);
-	protected readonly today = localToday();
-	protected readonly date = signal(this.today);
+	private readonly _day = injectToday((today, previous) => {
+		// After midnight a page showing today moves on; another day the user picked stays.
+		if (this.date() === previous) {
+			void this.goToDate(today);
+		}
+	});
+	protected readonly date = signal(this._day.today());
 	protected readonly openMeal = signal<MealSlot | null>(null);
+
+	/** The load of the shown day; saving waits for it. */
+	private _dayLoading: Promise<void> = Promise.resolve();
 
 	protected draft = emptyDraft();
 
@@ -91,7 +99,7 @@ export class NutritionComponent {
 	protected readonly eaten = computed(() => sumMacros(this.foods().filter((food) => food.eaten)));
 	protected readonly planned = computed(() => sumMacros(this.foods()));
 	protected readonly waterMl = computed(() => this.nutrition.day()?.waterMl ?? 0);
-	protected readonly isFuture = computed(() => this.date() > this.today);
+	protected readonly isFuture = computed(() => this.date() > this._day.today());
 	private readonly _locale = injectLocale();
 	/** The shown day for the topbar date icon, in the UI language. */
 	private readonly _dateParts = computed(() => {
@@ -173,7 +181,8 @@ export class NutritionComponent {
 				this.nutrition.ensureSettings(),
 			]);
 			// The day starts from the diet plan, so it needs the settings first.
-			await Promise.all([this.nutrition.loadDay(this.date())]);
+			this._dayLoading = this.nutrition.loadDay(this.date());
+			await this._dayLoading;
 			this.state.set('ready');
 		} catch (error) {
 			console.error(error);
@@ -188,11 +197,15 @@ export class NutritionComponent {
 
 		this.date.set(next);
 		this.openMeal.set(null);
+		this._dayLoading = this.nutrition.loadDay(next);
 		try {
-			await this.nutrition.loadDay(next);
+			await this._dayLoading;
 		} catch (error) {
 			console.error(error);
-			this.state.set('error');
+			// A day the user has already left doesn't matter.
+			if (this.date() === next) {
+				this.state.set('error');
+			}
 		}
 	}
 
@@ -247,7 +260,7 @@ export class NutritionComponent {
 		const carbs = this.draft.carbs ?? 0;
 		const fat = this.draft.fat ?? 0;
 
-		const saved = await this._save(() =>
+		const saved = await this._saveToday(() =>
 			this.nutrition.addFood({
 				meal,
 				name: this.draft.name.trim().slice(0, 120),
@@ -274,11 +287,26 @@ export class NutritionComponent {
 	}
 
 	protected changeWater(ml: number) {
-		return this._save(() => this.nutrition.setWater(this.waterMl() + ml));
+		return this._saveToday(() => this.nutrition.setWater(this.waterMl() + ml));
 	}
 
 	protected setGoal(goal: NutritionGoal) {
 		return this._save(() => this.nutrition.saveGoal(goal));
+	}
+
+	/** Adds to the shown day; when that was today and midnight has passed, to the new day. */
+	private _saveToday(action: () => Promise<void>): Promise<boolean> {
+		return this._save(async () => {
+			this._day.refresh();
+
+			const date = this.date();
+
+			await this._dayLoading;
+			if (this.nutrition.day()?.date !== date) {
+				throw new Error('Another day was opened before saving.');
+			}
+			await action();
+		});
 	}
 
 	private async _save(action: () => Promise<void>): Promise<boolean> {
