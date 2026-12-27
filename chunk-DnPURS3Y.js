@@ -1,0 +1,1 @@
+import{E as R,Ft as p,a,tn as ze}from"./main-AD2XAYV3.js";function c(){let r=p(R).language;return ze(()=>a.languages.find(a=>a.code===r())?.htmlLang??`uk`)}export{c as t};
